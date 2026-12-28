@@ -2,7 +2,8 @@
 
 - Dodano dziesięć poradników PL/EN o zmianie godzin w panelu, własnym CMS i WordPressie, oddzwanianiu do klientów, dopłatach do kosztorysu, rezerwacjach, makietach stron, interakcjach, audycie UX, prototypie z AI i bezpieczeństwie panelu. Uwzględniono źródła, przykładowe dane, powiązania między artykułami i ofertami, osobne adresy i metadane. Blog ma 85 adresów w mapie.
 - Akapit CMS może mieć pole hoursDemo, a lista lub akapit pole copyLabel. Podgląd grafiku na fikcyjnym tygodniu działa wyłącznie w przeglądarce. Nie zmienia terminów ani kont. Przyciski kopiowania działają na tekście i testowych danych z treści.
-- Przeszły build, kontrola SEO 128 stron, poprawność konfiguracji CMS, porównanie wcześniejszych danych, test 20 stron w przeglądarce, 14 przycisków kopiowania i podglądu godzin po polsku i angielsku. Po wdrożeniu sprawdzić produkcję i odświeżyć mapę bloga w Search Console. Stan indywidualnych zgłoszeń przechowywać lokalnie w output poza Git.
+- Przeszły build, kontrola SEO 128 stron, poprawność konfiguracji CMS, porównanie wcześniejszych danych, test 20 stron w przeglądarce, 14 przycisków kopiowania i podglądu godzin po polsku i angielsku. Wdrożenie 7f6b50f zweryfikowane na ktbmedia.eu. Sprawdzono 40 adresów obu serii, 26 grafik, dwujęzyczne metadane, treść bez JS i działanie interaktywnych przykładów w przeglądarce.
+- W Search Console sprawdzono 40 adresów obu serii i przesłano zaktualizowaną sitemap-blog.xml. Potwierdzenia zgłoszeń i stan inspekcji przechowywane lokalnie w output/gsc-2026-12-28.json poza Git. Po odnowieniu limitu kontynuować tylko dla brakujących adresów bez potwierdzonego zgłoszenia, najpóźniej do 31 grudnia 2026.
 
 ---
 
