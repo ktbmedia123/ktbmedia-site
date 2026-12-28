@@ -1,3 +1,11 @@
+# 28 grudnia 2026 — krótki adres karty usług
+
+- Właściciel poprosił o prosty adres. Krótki link działa bez klucza. Każdy znający lub odgadujący ścieżkę może odczytać kartę. Zachowano pierwotny link, noindex, brak odsyłaczy i brak analityki. Ceny i klucz nie trafiają do publicznego repozytorium.
+- Po przygotowaniu zaszyfrowanej karty lokalnie uruchom `node scripts/share-service-card.mjs prepare <plik-z-linkiem>`. Commit obejmuje wyłącznie wersję zaszyfrowaną oraz opis wersji z sumą SHA-256 i długością. Po wdrożeniu uruchom ten sam skrypt z `publish`. Funkcja akceptuje tylko identyczny dokument i zapisuje go jednokrotnie w Netlify Blobs. Powtórzenie nie nadpisuje danych.
+- Test lokalny objął zgodność dokumentu, odrzucenie innych danych, brak nadpisania i dyrektywę noindex. Build i kontrola 108 adresów przeszły. Po wdrożeniu sprawdzić dostęp do obu wersji i rachunek.
+
+---
+
 # 28 grudnia 2026 — poradniki marketingowe i karta usług udostępniana linkiem
 
 - Do CMS dodano dziesięć poradników PL/EN z przykładami, obliczeniami i materiałami z realizacji. Tematy obejmują strategię automotive, zdjęcia aut, Google Shopping dla części, serwis opon, koszt klienta z Google Ads, jakość leadów z Meta Ads, social media B2B, influencerów, produkcję wideo i porównanie ofert agencji w Gdańsku.
