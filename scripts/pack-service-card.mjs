@@ -11,7 +11,22 @@ if (!archive || !linkFile || path.resolve(linkFile).startsWith(root)) {
   throw new Error('Podaj ścieżkę ZIP oraz plik na link poza katalogiem projektu.');
 }
 const read = name => execFileSync('unzip', ['-p', path.resolve(archive), 'karta-uslug/' + name]);
-const html = read('index.html').toString('utf8')
+const part = name => fs.readFileSync(new URL('./service-card/' + name, import.meta.url), 'utf8');
+const source = read('index.html').toString('utf8');
+// The volume controls replace only the catalogue UI. Rates, non-volume items
+// and the receipt (including bonus hours) still come from the reviewed export.
+const controlsAt = source.indexOf('const $=i=>document.getElementById(i)');
+const receiptAt = source.indexOf("let txt='';", controlsAt);
+if (controlsAt < 0 || receiptAt < 0 ||
+    !/id:'soc1'.*?d:'4 publikacje.*?id:'soc2'.*?d:'8 publikacji.*?id:'soc3'.*?d:'12 publikacji/s.test(source) ||
+    !/id:'ga1'.*?d:'2 kampanie.*?id:'ga2'.*?d:'Do 6 kampanii.*?id:'ma1'.*?d:'2 kampanie.*?id:'ma2'.*?d:'Do 4 kampanii/s.test(source)) {
+  throw new Error('Zmienione pakiety lub format karty. Sprawdź progi i zakres suwaków.');
+}
+const assembled = source.slice(0, controlsAt) + part('quantity.js') + '\n' + part('controls.js') + '\n' + source.slice(receiptAt);
+const html = assembled
+  .replace('Proszę zaznaczyć pozycje. Rachunek policzy koszt na start i kwotę miesięczną.', 'Na start proponujemy Social Standard. Suwakiem można wybrać od 4 do 24 publikacji miesięcznie. Aby dodać kampanie do wyceny, wystarczy zaznaczyć pole lub przesunąć ich suwak.')
+  .replace('Stan na 25 grudnia 2026 r.', 'Stan na 28 grudnia 2026 r.')
+  .replace('<script>{', () => '<style>\n' + part('controls.css') + '\n</style>\n<script>{')
   .replace(/<meta name="claude:search"[^>]+>/, '<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex"><meta name="referrer" content="no-referrer">')
   .replace('src="logo.png"', 'src="data:image/png;base64,' + read('logo.png').toString('base64') + '"')
   .replace('</head>', `<link rel="icon" href="/assets/favicon-32.png">
@@ -34,7 +49,8 @@ document.querySelector('.bar a').addEventListener('click', event => {
   event.preventDefault();
   $('rachunek').scrollIntoView();
 });`);
-if (!html.includes('noindex') || !html.includes('data:image/png') || html.includes('self.claude') || !html.includes('scrollIntoView')) {
+if (!html.includes('noindex') || !html.includes('data:image/png') || html.includes('self.claude') ||
+    !html.includes('scrollIntoView') || !html.includes('.qty-slider') || !html.includes('Na start proponujemy Social Standard')) {
   throw new Error('Zmieniony format eksportu. Sprawdź kod karty przed ponownym pakowaniem.');
 }
 
