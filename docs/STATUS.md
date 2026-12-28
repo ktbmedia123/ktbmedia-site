@@ -5,7 +5,8 @@
 - Karta usług z eksportu ZIP pozostaje poza CMS, nawigacją, analityką i mapami. Pełny dokument z logo jest zaszyfrowany. Do przeglądarki trafia klucz z fragmentu udostępnionego linku. Meta robots i nagłówek X-Robots-Tag wyłączają indeksowanie. Każdy posiadacz pełnego linku może go przekazać.
 - Przy aktualizacji uruchom lokalnie `node scripts/pack-service-card.mjs <sprawdzony-zip> <prywatny-plik-z-linkiem>`. Oba pliki trzymaj poza repozytorium i katalogiem publikacji. Istniejący plik z pełnym linkiem pozwala zachować adres. Nowa nazwa pliku generuje nowy klucz. Zmiana klucza nie usuwa już pobranych kopii ani historii wersji.
 - Lokalnie przeszły build, kontrola SEO 108 stron i testy przeglądarkowe 20 wariantów. Dla karty sprawdzono 28 pozycji, sumy, progi, kopiowanie, wybór jednego pakietu, przejście do rachunku i odświeżenie. Sprawdzono szerokości od 320 do 1440 px, brak cen bez poprawnego linku i brak odwołań do analityki.
-- Do weryfikacji po publikacji przez GitHub i Netlify pozostają odpowiedzi produkcji i nagłówki. W kolejnej kontroli Search Console sprawdzić faktyczną indeksację i zapytania osobno dla obu języków.
+- Wdrożono przez GitHub main i Netlify, commit `a2db3ab`. Na ktbmedia.eu zweryfikowano 20 dokumentów PL/EN z pełną treścią, canonical, hreflang, BlogPosting, 15 obrazów, mapy i zgodność CMS. Test w przeglądarce potwierdził zmianę języka, działanie kalkulatora przy szerokościach 320–1440 px, brak cen bez klucza i brak wywołań analityki na karcie. Serwer zwraca noindex dla karty i zaszyfrowanego pliku. Dane po publikacji zgadzają się z lokalną wersją.
+- W kolejnej kontroli Search Console sprawdzić faktyczną indeksację i zapytania osobno dla obu języków. Pełnego linku do karty nie przekazywać do narzędzi indeksujących.
 
 ---
 
