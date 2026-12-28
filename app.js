@@ -2693,6 +2693,61 @@ function Blog({
     className: "blog-lede"
   }, it.lede))))));
 }
+function CopyExample({label, text, lang}) {
+  const h = React.createElement;
+  const [status, setStatus] = useState('');
+  const [enabled, setEnabled] = useState(false);
+  useEffect(() => { setEnabled(true); }, []);
+  if (!enabled) return null;
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setStatus(lang === 'pl' ? 'Skopiowano' : 'Copied');
+    } catch {
+      setStatus(lang === 'pl' ? 'Zaznacz i skopiuj tekst powyżej.' : 'Select and copy the text above.');
+    }
+  };
+  return h('div', {className:'journal-copy'},
+    h('button', {type:'button', onClick:copy}, label),
+    h('span', {role:'status'}, status));
+}
+
+function HoursDemo({lang}) {
+  const h = React.createElement;
+  const pl = lang === 'pl';
+  const [day, setDay] = useState(1);
+  const [start, setStart] = useState('10:00');
+  const [enabled, setEnabled] = useState(false);
+  useEffect(() => { setEnabled(true); }, []);
+  const days = pl ? ['Poniedziałek','Wtorek','Środa','Czwartek','Piątek'] : ['Monday','Tuesday','Wednesday','Thursday','Friday'];
+  const date = i => (11+i) + (pl ? ' stycznia' : ' January');
+  const closed = start === 'closed';
+  const hours = closed ? (pl ? 'Nieczynne' : 'Closed') : start + '–17:00';
+  const labels = pl ? ['Strona główna', 'Kontakt', 'Nowe rezerwacje'] : ['Homepage', 'Contact', 'New bookings'];
+  const preview = [
+    date(day) + (closed ? (pl ? ' serwis jest zamknięty.' : ' — the garage is closed.') : (pl ? ' otwieramy o ' : ' — we open at ') + start + '.'),
+    days[day] + ', ' + date(day) + ' · ' + hours,
+    closed ? (pl ? 'Brak przyjęć tego dnia.' : 'No arrivals on this day.') : (pl ? 'Pierwsze możliwe przyjęcie o ' : 'Earliest possible arrival at ') + start + '.'
+  ];
+  return h('section', {className:'hours-demo', 'aria-label':pl?'Przykładowy panel serwisu':'Sample garage admin panel'},
+    h('div', {className:'hours-demo-top'},
+      h('strong', null, pl ? 'Grafik serwisu' : 'Garage schedule'),
+      h('span', {className:'mono'}, pl ? 'Demo · I 2027' : 'Demo · Jan 2027')),
+    h('div', {className:'hours-demo-fields'},
+      h('label', null, pl ? 'Dzień zmiany' : 'Date',
+        h('select', {disabled:!enabled,value:day,onChange:e=>setDay(Number(e.target.value))},
+          days.map((name,i)=>h('option',{key:i,value:i},name + ', ' + date(i))))),
+      h('label', null, pl ? 'Godzina otwarcia' : 'Opening time',
+        h('select', {disabled:!enabled,value:start,onChange:e=>setStart(e.target.value)},
+          ['08:00','09:00','10:00','11:00','12:00','closed'].map(time=>h('option',{key:time,value:time},time==='closed' ? (pl?'Nieczynne':'Closed') : time))))),
+    h('dl', {'aria-live':'polite','aria-atomic':'true'},
+      labels.map((label,i)=>h('div',{key:i},h('dt',null,label),h('dd',null,preview[i])))),
+    h('div', {className:'hours-demo-note'},
+      h('span', null, pl ? 'Podgląd przykładu. Niczego nie publikujesz.' : 'Preview only. Nothing is published.'),
+      enabled && h('button', {type:'button', onClick:()=>{setDay(1); setStart('10:00');}},pl?'Przywróć przykład':'Reset example')),
+    h('noscript', null, pl ? 'Do zmiany przykładu włącz JavaScript.' : 'Enable JavaScript to change this example.'));
+}
+
 function BlogArticle({
   lang,
   slug
@@ -2791,6 +2846,11 @@ function BlogArticle({
       loading: "lazy",
       decoding: "async"
     }), block.caption && /*#__PURE__*/React.createElement("figcaption", null, block.caption)));
+    if (block.hoursDemo) out.push(React.createElement(HoursDemo, {key:'hours-'+j, lang}));
+    if (block.copyLabel && out.length && (block.p || block.list)) {
+      const text = (block.p || block.list.join('\n')).replace(/\*\*/g, '').replace(/^[„“]|”$/g, '').replace(/”\.$/, '.');
+      out.push(React.createElement(CopyExample, {key:'copy-'+j, label:block.copyLabel, text, lang}));
+    }
     if (!hasInlineFigure && inlineImage && j === midIdx) {
       out.push(/*#__PURE__*/React.createElement("figure", {
         key: `fig-${j}`

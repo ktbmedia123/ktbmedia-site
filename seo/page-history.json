@@ -8,7 +8,7 @@
     "lastmod": "2026-11-17"
   },
   "/agencja-marketingowa-gdansk/": {
-    "fingerprint": "760734e19e760666300795a9afe1d41362e30fe65917f1830e3893abba80c542",
+    "fingerprint": "1ec25fd6034160fc6e53691b73d1235106c8f326b56dbf6ba811e15c54e8968a",
     "lastmod": "2026-12-28"
   },
   "/agencja-marketingowa-gdynia/": {
@@ -32,7 +32,7 @@
     "lastmod": "2026-11-17"
   },
   "/blog/": {
-    "fingerprint": "5463ebe40d2eef2b977b0a077dce8ff6a7534cb0e3a4c9fef42caf7dbf335455",
+    "fingerprint": "4e7d8045a2b68f9798a46e2936e7b5d56fa125dc9e3831b28949652c52103077",
     "lastmod": "2026-12-28"
   },
   "/blog/ai-slop-co-to-jest-i-jak-go-unikac/": {
@@ -43,9 +43,17 @@
     "fingerprint": "38d5969b30969e361253412e631888fa6e2ecbb2e0f1b3e2c3739d5e8eeb9d7a",
     "lastmod": "2026-10-26"
   },
+  "/blog/audyt-ux-strony-na-telefonie/": {
+    "fingerprint": "6310e4385841063f1f1400204d5989438a99b3f93a9ddcfe67cc6b055d3285da",
+    "lastmod": "2026-12-28"
+  },
   "/blog/automatyzacja-wycen-i-ofert-w-firmie-uslugowej/": {
-    "fingerprint": "5d5e10174dd6768d6bd7e6cf69dfdb30a1842539f6b467dde9c6239dbe42396b",
-    "lastmod": "2026-11-18"
+    "fingerprint": "510e5884fa41cd836a84a38e033d2977c35a4f03922afa13a285b157140fe736",
+    "lastmod": "2026-12-28"
+  },
+  "/blog/bezpieczenstwo-panelu-administracyjnego-strony/": {
+    "fingerprint": "01e6f2b887956e497cbc71316e200754d771bb5bf72ec35da0f3ad55139a05c7",
+    "lastmod": "2026-12-28"
   },
   "/blog/codzienny-tetris/": {
     "fingerprint": "44315f54e6658a4e3113235d91ce3149cbde18276927a4fbdd7495ef198d8fdf",
@@ -116,12 +124,12 @@
     "lastmod": "2026-11-18"
   },
   "/blog/jak-wybrac-agencje-marketingowa-w-gdansku/": {
-    "fingerprint": "e56bd8df3f52438f7113436c7957cdcf414e839eb7c4e423a422cd378f2d7226",
+    "fingerprint": "0c0c5fda6bf33dfd1523d7454374adcc418bf746fcad216dfbc5cacb009de7fd",
     "lastmod": "2026-12-28"
   },
   "/blog/jak-zastapic-abonamenty-wlasnym-oprogramowaniem/": {
-    "fingerprint": "c449b99d3bd8b8aa66616081a14c472a529e17489824d7f6eed9874dec111047",
-    "lastmod": "2026-11-18"
+    "fingerprint": "d6514303e948c2ca7291f1caab2369ae2ed1cafabde403769a1b3d19057e7826",
+    "lastmod": "2026-12-28"
   },
   "/blog/jak-zwiekszyc-widocznosc-firmy-w-odpowiedziach-ai/": {
     "fingerprint": "eb9cedf07a40ea45627142932e9eb30268522bb60905c7d8c53dc2c8f9633306",
@@ -134,6 +142,10 @@
   "/blog/kiedy-rebrandowac-warsztat/": {
     "fingerprint": "9331c0acb31f478a1049b1697069e871a161e8c5016c0266e0007f5c65e37c7b",
     "lastmod": "2026-11-17"
+  },
+  "/blog/kosztorys-naprawy-warsztat-akceptacja-klienta/": {
+    "fingerprint": "2f36e121cd603c8835c102f74b9881013d41696f831abe1e1c69abacc2cf637b",
+    "lastmod": "2026-12-28"
   },
   "/blog/landing-page-dla-firmy-lokalnej/": {
     "fingerprint": "17c84b361e1db4ce13c6870d395b666458d35a1ac0ad399bec3e59be67d6c3f1",
@@ -156,7 +168,7 @@
     "lastmod": "2026-11-17"
   },
   "/blog/marketing-serwisu-opon-przed-sezonem/": {
-    "fingerprint": "36402b60b0aed69084b79f5c4efb0de5ad18a19f1741359f77584c3f1ecea0ff",
+    "fingerprint": "20810a233307955da10abd571dd354b0c986b19c31b67ef18d636bded1f30604",
     "lastmod": "2026-12-28"
   },
   "/blog/marketing-za-200-zl-z-allegro-czy-warto/": {
@@ -168,12 +180,20 @@
     "lastmod": "2026-11-17"
   },
   "/blog/meta-ads-jak-poprawic-jakosc-leadow/": {
-    "fingerprint": "1a0629d4279505b0c83f3f45c9b70e2cf0aed2c72ad1ab35451c94c775a52f30",
+    "fingerprint": "52bec4ec45bb188774714b4991db038ba95821943c9e9ca6df153d80f0c0a9d6",
     "lastmod": "2026-12-28"
   },
   "/blog/meta-ads-vs-google-ads-dla-serwisu-lokalnego/": {
     "fingerprint": "8050c1409f96adbd99d84837c3552131bfef307532cc196635c2317bf23c9864",
     "lastmod": "2026-11-17"
+  },
+  "/blog/nieodebrane-telefony-warsztat-samochodowy/": {
+    "fingerprint": "bf1a3e4b594024df539bc0360891056283acce54cfc950563471dcd2ac676e02",
+    "lastmod": "2026-12-28"
+  },
+  "/blog/panel-warsztatu-zmiana-godzin-otwarcia/": {
+    "fingerprint": "dac28d0bcc6bfc4f3258896e00d33fc112fc872052b6946b27396b7c5bfb4d7c",
+    "lastmod": "2026-12-28"
   },
   "/blog/pozycjonowanie-firmy-motoryzacyjnej-w-trojmiescie/": {
     "fingerprint": "72de9f4fc96f9aada44f6542650d7451e31e18339a879007e79da0a7926555bf",
@@ -184,19 +204,27 @@
     "lastmod": "2026-12-28"
   },
   "/blog/projekt-design-a-obrazek-grafika-roznice/": {
-    "fingerprint": "769e089febd8e48305917bdb7c751071f2865c3217aa62edd877bd86cea87b43",
-    "lastmod": "2026-10-29"
+    "fingerprint": "f3c410953ba75613f20d5b5bf7827c5d1c2595daac096486a169a17b94490bc5",
+    "lastmod": "2026-12-28"
+  },
+  "/blog/projektowanie-strony-www-od-briefu-do-makiety/": {
+    "fingerprint": "c387225991ffb2a9181fcc13b1b54acef6c2397aa813be98773cbf3579832fc5",
+    "lastmod": "2026-12-28"
   },
   "/blog/ranking-modeli-ai-dla-firm/": {
     "fingerprint": "030f5a1b843935bc84e5f9d65d6fe73c0fdffe787f3e1c3c142b79d4c0018468",
     "lastmod": "2026-11-18"
   },
   "/blog/rebrand-bez-kryzysu/": {
-    "fingerprint": "4edf17c824f711a7a2c20a36a6386f55057df2c2036d90076cafd4b1447127a4",
+    "fingerprint": "f8f547160fa63d16b3aab9793e76036ca51432b1ac5523cc8b895edb660b6f92",
     "lastmod": "2026-12-28"
   },
   "/blog/reklama-czesci-samochodowych-google-shopping/": {
     "fingerprint": "3107192b2baf8224f57343b8ada23064ca5a9366ac0e3e912442e0ca455bc262",
+    "lastmod": "2026-12-28"
+  },
+  "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/": {
+    "fingerprint": "28a644a74549838141c173573bcca22dc4ef35337352aed759df7e9e3438e1c0",
     "lastmod": "2026-12-28"
   },
   "/blog/seo-dla-producenta-czesci-samochodowych/": {
@@ -211,29 +239,41 @@
     "fingerprint": "2f29139afe54d5b6f686708812ebb47cd00f5e117f2a51e6d8e075145d91655d",
     "lastmod": "2026-12-28"
   },
+  "/blog/strona-inna-niz-wszystkie-interaktywny-design/": {
+    "fingerprint": "4aa3915695884d816e01fb5024204ac34e98abf39caad0aa628d7b61429c7ca1",
+    "lastmod": "2026-12-28"
+  },
   "/blog/strona-internetowa-dla-serwisu-samochodowego-2026/": {
-    "fingerprint": "a9b26db8920fbac8f83bd65cbbe4aa99df42b5231cb07793b96d2b82dfcc2c2a",
-    "lastmod": "2026-11-17"
+    "fingerprint": "de5129c8178be47e18c46b72efabdee31623e48e7125fec07d3caf6aa3493b21",
+    "lastmod": "2026-12-28"
   },
   "/blog/ujecia-z-drona-w-marketingu-fpv-czy-klasyczny/": {
     "fingerprint": "593504ef62d995664991f84d6ba01d200eb096d8a0b67f5863d6d18785ced0be",
     "lastmod": "2026-10-26"
   },
   "/blog/vibe-coding-co-to-jest-i-czy-warto/": {
-    "fingerprint": "4522c36cd18f3ef240ab84dbf0ad31245168fa7ddb23e0cf49992453871563d9",
-    "lastmod": "2026-10-26"
+    "fingerprint": "499819ff3b07a1ce2a18e6f80b95adb37b89b202fac8bb407517edd8c8492166",
+    "lastmod": "2026-12-28"
+  },
+  "/blog/vibe-coding-od-pomyslu-do-prototypu/": {
+    "fingerprint": "678ff74c76d0c760d7d28935aa370e9d0a8441f6cf3ed774a2dd6cdffbb9eddc",
+    "lastmod": "2026-12-28"
   },
   "/blog/wlasna-aplikacja-czy-gotowy-saas/": {
     "fingerprint": "7108740be0367e030106cec4a5e3151ca7ccf493f6c724a4b26b8b70f22a017b",
     "lastmod": "2026-11-18"
+  },
+  "/blog/wlasny-panel-administracyjny-czy-wordpress/": {
+    "fingerprint": "0f4cb1c6cfe8c6537762ef659a687dc7f04469826d22dd39639f67820571ed2d",
+    "lastmod": "2026-12-28"
   },
   "/en/blog/ai-model-rankings-for-business/": {
     "fingerprint": "72977f81b688ba123c4c71eab9eb3586c4cd4d2b0718cf8d975dc32cbe39a49f",
     "lastmod": "2026-11-18"
   },
   "/en/blog/automating-quotes-for-service-businesses/": {
-    "fingerprint": "4184002cdb92a03ede6dbca0f6f75956eb2588bdfb189d2ed2b433bd4295f9ad",
-    "lastmod": "2026-11-18"
+    "fingerprint": "a5fad5a5ec1f76f5ab30a470faa968cdb3a7473a163559ef42e17e7c0327c493",
+    "lastmod": "2026-12-28"
   },
   "/en/blog/automotive-marketing-strategy/": {
     "fingerprint": "a35401bade30db8434afd5a49c75496ff13b7de3b4453110205800786fdf6b43",
@@ -251,6 +291,22 @@
     "fingerprint": "df0025f68a69c339528fd92544b4849a1ca52ab6ea96d26d3f7903f7cb8786e7",
     "lastmod": "2026-11-18"
   },
+  "/en/blog/car-repair-estimate-approval/": {
+    "fingerprint": "6ea20cfc971b27dfc6f91669232e2ee0068c7bd994f7a5d87e00756f214fe302",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/custom-admin-panel-or-wordpress/": {
+    "fingerprint": "f2687778e7bfa7440c835e75c1b92293c60fa402f30dfc33a9bd16b3f9c9d66c",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/garage-admin-panel-opening-hours/": {
+    "fingerprint": "bcd614d2aca379ac71e98b48ef47add89d8714ccfec57f6bfe1e04366be280d4",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/garage-missed-calls/": {
+    "fingerprint": "1e3ff78dee448fe3127a1807e8c5c01592cd55c0e7011b72e0c4a040626a7710",
+    "lastmod": "2026-12-28"
+  },
   "/en/blog/google-ads-customer-acquisition-cost/": {
     "fingerprint": "5ba7a7251461b9819249cc7cfdba04669fc4d5f20e3a6b96500c569a826dd02a",
     "lastmod": "2026-12-28"
@@ -260,7 +316,7 @@
     "lastmod": "2026-12-28"
   },
   "/en/blog/how-to-choose-a-marketing-agency-in-gdansk/": {
-    "fingerprint": "0ad64ba95b816a876022ed2bf92b40d06269cf161819dca85e2f85492a748113",
+    "fingerprint": "2a8b88001af6baf1eeee91e7e043601e6d445c1c780e45a92d14109c89ed4b38",
     "lastmod": "2026-12-28"
   },
   "/en/blog/how-to-choose-an-influencer/": {
@@ -275,20 +331,44 @@
     "fingerprint": "2b370888fe11e76a6a7a56ded8fa98b0eb41f1db54efdab5154f5e1895a8d722",
     "lastmod": "2026-11-18"
   },
+  "/en/blog/interactive-website-design/": {
+    "fingerprint": "f1b3519d973056d695da7a146c552eee76174d50bec7ce681e3c27a74e9dd962",
+    "lastmod": "2026-12-28"
+  },
   "/en/blog/meta-ads-lead-quality/": {
-    "fingerprint": "a17477c70dae0eed313a6d839ec53a43420b24d5dd56f189390af22c34c9a9d9",
+    "fingerprint": "0ed6dad912a32e7e86902666fcb270e6806964bdc3258e916540e00726473905",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/mobile-website-ux-audit/": {
+    "fingerprint": "98d056c3b2f96b67ff32fecfb90a20f3fa80d264aa97e0e4a2b670d5cac9a8a1",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/online-garage-booking-form/": {
+    "fingerprint": "805b5c3940678c2c96a450b9bda243210e528ec5cc36e52797fb5e55dd795fe0",
     "lastmod": "2026-12-28"
   },
   "/en/blog/replacing-software-subscriptions/": {
-    "fingerprint": "9418c06a8d972fdd90ffeda26c8479c24d17cee9cddfa7be9a06e9b5e4156392",
-    "lastmod": "2026-11-18"
+    "fingerprint": "9c7f9ea1612f05dc71f72bbc9833c400ad7486bc3ff393c2af12662c600d0ce2",
+    "lastmod": "2026-12-28"
   },
   "/en/blog/tyre-service-marketing/": {
-    "fingerprint": "487e26ee30dd741d5d3249d8bec9257508528a52c205e2f2caaa46515a1ae62b",
+    "fingerprint": "072c08454a89af9f991c50180426ce234c39814d112e49022f4a16e3bceb79ef",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/vibe-coding-a-working-prototype/": {
+    "fingerprint": "fe9581cf5ee754dc12fa4f573226ad76b3f9d36f78b73c6af84e4bea7d1917e5",
     "lastmod": "2026-12-28"
   },
   "/en/blog/video-production-for-reels-and-ads/": {
     "fingerprint": "790f502f0d9c39d37e616c4bfc053f2c80ae04246621e614f4fb8ceebf86def0",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/website-admin-panel-security/": {
+    "fingerprint": "9cc24ab20ca83cc0df3202dd3df408c1755d075c28a65937f72a45d379230803",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/website-design-brief-to-wireframe/": {
+    "fingerprint": "e960b2fb2ec8929f16a0d1438e9b1e161a309e2721622d997068c09cc720ceea",
     "lastmod": "2026-12-28"
   },
   "/en/contact/": {
@@ -332,11 +412,11 @@
     "lastmod": "2026-12-28"
   },
   "/marketing-dla-serwisu-samochodowego/": {
-    "fingerprint": "83f3e31573b963ad098b2f2552f14bdf4ae4306ed9fc1d555ff96562fb439cc1",
+    "fingerprint": "f20884f0a573c30a81c46e0c1ef9ad1b532c8f24a5fe06bc8c1ad6174e8bc8c4",
     "lastmod": "2026-12-28"
   },
   "/marketing-dla-warsztatu-samochodowego/": {
-    "fingerprint": "4fc99f99e498c1bef896c2967b2706e5f535e63e62dadbec8829979ee2d0ea9f",
+    "fingerprint": "6820549658d38c5944659eaed4ec759c77ba3677596e8a8e02a454f0abe43484",
     "lastmod": "2026-12-28"
   },
   "/o-nas/": {

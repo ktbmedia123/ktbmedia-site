@@ -4026,6 +4026,36 @@ body.menu-open { overflow: hidden; }
   overflow: hidden;
 }
 
+/* Tutorial controls, scoped to journal entries. */
+.journal-copy, .hours-demo, .hours-demo select, .hours-demo button, .journal-copy button {
+  font: 500 15px/1.45 var(--font-sans);
+  color: var(--ink);
+}
+.journal-copy, .hours-demo-top, .hours-demo-note {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px;
+}
+.journal-copy { justify-content: flex-start; margin: -4px 0 32px; }
+.journal-copy button, .hours-demo button {
+  background: var(--accent); color: var(--ink); padding: 11px 16px; border: 0; border-radius: 2px; min-height: 44px;
+}
+.journal-copy button:hover, .hours-demo button:hover { background: var(--accent-soft); }
+.journal-copy button:focus-visible, .hours-demo :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.hours-demo { background: var(--paper); border: 1px solid var(--ink); margin: 24px 0 36px; border-radius: 4px; }
+.hours-demo-top { padding: 18px 5%; background: var(--ink); }
+.hours-demo .hours-demo-top strong { font-size: 21px; color: var(--paper); }
+.hours-demo-top span { font-size: 12px; color: var(--accent); letter-spacing: .09em; }
+.hours-demo-fields { padding: 22px 5%; display:grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; }
+.hours-demo select { display: block; width: 100%; margin-top: 6px; border: 1px solid var(--ink); border-radius: 2px; padding: 10px 8px; background: var(--paper); min-height: 46px; font-size: 16px; }
+.hours-demo dl { margin: 0 5%; }
+.hours-demo dl div { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); padding:14px 0; gap: 5px 16px; border-top: 1px solid var(--ink-40); }
+.hours-demo dt { color:var(--stone-dark); }
+.hours-demo dd { margin:0; font-weight:700; font-variant-numeric:tabular-nums; }
+.hours-demo-note { padding:14px 5% 22px; font-size:13px; }
+@media (max-width: 640px) {
+  .hours-demo-fields, .hours-demo dl div { grid-template-columns: minmax(0,1fr); }
+  .hours-demo-fields label { min-width: 0; }
+}
+
 .blog-article {
   padding: 120px 24px 64px;
   background: var(--bg);

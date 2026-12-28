@@ -122,6 +122,1035 @@ const COPY = {
       "titleIt": "redakcji.",
       "items": [
         {
+          "slug": "panel-warsztatu-zmiana-godzin-otwarcia",
+          "dateISO": "2026-12-28",
+          "image": "/assets/digital-ktbtask-kalendarz.webp",
+          "inlineImage": null,
+          "cat": "Panel serwisu",
+          "date": "28 grudnia 2026",
+          "title1": "Jedna zmiana godzin pracy.",
+          "titleIt": "Jak zaprojektować panel dla warsztatu?",
+          "seoTitle": "Panel warsztatu. Zmień godziny otwarcia w jednym miejscu",
+          "seoDescription": "Wypróbuj demo panelu dla serwisu. Jedna zmiana aktualizuje trzy widoki. Sprawdź też, co zrobić z rezerwacjami, które już są w grafiku.",
+          "imageAlt": "Widok kalendarza zespołu w aplikacji KTBtask.",
+          "lede": "We wtorek mechanicy mają szkolenie do dziesiątej. Recepcja zmienia godziny pracy w zakładce Kontakt. Na stronie głównej nadal widnieje 8.00, a formularz pozwala wybrać 8.30. Zobacz, jak zaprojektować panel, w którym wystarczy wpisać tę informację raz.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Wypróbuj zmianę godziny otwarcia"
+            },
+            {
+              "type": "paragraph",
+              "p": "Wybierz dzień przykładowego tygodnia i przesuń otwarcie na 11.00. Zobacz, co odczyta kierowca w trzech miejscach. Potem zaznacz „Nieczynne”. To demonstracja na fikcyjnym grafiku. Możesz ją swobodnie zmieniać.",
+              "hoursDemo": true
+            },
+            {
+              "type": "paragraph",
+              "p": "Każda z trzech odpowiedzi wynika z tej samej decyzji. Na stronie głównej przydaje się krótka wiadomość. W zakładce Kontakt kierowca potrzebuje całego przedziału godzin. Podczas rezerwacji interesuje go, od której może zostawić samochód. **Pierwsza możliwa godzina przyjęcia** określa początek pracy recepcji. O dostępności konkretnego terminu decyduje jeszcze obłożenie stanowisk.",
+              "link": {
+                "label": "Jak odróżnić prośbę o termin od rezerwacji wizyty",
+                "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Krok 1. Rozpisz miejsca, które korzystają z grafiku"
+            },
+            {
+              "type": "paragraph",
+              "p": "Otwórz stronę na telefonie i przejdź drogę klienta od wyszukania serwisu do wysłania zapytania. Zanotuj każde miejsce z godziną. Sprawdź również stopkę, zdjęcie z rozkładem pracy i treść wiadomości po wysłaniu formularza. Zrób po jednym zrzucie ekranu."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy każdym zrzucie dopisz nazwę osoby, która może dziś zmienić te dane. Zaznacz, gdzie godzina jest częścią zdjęcia, gdzie tekstem, a gdzie wynika z ustawień kalendarza. W ten sposób od razu zauważysz, że poprawka w jednym polu pozostawi starą godzinę na grafice."
+            },
+            {
+              "type": "paragraph",
+              "p": "Profil Firmy w Google i zewnętrzny system rezerwacji dopisz osobno. W tym przykładzie panel zarządza wyłącznie własną witryną. Jeśli nie masz sprawdzonej integracji, wyznacz osobę do aktualizacji pozostałych miejsc i potwierdzenia zmian.",
+              "link": {
+                "label": "Lista kontrolna Profilu Firmy dla warsztatu",
+                "href": "/blog/google-business-profile-dla-warsztatu-checklista/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Krok 2. Oddziel stałe godziny od wyjątku"
+            },
+            {
+              "type": "paragraph",
+              "p": "Warsztat standardowo przyjmuje samochody od poniedziałku do piątku w godzinach 8.00–17.00. Szkolenie wpływa na jeden wtorek. Osobie obsługującej recepcję daj możliwość dodania wyjątku z konkretną datą. Dzięki temu nie musi pamiętać o cofnięciu zmiany wieczorem."
+            },
+            {
+              "type": "paragraph",
+              "p": "Poniższy fragment możesz wkleić do briefu dla wykonawcy. Ustalcie wcześniej, czy podane godziny dotyczą przyjęć, odbiorów, czy obu tych czynności. W naszym przykładzie dotyczą tylko przyjęć."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Po wyborze daty pokaż obowiązujące godziny przyjęć i nazwę oddziału.",
+                "Daj wybór między późniejszym otwarciem a zamknięciem na cały dzień.",
+                "Przed zapisem pokaż podgląd strony głównej, kontaktu i rezerwacji oraz liczbę kolizji z wizytami.",
+                "Po zakończeniu wybranego dnia wróć do zwykłego grafiku. Zachowaj historię zmian i możliwość cofnięcia wyjątku."
+              ],
+              "copyLabel": "Kopiuj wymagania do briefu"
+            },
+            {
+              "type": "heading",
+              "h": "Krok 3. Sprawdź wizyty umówione wcześniej"
+            },
+            {
+              "type": "paragraph",
+              "p": "W testowym kalendarzu wpisz dwa przyjęcia, o 8.30 i 12.00. Przesuń otwarcie na 10.00. Panel powinien wskazać dokładnie jedną kolizję. Recepcja kontaktuje się z kierowcą i ustala rozwiązanie. Samo opublikowanie informacji na stronie nie może anulować wizyty ani przesunąć jej bez wiedzy klienta."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przetestuj też przypadek, w którym kierowca otworzył formularz przed zmianą i wysłał go po niej. System musi ponownie sprawdzić dostępność przy zapisie i zaproponować inny termin, zachowując wpisane dane. Te próby wykonaj z programistą na kopii roboczej. Demo powyżej ilustruje sam podgląd komunikatów."
+            },
+            {
+              "type": "heading",
+              "h": "Po czym poznasz, że praca stała się łatwiejsza?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Poproś osobę z drugiej zmiany o ustawienie kolejnego wyjątku bez instrukcji. Zmierz czas do poprawnego podglądu, policz otwarte ekrany i sprawdź, czy umie cofnąć zmianę. Jeśli musi szukać trzech zakładek albo pisać do agencji, masz konkretną rzecz do uproszczenia.",
+              "link": {
+                "label": "Jak dobrać panel do codziennych zadań zespołu",
+                "href": "/blog/wlasny-panel-administracyjny-czy-wordpress/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "wlasny-panel-administracyjny-czy-wordpress",
+          "cat": "Strony WWW",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Własny panel administracyjny czy WordPress?",
+          "titleIt": "Zmień jedną cenę i sprawdź.",
+          "seoTitle": "Własny panel administracyjny czy WordPress? Test edycji",
+          "seoDescription": "Zaprojektuj prosty panel do obsługi strony firmowej. Na przykładzie cennika warsztatu sprawdź, kiedy wystarczy WordPress, a kiedy opłaca się własny CMS.",
+          "lede": "W piątek przed zamknięciem serwisu zmienia się cena geometrii kół. Kierownik pamięta o cenniku. O podstronie usługi przypomina sobie w poniedziałek, gdy klient pokazuje mu na telefonie starą kwotę. To dobre zadanie na rozmowę o tym, jak powinien działać panel strony WWW.",
+          "image": "/assets/digital-gt-cennik.webp",
+          "imageAlt": "Widok cennika na stronie GT Serwis Barniewice zaprojektowanej przez KTB Media.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Jak sprawdzić, co naprawdę przeszkadza w obsłudze strony?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Poproś osobę z recepcji, żeby na kopii roboczej strony przygotowała zmianę ceny od najbliższego poniedziałku. Usiądź obok i powstrzymaj się od podpowiadania. Zapisuj każde miejsce, w którym otwiera drugą kartę, szuka instrukcji albo pyta, czy wolno jej kliknąć „Zapisz”."
+            },
+            {
+              "type": "paragraph",
+              "p": "Po próbie poproś o pokazanie wszystkich miejsc, w których kierowca zobaczy nową cenę. Jeśli dwie strony pokazują różne kwoty, zacznij od ustalenia, gdzie przechowujecie cenę. Nawet najładniejszy formularz pozostawi problem, jeśli ktoś wciąż musi kopiować liczbę do drugiego pola."
+            },
+            {
+              "type": "paragraph",
+              "p": "Na stronie GT Serwis Barniewice zaprojektowaliśmy m.in. cennik i strony usług. Możesz wykorzystać taki układ jako punkt wyjścia do ćwiczenia. Poniższy panel to nasza propozycja do samodzielnego rozrysowania.",
+              "link": {
+                "label": "Zobacz stronę GT Serwis Barniewice",
+                "href": "/realizacje/digital/gt-serwis-www/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Co narysować na jednej kartce?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Na górze zapisz **„Zmień cenę usługi”**. Pod spodem rozmieść elementy w kolejności, w której pracownik podejmuje decyzje. Użyj nazw z rozmów z klientami."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Usługa.** „Geometria kół, samochód osobowy”. Obok pokaż obecny zapis „od 180 zł brutto”. Kwoty w ćwiczeniu są przykładowe.",
+                "**Nowa cena.** Osobne pole na liczbę 210 i wybór „od” lub „cena stała”. Dopisz, czy zespół wprowadza kwoty netto, czy brutto.",
+                "**Od kiedy?** Dzień, godzina i strefa czasowa. Pod nimi zdanie „W poniedziałek o 8.00 nowa cena zastąpi obecną”.",
+                "**Gdzie będzie widoczna?** Dwa podglądy zasilane tą samą wartością. Jeden pokazuje wiersz cennika, drugi fragment strony usługi.",
+                "**Co dalej?** Recepcja widzi „Wyślij do zatwierdzenia”. Kierownik widzi różnicę między wersjami i przycisk „Zaplanuj publikację”."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Teraz wyobraź sobie, że dostawca wycofał podwyżkę. Poproś drugą osobę, żeby anulowała zaplanowaną zmianę. Gdy zaczyna wpisywać starą kwotę jako kolejną podwyżkę, dodaj widoczną listę oczekujących zmian z możliwością ich anulowania."
+            },
+            {
+              "type": "heading",
+              "h": "Czy taki ekran wymaga własnego CMS?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Często wystarczy uprościć WordPressa. Programista może utworzyć osobny typ treści „Usługi” z własnym ekranem zarządzania. Sposób zapisu kwot, harmonogram zmian i podglądy trzeba jeszcze zaprojektować. Jeśli zespół lubi obecny edytor, poproś najpierw o wycenę takiej modyfikacji.",
+              "link": {
+                "label": "Jak WordPress obsługuje własne typy treści",
+                "href": "https://developer.wordpress.org/plugins/post-types/registering-custom-post-types/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Własny panel warto wycenić, gdy recepcja codziennie pracuje w systemie warsztatowym i właśnie tam zapada decyzja o cenie. Jeśli ten system pozwala pobierać dane, panel może pokazywać kwotę z warsztatu i pozwalać dopisać opis dla kierowcy. Ustal, co ma zobaczyć klient w razie przerwy w połączeniu."
+            },
+            {
+              "type": "paragraph",
+              "p": "W WordPressie można włączyć automatyczne aktualizacje wybranych wtyczek i motywów. Przy autorskim panelu wykonawca nadal musi dbać o biblioteki, poprawki i testy. Poproś o wskazanie osoby, która po aktualizacji sprawdzi publikację ceny i cofnięcie zmiany.",
+              "link": {
+                "label": "Aktualizacje wtyczek i motywów w WordPressie",
+                "href": "https://wordpress.org/documentation/article/plugins-themes-auto-updates/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Ile czasu zespół może odzyskać?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że firma wykonuje 12 takich zmian w miesiącu, a czas obsługi jednej spada z 11 do 4 minut. W skali roku to **12 × 7 × 12 = 1008 minut, czyli 16 godzin i 48 minut**. Zmierz własne czasy razem z akceptacją i sprawdzeniem strony. Od wyniku odejmij czas poświęcony na opiekę nad nowym rozwiązaniem.",
+              "link": {
+                "label": "Jak porównać koszt własnego oprogramowania i abonamentów",
+                "href": "/blog/jak-zastapic-abonamenty-wlasnym-oprogramowaniem/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Przed odbiorem oddaj panel osobie, która wróciła z urlopu. Niech samodzielnie przygotuje zmianę, odszuka termin publikacji i anuluje ją. Gdy robi to bez telefonu do kierownika, wiesz dokładnie, na czym polega poprawa komfortu pracy.",
+              "link": {
+                "label": "Jak sprawdzić uprawnienia i kopie zapasowe panelu",
+                "href": "/blog/bezpieczenstwo-panelu-administracyjnego-strony/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Zobacz, jak pojedyncza informacja z recepcji zmienia treść w trzech miejscach serwisu. W przykładzie możesz też zamknąć warsztat na wybrany dzień.",
+              "link": {
+                "label": "Wypróbuj zmianę godzin w panelu warsztatu",
+                "href": "/blog/panel-warsztatu-zmiana-godzin-otwarcia/"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "nieodebrane-telefony-warsztat-samochodowy",
+          "dateISO": "2026-12-28",
+          "image": "/assets/case-20261029d-sergiej-auto-serwis-photo.webp",
+          "inlineImage": null,
+          "date": "28 grudnia 2026",
+          "cat": "Obsługa klienta",
+          "title1": "Nieodebrane telefony w warsztacie.",
+          "titleIt": "Kto ma oddzwonić do kierowcy?",
+          "seoTitle": "Nieodebrane telefony w warsztacie. Jak odzyskać wizyty?",
+          "seoDescription": "Ułóż dyżury w serwisie, połącz ponowne próby kontaktu i policz wizyty po oddzwonieniu. Gotowy skrypt rozmowy i przykład raportu dla warsztatu.",
+          "imageAlt": "Stanowiska z samochodami na podnośnikach w hali Sergiej Auto Serwis.",
+          "lede": "O 8.04 kierowca dzwoni do warsztatu. Potem jeszcze o 8.11 i 8.19. O 8.25 odbiera doradca i wpisuje auto do kalendarza. Pół godziny później druga osoba widzi trzy nieodebrane połączenia i dzwoni do tego samego klienta. Jak oszczędzić wszystkim tej rozmowy?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Jak sprawdzić, kto nadal czeka na telefon?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Otwórz historię połączeń z wczoraj i kalendarz przyjęć. Przy każdym nieodebranym telefonie sprawdź, czy ktoś z zespołu później rozmawiał z tym klientem w tej samej sprawie. Sprawdź też zgłoszenia ze strony. Kierowca mógł wysłać formularz w drodze do pracy, a z recepcją porozmawiać w przerwie."
+            },
+            {
+              "type": "paragraph",
+              "p": "Na próbę załóż jedną listę dostępną dla osób obsługujących klientów. Każdy wiersz odpowiada jednej sprawie. Numer telefonu pomoże znaleźć powtórki, ale z jednego numeru opiekun floty może umawiać kilka aut. Gdy nie wiesz, czego dotyczył telefon, zostaw temat otwarty."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Pierwszy telefon i kontakt.** Zapisz godzinę oraz odnośnik do karty klienta lub połączenia w centrali.",
+                "**Temat.** Nowa wizyta, pytanie o auto w naprawie, zmiana terminu albo sprawa do ustalenia.",
+                "**Osoba i kolejny krok.** Wpisz, kto oddzwoni i o której godzinie sprawdzi wynik.",
+                "**Zakończenie.** Dodaj godzinę rozmowy i numer rezerwacji albo krótki powód zamknięcia sprawy."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Jak zorganizować oddzwanianie przy jednej osobie na recepcji?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przez trzy dni zaznaczaj kwadranse, w których trudno odebrać telefon. Jeśli największa kolejka tworzy się między 8.00 a 8.30, wyznacz pierwsze dziesięć minut po porannych przyjęciach na oddzwanianie. Przed kolejnym wydaniem auta zajrzyj ponownie do listy. Gdy czas nie wystarcza, ustal z drugą osobą, które sprawy przejmie."
+            },
+            {
+              "type": "paragraph",
+              "p": "Wprowadź prostą zasadę przekazania dyżuru. Zanim zadzwonisz, wpisz przy sprawie swoje imię. Kiedy klient sam się dodzwoni, osoba odbierająca od razu aktualizuje ten sam wiersz. Na koniec zmiany przekażcie sobie sprawy, w których kierowca czeka na telefon o umówionej godzinie."
+            },
+            {
+              "type": "heading",
+              "h": "Co powiedzieć po nieodebranym połączeniu?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zacznij od krótkiego pytania. „Dzień dobry, tu [imię] z serwisu [nazwa]. Oddzwaniam po porannym telefonie. Czy ktoś z naszego zespołu już Państwu pomógł?” Jeśli tak, podziękuj i uzupełnij wpis. W pozostałych przypadkach przydadzą się trzy zakończenia rozmowy."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Nowa wizyta.** „Mamy wolne przyjęcie we wtorek o 9.00 albo w środę o 11.30. Który termin mam wpisać?”",
+                "**Auto na warsztacie.** „Sprawdzę, na jakim etapie jest zlecenie. Oddzwonię do 13.00, również jeśli będziemy jeszcze czekać na część”.",
+                "**Klient nie może rozmawiać.** „Czy woli Pan, żebym zadzwonił po 15.00, czy wygodniej będzie wybrać porę kontaktu na stronie?”"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli druga strona nie odbiera, wpisz godzinę próby. Zespół może ustalić jeszcze jedną próbę o innej porze dnia. W formularzu na stronie warto dać klientowi możliwość wskazania, kiedy może odebrać.",
+              "link": {
+                "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/",
+                "label": "Jak zaprojektować zgłoszenie wizyty na telefonie"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Ile wizyt przyniosły telefony zwrotne?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Przykład do przeliczenia we własnym serwisie.** Z 30 nieodebranych połączeń po usunięciu powtórek zostały 22 sprawy. Sześć osób załatwiło sprawę, zanim recepcja oddzwoniła. Pozostało 16 spraw do obsłużenia. Doradca porozmawiał z 12 osobami, czyli z 75% tej grupy. Przy czterech sprawach nadal nie wiemy, z czym dzwoniono."
+            },
+            {
+              "type": "paragraph",
+              "p": "Spośród 12 rozmów osiem dotyczyło nowej wizyty. Pięć osób zarezerwowało termin, a cztery przyjechały. Skuteczność umawiania wśród rozpoznanych nowych zapytań wyniosła **5 z 8, czyli 62,5%**. Gdy sprawdzasz efekt kampanii, do rozliczenia wykonanych usług weź tylko zamknięte zlecenia powiązane z tą kampanią.",
+              "link": {
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/",
+                "label": "Jak obliczyć koszt klienta z Google Ads"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Po tygodniu sprawdź, w których godzinach najwięcej spraw czeka do następnego dnia. Przesuń jeden dyżur i powtórz pomiar. Jeżeli dominują telefony o odbiór auta, przetestuj wiadomość o postępie prac wysyłaną o uzgodnionej godzinie.",
+              "link": {
+                "href": "/blog/kosztorys-naprawy-warsztat-akceptacja-klienta/",
+                "label": "Jak przekazać klientowi zmianę kosztorysu naprawy"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "kosztorys-naprawy-warsztat-akceptacja-klienta",
+          "dateISO": "2026-12-28",
+          "image": "/assets/case-20261029d-wiktorowicz-hero.webp",
+          "inlineImage": null,
+          "date": "28 grudnia 2026",
+          "cat": "Organizacja serwisu",
+          "title1": "Kosztorys naprawy auta.",
+          "titleIt": "Jak zapytać klienta o dodatkową pracę?",
+          "seoTitle": "Kosztorys naprawy w warsztacie. Wzór i akceptacja klienta",
+          "seoDescription": "Pokaż klientowi dopłatę, nową cenę całkowitą i termin odbioru auta. Przykładowy kosztorys z robocizną oraz gotowe wiadomości dla doradcy serwisowego.",
+          "imageAlt": "Praca przy samochodzie w Auto Serwis Wiktorowicz.",
+          "lede": "„Jeszcze filtr za 85 zł. Robimy?” Kierowca odpisuje „tak”, a przy odbiorze widzi na rachunku dodatkowe 123 zł. Doradca miał na myśli cenę części. Klient był przekonany, że zna już koszt wymiany. Jak przygotować wiadomość, która wyjaśni tę różnicę przed rozpoczęciem pracy?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Jak rozpisać kosztorys dla kierowcy?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Weź jedno zakończone zlecenie, przy którym trzeba było drugi raz zadzwonić do klienta. Zasłoń dane osobowe i poproś kolegę z innej zmiany, żeby na podstawie samej wiadomości podał końcową cenę i godzinę odbioru auta. Jeżeli musi zajrzeć do programu warsztatowego, sprawdź, czego zabrakło w treści."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przećwiczmy to na prostej wymianie oleju. **Ceny, ilości materiałów i czas pracy w tym przykładzie służą wyłącznie do ćwiczenia.** Podajemy ceny brutto w złotych. Stawka za godzinę pracy wynosi 190 zł. Właściwe materiały i nakład pracy dobiera serwis do konkretnego samochodu."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Olej silnikowy.** Cztery litry po 45 zł dają 180 zł.",
+                "**Filtr oleju.** Jedna sztuka kosztuje 45 zł.",
+                "**Robocizna za wymianę oleju i filtra.** Pół godziny przy stawce 190 zł daje 95 zł.",
+                "**Pierwotna wycena.** Klient zaakceptował łącznie 320 zł brutto. Odbiór auta ustalono na 15.00."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Jak wyliczyć dopłatę za dodatkową usługę?"
+            },
+            {
+              "type": "paragraph",
+              "p": "W naszym przykładzie kierowca pytał też o wymianę filtra kabinowego. Po sprawdzeniu dostępności doradca zna już cenę. Filtr kosztuje 85 zł, a montaż zajmuje dodatkowe 0,2 godziny. Pomnóż 0,2 przez 60, a otrzymasz 12 minut. Za tę pracę trzeba doliczyć 38 zł."
+            },
+            {
+              "type": "paragraph",
+              "p": "Na ekranie klienta powinny znaleźć się obok siebie dwie liczby. **Dopłata to 123 zł, nowa suma wynosi 443 zł brutto.** Jeżeli część czynności pokrywa się z pierwotnym zleceniem, ustal z mechanikiem, ile pracy faktycznie dochodzi. Sprawdź również, kiedy filtr dotrze z hurtowni. Transport może zmienić porę odbioru bardziej niż sam montaż."
+            },
+            {
+              "type": "heading",
+              "h": "Jak napisać wiadomość o zmianie wyceny?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Poniższy wzór możesz skrócić do długości ekranu telefonu. Zostaw w nim obie kwoty, oznaczenie zlecenia oraz godzinę odbioru dla każdej opcji. Przed wysłaniem sprawdź, czy podany czas na odpowiedź odpowiada godzinie zamknięcia zamówień u dostawcy."
+            },
+            {
+              "type": "paragraph",
+              "p": "„Zlecenie 24, wycena 2. Mamy uzgodnioną wymianę oleju i filtra oleju za 320 zł, odbiór o 15.00. Możemy dołożyć wymianę filtra kabinowego za 123 zł z montażem. **A** – zostajemy przy 320 zł i 15.00. **B** – razem 443 zł brutto, odbiór o 16.00. Prosimy o wybór A lub B do 11.30, żeby zdążyć z dostawą”.",
+              "copyLabel": "Kopiuj wiadomość"
+            },
+            {
+              "type": "paragraph",
+              "p": "W aplikacji Serwis+ połączyliśmy zlecenie warsztatowe z powiadomieniem, podglądem zakresu i akceptacją wyceny przez klienta. Sposób działania można obejrzeć w naszej realizacji. Kwoty oraz wiadomości w tym poradniku służą do samodzielnego przećwiczenia rozmowy.",
+              "link": {
+                "href": "/realizacje/digital/serwisplus/",
+                "label": "Zobacz panel warsztatu i aplikację klienta w Serwis+"
+              }
+            },
+            {
+              "type": "figure",
+              "image": "/assets/digital-serwisplus-wycena.webp",
+              "caption": "Widok wyceny w projekcie Serwis+ przygotowanym przez KTB Media."
+            },
+            {
+              "type": "heading",
+              "h": "Co zapisać po odpowiedzi klienta?"
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Wybrano B.** „Dziękuję za potwierdzenie obu wymian w zleceniu 24. Razem 443 zł brutto. Zapraszamy po odbiór o 16.00”. Przekaż zmianę mechanikowi i osobie wydającej auto.",
+                "**Wybrano A.** „Zostajemy przy wymianie oleju i filtra oleju za 320 zł brutto. Auto będzie do odbioru o 15.00”. Zamknij propozycję dodatkowej wymiany.",
+                "**Odpowiedź brzmi „OK”.** „Chcę się upewnić, który wariant wpisać. Czy wybiera Pan A za 320 zł, czy B za 443 zł?” Pozostaw dodatkowe prace w oczekiwaniu na jednoznaczną odpowiedź.",
+                "**Minęła godzina przyjmowania zamówień.** „Dostawca może przywieźć filtr najwcześniej jutro. Czy mam sprawdzić dogodną godzinę osobnej wizyty?” Ustal nowe warunki przed zamówieniem części."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy wydaniu auta porównaj rachunek z ostatnim potwierdzonym zakresem. Przez tydzień odnotowuj, ile razy klient pytał o końcową kwotę, montaż albo godzinę odbioru. Odpowiedź na najczęściej powtarzające się pytanie przenieś wyżej w kolejnym szablonie.",
+              "link": {
+                "href": "/blog/automatyzacja-wycen-i-ofert-w-firmie-uslugowej/",
+                "label": "Jak uporządkować wyceny i ich kolejne wersje w firmie usługowej"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "rezerwacja-online-na-stronie-serwisu-samochodowego",
+          "dateISO": "2026-12-28",
+          "image": "/assets/case-20261029-gt-serwis-barniewice-web.webp",
+          "inlineImage": null,
+          "date": "28 grudnia 2026",
+          "cat": "Strony WWW",
+          "title1": "Rezerwacja wizyty w serwisie.",
+          "titleIt": "Czy kierowca wie, że ma już termin?",
+          "seoTitle": "Rezerwacja online w serwisie samochodowym. Test formularza",
+          "seoDescription": "Zaprojektuj formularz wizyty w warsztacie na telefon. Wzór pól, tekst po wysłaniu, test podwójnego kliknięcia i odbiór zgłoszenia przez recepcję.",
+          "imageAlt": "Widok strony WWW warsztatu GT Serwis Barniewice zaprojektowanej przez KTB Media.",
+          "lede": "W niedzielę kierowca zaznacza poniedziałek o 8.00 i widzi „Dziękujemy za zgłoszenie”. Rano przyjeżdża z kluczykami. Doradca właśnie otworzył skrzynkę i dopiero zamierza sprawdzić grafik. Problem zaczyna się na ekranie, na którym obaj przeczytali zupełnie inną obietnicę.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Krok 1. Sprawdź, co robi przycisk na stronie warsztatu"
+            },
+            {
+              "type": "paragraph",
+              "p": "Wyślij próbne zgłoszenie w testowej wersji strony i zajrzyj z doradcą do terminarza. Czy system zajął wolne miejsce? Czy inny kierowca może nadal wybrać ten sam termin? Od odpowiedzi zależy treść przycisku i komunikatu, który klient zobaczy po wysłaniu."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Zapytanie o termin.** Jeżeli doradca musi dopasować stanowisko i czas pracy, podpisz przycisk „Zapytaj o termin”. Wyjaśnij, kiedy klient dostanie odpowiedź.",
+                "**Rezerwacja online.** Jeśli wybrany termin rzeczywiście znika z dostępnego grafiku, użyj „Zarezerwuj wizytę”. Po udanym zapisie pokaż dzień, godzinę przyjęcia, adres i sposób zmiany terminu."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Projektując stronę GT Serwis Barniewice, połączyliśmy opisy usług, cennik i galerię warsztatu ze wspólnym formularzem. Kierowca wybiera usługę, podaje informacje o aucie i zostawia kontakt. Poniżej pokazujemy, jak na przykładzie takiej ścieżki można przetestować własny formularz zapytania.",
+              "link": {
+                "href": "/realizacje/digital/gt-serwis-www/",
+                "label": "Obejrzyj stronę GT Serwis Barniewice w realizacjach KTB"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Krok 2. Zbuduj prototyp czterech pól na telefonie"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zacznij od kartki o szerokości ekranu. Wyobraź sobie osobę, która właśnie czyta opis serwisu klimatyzacji. Jeżeli klika „Zapytaj o termin” w tym miejscu, przenieś wybraną usługę do formularza i pozwól ją zmienić. Dzięki temu klient zobaczy od razu, czy zgłoszenie trafi do właściwej osoby."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Czego potrzebujesz?** Wpisz wstępnie „Serwis klimatyzacji”. Dodaj wybór „Chcę opisać objaw” dla osoby, która nie zna nazwy usługi.",
+                "**Jakie to auto?** Podpowiedz „Marka, model i rocznik”. Ustal z recepcją, przy których usługach dokładniejsze dane będą potrzebne dopiero przed zamówieniem części.",
+                "**Kiedy możesz zostawić auto?** Podaj przykład „Wtorek lub środa, przed 9.00”. Dopisz, że to preferowana pora przyjęcia.",
+                "**Na jaki numer oddzwonić?** Pokaż klawiaturę telefoniczną. Sprawdź, czy można wkleić numer ze spacjami i prefiksem kraju."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli warsztat przyjmuje zgłoszenia do kilku oddziałów, pokaż wybrany adres tuż nad przyciskiem. Kiedy kierowca wchodzi z podstrony konkretnego punktu, zachowaj tę lokalizację. Zmiana oddziału powinna być możliwa przed wysłaniem."
+            },
+            {
+              "type": "heading",
+              "h": "Krok 3. Napisz potwierdzenie, zanim zlecisz projekt graficzny"
+            },
+            {
+              "type": "paragraph",
+              "p": "Po wysłaniu formularza w niedzielę kierowca powinien wiedzieć, czy w poniedziałek rano ma ruszać do warsztatu. Wypróbuj tekst „Mamy Twoje zgłoszenie nr 84 dotyczące klimatyzacji. Proponujesz wtorek lub środę przed 9.00. **Termin czeka na potwierdzenie.** Oddzwonimy w poniedziałek do 11.00. Przed przyjazdem poczekaj na naszą wiadomość”."
+            },
+            {
+              "type": "paragraph",
+              "p": "Dopasuj obiecaną godzinę do grafiku recepcji, również w dni wolne. W panelu doradcy umieść obok siebie numer sprawy, usługę i termin odpowiedzi. Dodaj przycisk „Przejmuję”, żeby druga osoba widziała, kto już prowadzi rozmowę.",
+              "link": {
+                "href": "/blog/nieodebrane-telefony-warsztat-samochodowy/",
+                "label": "Jak zorganizować oddzwanianie w warsztacie"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Krok 4. Przetestuj drogę od telefonu do recepcji"
+            },
+            {
+              "type": "paragraph",
+              "p": "Poproś osobę spoza projektu o zgłoszenie słabo działającej klimatyzacji. Daj jej telefon i przykładowe dane auta. Nie podpowiadaj, gdzie kliknąć. Obserwuj, kiedy wraca do poprzedniego ekranu i czy musi szukać czegoś w dokumentach. Potem sprawdźcie wspólnie cztery sytuacje."
+            },
+            {
+              "type": "list",
+              "list": [
+                "W numerze telefonu brakuje cyfry. Czy po poprawieniu błędu treść pozostałych pól nadal jest na ekranie?",
+                "Kierowca dotyka przycisku dwukrotnie. Czy w panelu powstało dokładnie jedno zgłoszenie?",
+                "Połączenie z internetem urywa się podczas wysyłki. Czy kierowca może sprawdzić, co się stało, bez tworzenia drugiej sprawy?",
+                "Doradca przejmuje zgłoszenie. Czy widzi proponowane dni i potrafi wskazać godzinę, do której powinien odpowiedzieć?"
+              ],
+              "copyLabel": "Kopiuj listę testów"
+            },
+            {
+              "type": "paragraph",
+              "p": "Na końcu zapytaj kierowcę, kiedy zamierza przyjechać. Jeśli poda konkretną godzinę, choć w kalendarzu nadal nie ma wizyty, wróć do pierwszego ekranu i popraw obietnicę. Ten test możesz przekazać wykonawcy razem z uwagami do strony.",
+              "link": {
+                "href": "/marketing-dla-serwisu-samochodowego/",
+                "label": "Jak KTB Media wspiera serwisy samochodowe"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Zmień teraz godzinę otwarcia w wybranym dniu. Czy formularz, strona główna i kontakt nadal podają kierowcy spójne informacje?",
+              "link": {
+                "label": "Wypróbuj zmianę godzin w panelu warsztatu",
+                "href": "/blog/panel-warsztatu-zmiana-godzin-otwarcia/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "projektowanie-strony-www-od-briefu-do-makiety",
+          "cat": "Web design",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Jak zaprojektować stronę WWW firmy?",
+          "titleIt": "Od rozmowy z klientem do makiety",
+          "seoTitle": "Projektowanie strony WWW. Od briefu do pierwszej makiety",
+          "seoDescription": "Zamień rozmowę z klientem w treść strony firmowej. Przejdź przez przykład przed i po, narysuj makietę na kartce i sprawdź, czy ułatwia złożenie zapytania.",
+          "lede": "„Czy zrobicie jedną sztukę? Mam tylko uszkodzoną osłonę i zdjęcie”. Taki telefon mówi projektantowi strony producenta więcej niż slajd o innowacyjności. Podpowiada, co napisać w nagłówku, jakie zdjęcie wybrać i o co zapytać w formularzu. Zróbmy z tej rozmowy pierwszą makietę.",
+          "image": "/assets/web-dejcomp.jpg",
+          "imageAlt": "Strona Dejcomp Laminaty z nagłówkiem na niebieskim tle i odnośnikami do technologii, certyfikatów i galerii.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Zacznij od ostatniej rozmowy zakończonej zamówieniem"
+            },
+            {
+              "type": "paragraph",
+              "p": "Usiądź na kwadrans z osobą, która odbiera telefony. Poproś, żeby odtworzyła początek konkretnej rozmowy bez podawania danych zamawiającego. Zapisz pierwsze pytanie klienta, słowa użyte do opisania produktu oraz informację, po której sprzedawca wiedział, że warto przygotować ofertę. Powtórz ćwiczenie dla zapytania, którego firma nie mogła przyjąć."
+            },
+            {
+              "type": "paragraph",
+              "p": "Wyobraźmy sobie pracownię odtwarzającą osłony maszyn z laminatu. W tym przykładzie wykonuje pojedyncze egzemplarze na podstawie zachowanego elementu. Zdjęcie i wymiary wystarczą do wstępnej oceny, a do ostatecznej wyceny potrzebne są oględziny. Firma nie pracuje na podstawie samego opisu przez telefon. Każde z tych ustaleń zmienia projekt."
+            },
+            {
+              "type": "heading",
+              "h": "Jak napisać brief, który zmieści się na kartce?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Podziel kartkę na cztery części. W każdej zapisz jedno zdanie, które handlowiec może potwierdzić. Poniżej wypełniony wzór dla naszej fikcyjnej pracowni."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Kto otwiera stronę?** Osoba odpowiedzialna za utrzymanie ruchu ma pękniętą osłonę, której dostawca maszyny już nie sprzedaje.",
+                "**Co ją zatrzymuje?** Nie ma rysunku technicznego i spodziewa się, że wykonawca przyjmie tylko zamówienie seryjne.",
+                "**Co możemy pokazać?** Na jednym zdjęciu ułożymy obok siebie uszkodzony wzór i gotowy element. Podpis wyjaśni, które mocowania odtworzono.",
+                "**Co chcemy dostać w odpowiedzi?** Zdjęcie całego elementu, orientacyjne wymiary oraz adres do odpowiedzi."
+              ],
+              "copyLabel": "Kopiuj plan briefu"
+            },
+            {
+              "type": "heading",
+              "h": "Pierwszy ekran przed zmianą i po niej"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Przed zmianą.** „Nowoczesne rozwiązania dla przemysłu”. Niżej fotografia hali i przycisk „Poznaj nas”. Spróbuj odpowiedzieć na pytanie o jedną sztukę, korzystając wyłącznie z tych informacji."
+            },
+            {
+              "type": "paragraph",
+              "p": "**Po zmianie.** „Odtwarzamy osłony maszyn z laminatu już od jednej sztuki”. Pod nagłówkiem dopisz „Masz uszkodzoną część? Prześlij zdjęcie i przybliżone wymiary. Sprawdzimy, czy możemy ją odtworzyć bez rysunku technicznego”. Przycisk „Wyślij zdjęcie do oceny” otwiera krótki formularz."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy przycisku zarezerwuj miejsce na dopisek „Końcową cenę podamy po obejrzeniu części”. Przeczytaj całość na głos. Jeżeli sprzedawca musi od razu coś prostować, popraw zdanie, zanim zespół zacznie dobierać kolory."
+            },
+            {
+              "type": "heading",
+              "h": "Jak narysować makietę strony bez programu graficznego?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Złóż kartkę wzdłuż, żeby przypominała ekran telefonu. U góry wpisz gotowy nagłówek, opis i tekst przycisku. Niżej narysuj ramkę na zdjęcie porównawcze i dodaj podpis. Następna sekcja powinna odpowiadać na pytanie, jak przygotować część do oględzin. Informacje o zakładzie oraz technologii możesz rozwinąć dalej."
+            },
+            {
+              "type": "paragraph",
+              "p": "Na osobnej kartce rozrysuj błąd dodawania zdjęcia. Jak klient rozpozna, że plik jest za duży? Gdzie zobaczy dopuszczalny rozmiar? Po wybraniu mniejszego pliku powinien nadal widzieć wpisane wymiary i adres e-mail. Dopisz tę uwagę przy formularzu, żeby wykonawca mógł ją sprawdzić."
+            },
+            {
+              "type": "paragraph",
+              "p": "W projekcie strony Dejcomp Laminaty, widocznym na zdjęciu otwierającym artykuł, wyodrębniliśmy w menu technologię i certyfikaty. Dla kupca, który sprawdza kompetencje dostawcy przed wysłaniem dokumentacji, to inna droga przez stronę. Narysuj ją na swojej kartce drugim kolorem.",
+              "link": {
+                "href": "/blog/jak-wybrac-agencje-marketingowa-w-gdansku/",
+                "label": "Jak porównać oferty agencji na podstawie wspólnego briefu"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jak rozpoznać, że makieta jest gotowa do projektu graficznego?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Pokaż kartkę komuś spoza firmy. Powiedz „Potrzebujesz jednej osłony i nie masz dokumentacji. Co zrobisz?”. Zaznacz pierwsze miejsce, którego dotknie. Potem schowaj kartkę i zapytaj, jakie materiały przygotuje oraz kiedy pozna cenę."
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli rozmówca spodziewa się natychmiastowej wyceny, przesuń informację o oględzinach bliżej przycisku i powtórz próbę z kolejną osobą. Do projektu przekaż treść po poprawkach, przykładowe zdjęcie oraz zapis odpowiedzi. Ten sam scenariusz przyda się przy odbiorze gotowej strony.",
+              "link": {
+                "href": "/blog/audyt-ux-strony-na-telefonie/",
+                "label": "Jak przetestować działającą stronę na telefonie"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Gdy klient rozumie już ofertę, wybierz czynność, którą łatwiej pokazać niż opisać. Wtedy warto przetestować pierwszy interaktywny element.",
+              "link": {
+                "label": "Jak zaprojektować funkcjonalną animację na stronie",
+                "href": "/blog/strona-inna-niz-wszystkie-interaktywny-design/"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "strona-inna-niz-wszystkie-interaktywny-design",
+          "cat": "Interakcje",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Strona inna niż wszystkie.",
+          "titleIt": "Jak zaprojektować ruch, który coś wyjaśnia?",
+          "seoTitle": "Strona inna niż wszystkie. Jak zaprojektować interakcję",
+          "seoDescription": "Rozłóż na części animację z podstrony Proces KTB Media. Zaprojektuj własną interakcję, przygotuj spokojniejszy wariant i sprawdź, czy ułatwia wybór oferty.",
+          "lede": "Na stronie pracowni mebli możesz obrócić model szafki. Tylko czy po obrocie wiesz już, czy otworzysz szufladę obok zmywarki? Gdyby zamiast całej bryły poruszyć właśnie szufladą, ten sam gest mógłby rozstrzygnąć o wyborze produktu. Od takich pytań zaczynamy pracę nad ruchem na stronie WWW.",
+          "image": "/assets/web-nagare-studio.jpg",
+          "imageAlt": "Czarny ekran otwierający stronę Nagare Studio z dużą typografią i dwoma przyciskami pod opisem.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Co klient chciałby zrobić, gdyby stał obok Ciebie?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przypomnij sobie prezentację, podczas której klient zrozumiał coś dopiero po demonstracji. Co pokazałeś dłonią? Może odsunąłeś jedną próbkę od drugiej, wskazałeś ślad zużycia albo rozłożyłeś na stole kolejne wersje projektu. Zapisz ten gest i pytanie, na które odpowiedział."
+            },
+            {
+              "type": "paragraph",
+              "p": "Wybierz jedną parę. Dla producenta mebli będzie to wysunięcie szuflady i sprawdzenie prześwitu. Dla studia projektowego przesunięcie granicy pomiędzy szkicem i gotową realizacją. Na stronie Nagare Studio, którą widać na okładce, uwagę prowadzi już sam układ dużych słów na czarnym tle. W takim otoczeniu wystarczy poruszyć jednym elementem."
+            },
+            {
+              "type": "heading",
+              "h": "Jak działa interaktywna podstrona Proces KTB Media?"
+            },
+            {
+              "type": "paragraph",
+              "p": "W KTB chcieliśmy pokazać, ile kierunków może otworzyć jeden pomysł. Na środku strony umieściliśmy czarną kropkę z napisem „Zacznij Proces”. Po najechaniu kursorem kropka staje się złota. Kliknięcie otwiera pierwszą z trzech galaktyk. Przewijając, przechodzisz przez Strategię, Kreację i Digital.",
+              "link": {
+                "href": "/proces/",
+                "label": "Wypróbuj Proces KTB Media"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "W części Digital wybierz hasło „Mniej pól. Więcej »gotowe«”. Linia łączy wybrany punkt z notatką o formularzach. Z notatki możesz przejść do realizacji strony Grupy Janisz. Ponowne wybranie tego samego hasła zamyka opis. Zwróć uwagę, jak łatwo sprawdzić następny pomysł bez wracania na początek.",
+              "link": {
+                "href": "/realizacje/digital/grupa-janisz-www/",
+                "label": "Zobacz stronę Grupy Janisz w naszym portfolio"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Na komputerze rozłożyliśmy 57 haseł między trzy galaktyki. Na telefonie wybraliśmy po sześć na każdą. Sprawdź swój projekt podobnie. Wstaw najdłuższe prawdziwe etykiety, otwórz opis i zobacz, czy nadal da się wybrać sąsiednią pozycję."
+            },
+            {
+              "type": "heading",
+              "h": "Narysuj cztery klatki przed zamówieniem animacji"
+            },
+            {
+              "type": "paragraph",
+              "p": "Wróćmy do przykładowej szafki. Na czterech kartkach narysuj ten sam widok kuchni z góry. Pod każdym kadrem dopisz, co użytkownik widzi, co może zrobić i jaką informację zyska."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Spoczynek.** Widać zamknięte fronty i przycisk „Sprawdź otwieranie”. Opis podaje model oraz głębokość zabudowy.",
+                "**Wybór.** Użytkownik wybiera szerokość przejścia. Rysunek pokazuje, którego wymiaru dotyczy ustawienie.",
+                "**Ruch.** Po uruchomieniu demonstracji szuflada wysuwa się do pełnej długości. Kontur otwartych drzwi zmywarki pozostaje widoczny.",
+                "**Wynik.** Tekst podaje, czy elementy kolidują przy wybranych wymiarach. Można wrócić do ustawień i porównać drugi wariant."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Podaj kartki drugiej osobie. Niech sama ułoży je w kolejności i zaznaczy ołówkiem, gdzie nacisnęłaby ekran. Gdy zaczyna przesuwać palcem po rysunku, a planujesz obsługę przyciskiem, właśnie odkryłeś rozbieżność, którą możesz poprawić jeszcze na papierze."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przed publikacją poproś konstruktora o sprawdzenie geometrii. Jeżeli rysunek ilustruje tylko zasadę działania, napisz to przy nim i odeślij do dokumentacji technicznej. Klient musi wiedzieć, czy może na tej podstawie zamówić mebel."
+            },
+            {
+              "type": "heading",
+              "h": "Co zostaje, gdy wyłączysz ruch?"
+            },
+            {
+              "type": "paragraph",
+              "p": "W Procesie przycisk „Zatrzymaj ruch” uspokaja tło. Przy systemowym ograniczeniu animacji przejścia między galaktykami odbywają się bez efektu zbliżenia. Po wejściu do galaktyki po sześciu sekundach pojawia się też zaproszenie do kontaktu. Przytrzymanie go przez 2,5 sekundy otwiera stronę kontaktową. Zwykły link do kontaktu jest dostępny w nagłówku od początku."
+            },
+            {
+              "type": "paragraph",
+              "p": "W prototypie kuchni pokaż od razu ostatnią klatkę z opisem wyniku. Poproś pierwszą osobę o porównanie wymiarów w tej wersji, drugą w animowanej. Zapytaj, który wariant wybrałyby do własnej kuchni i dlaczego. Gdy odpowiedzi się rozchodzą, sprawdź, czy ruch nie zasłania najważniejszego wymiaru. Taka próba pomaga znaleźć błąd przed wdrożeniem.",
+              "link": {
+                "href": "/blog/audyt-ux-strony-na-telefonie/",
+                "label": "Jak przeprowadzić prosty audyt UX na telefonie"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "audyt-ux-strony-na-telefonie",
+          "cat": "Audyt UX",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Audyt UX strony na telefonie.",
+          "titleIt": "Czy klient dokończy sprawę jedną ręką?",
+          "seoTitle": "Audyt UX strony na telefonie. Test w 30 minut",
+          "seoDescription": "Sprawdź formularz, typografię, kontrast i szybkość strony mobilnej. Zobacz, jak czytać PageSpeed Insights i jak opisać błąd, żeby wykonawca mógł go odtworzyć.",
+          "lede": "Recepcja dostaje zgłoszenie „Na telefonie nie działa przycisk”. Na komputerze wszystko wygląda dobrze. Dopiero po wpisaniu numeru telefonu okazuje się, że przycisk zasłania klawiatura, a strony nie można przewinąć. Poniżej znajdziesz plan pierwszej kontroli i wzór zgłoszenia, które pozwoli odtworzyć taki błąd.",
+          "image": "/assets/web-autocentrum-lodz.jpg",
+          "imageAlt": "Strona AutoCentrum Elektronowa 18 z odrębnymi przyciskami do umówienia wizyty i wykonania telefonu.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Minuty 0–5. Wybierz jedno zadanie i właściwy adres"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przygotuj telefon i komputer. Wybierz podstronę, na którą trafiają klienci z reklamy lub wyszukiwarki. Otwórz ją w prywatnym oknie telefonu, żeby zobaczyć również komunikaty dla nowych osób. Zanotuj adres, model urządzenia, wersję przeglądarki i rodzaj połączenia."
+            },
+            {
+              "type": "paragraph",
+              "p": "Na stronie AutoCentrum Elektronowa 18 pokazanej na okładce widać dwie możliwości kontaktu. Kierowca może zadzwonić albo umówić wizytę. Do ćwiczenia wybierz jedną intencję. Przykładowe zadanie brzmi „Jest niedziela. Chcę zostawić prośbę o termin naprawy blacharskiej i wrócić do niej w poniedziałek”."
+            },
+            {
+              "type": "heading",
+              "h": "Minuty 5–12. Spróbuj wypełnić formularz kciukiem"
+            },
+            {
+              "type": "paragraph",
+              "p": "Daj telefon komuś, kto nie zna układu strony. Przeczytaj zadanie bez podpowiadania nazw przycisków. Zapisz pierwsze dotknięcie i miejsce, w którym osoba się zawahała. Powtórz próbę po obróceniu telefonu. Wysyłkę sprawdzaj w środowisku testowym lub po uzgodnieniu z recepcją."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Klawiatura.** Dotknij ostatniego pola. Czy nadal widać etykietę i czy da się przewinąć do przycisku wysyłki?",
+                "**Pomyłka.** Wpisz niepełny adres e-mail. Czy komunikat wyjaśnia, co poprawić? Czy po poprawce reszta danych pozostaje na miejscu?",
+                "**Potwierdzenie.** Po kontrolnej wysyłce sprawdź wiadomość po stronie firmy. Czy klient wie, że wysłał prośbę o termin, czy ma już potwierdzoną wizytę?"
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Minuty 12–20. Sprawdź typografię, kontrast i miejsca dotyku"
+            },
+            {
+              "type": "paragraph",
+              "p": "Na komputerze otwórz widok responsywny w narzędziach deweloperskich i ustaw szerokość 320 pikseli CSS. Przy zwykłym pionowym układzie artykułu sprawdź, czy tekst da się czytać bez przewijania na boki. Osobno powiększ tekst do 200%. Szukaj uciętych nagłówków, nakładających się etykiet i znikających funkcji."
+            },
+            {
+              "type": "paragraph",
+              "p": "Wybierz najjaśniejszy szary opis oraz komunikat błędu. Odczytaj kolory tekstu i tła w inspektorze przeglądarki i sprawdź je w kalkulatorze kontrastu. WCAG 2.2 na poziomie AA wymaga co do zasady minimum **4,5:1 dla zwykłego tekstu** i 3:1 dla dużego. Na fotografii sprawdź też fragment, na którym napis jest najmniej widoczny."
+            },
+            {
+              "type": "paragraph",
+              "p": "Zmierz aktywny obszar ikony zamykania, łącznie z wewnętrznymi odstępami przycisku. Kryterium 2.5.8 wskazuje minimum 24 × 24 piksele CSS i przewiduje wyjątki, między innymi dla odpowiednio oddalonych celów. Do protokołu wpisz konkretne wymiary i odległość od sąsiedniego przycisku. To wstępna kontrola wybranych kryteriów, a pełna ocena dostępności wymaga szerszych testów.",
+              "link": {
+                "href": "https://www.w3.org/TR/WCAG22/",
+                "label": "Kryteria WCAG 2.2 w standardzie W3C"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Minuty 20–26. Jak czytać PageSpeed Insights?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Wklej publiczny adres podstrony do PageSpeed Insights i wybierz telefon. Sprawdź, czy dane użytkowników z ostatnich 28 dni dotyczą tego adresu, czy całej witryny w obrębie tego samego protokołu, hosta i portu. Gdy brakuje pomiarów dla konkretnego adresu, zaznacz to w notatce. Osobny test laboratoryjny pomoże szukać przyczyny.",
+              "link": {
+                "href": "https://developers.google.com/speed/docs/insights/v5/about",
+                "label": "Jak Google opisuje dane w PageSpeed Insights"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Dla telefonów odczytaj 75. percentyl każdego dostępnego wskaźnika. Progi dobrego wyniku to **LCP do 2,5 s** dla wyświetlenia największego elementu treści, **INP do 200 ms** dla reakcji na interakcje i **CLS do 0,1** dla stabilności układu. Gdy problemem jest LCP, sprawdź, który element wskazał test laboratoryjny.",
+              "link": {
+                "href": "https://web.dev/articles/vitals",
+                "label": "Jak interpretować Core Web Vitals"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Minuty 26–30. Wyślij jedno zgłoszenie do poprawy"
+            },
+            {
+              "type": "paragraph",
+              "p": "Adres [URL]. Urządzenie i przeglądarka [wersje]. Po otwarciu [formularza] i wpisaniu [numeru] klawiatura zakrywa [przycisk]. Nie mogę przewinąć ekranu. Oczekuję dostępu do przycisku bez utraty danych. Sprawdzone [liczba prób].",
+              "copyLabel": "Kopiuj wzór zgłoszenia"
+            },
+            {
+              "type": "paragraph",
+              "p": "Dołącz nagranie z fikcyjnymi danymi. Po poprawce wykonaj dokładnie te same kroki.",
+              "link": {
+                "href": "/blog/projektowanie-strony-www-od-briefu-do-makiety/",
+                "label": "Jak zaplanować ekran formularza na etapie makiety"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "vibe-coding-od-pomyslu-do-prototypu",
+          "cat": "Vibe coding",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Vibe coding w firmie.",
+          "titleIt": "Zbuduj i sprawdź listę pakowania z AI.",
+          "seoTitle": "Vibe coding w praktyce. Prototyp z AI krok po kroku",
+          "seoDescription": "Skopiuj prompt, zbuduj z AI listę pakowania i sprawdź ją na pięciu próbach. Zobacz, co przekazać programiście, zanim podłączysz narzędzie do sklepu.",
+          "lede": "Z półki trzeba zdjąć pięć filtrów. Dwa trafią do jednej paczki, trzy do drugiej. Jeśli aplikacja pokaże tylko sumę, magazynier będzie musiał wrócić do zamówień. Ten drobiazg dobrze pokazuje, jak rozmawiać z AI o programie, który ma komuś ułatwić codzienną pracę.",
+          "image": "/assets/digital-ktbtask-tabela.webp",
+          "imageAlt": "Tabela zadań z filtrami w aplikacji KTBtask.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Jak wybrać pierwsze zadanie do vibe coding?"
+            },
+            {
+              "type": "paragraph",
+              "p": "W tym ćwiczeniu opisujesz działanie narzędzia zwykłym językiem, a asystent AI przygotowuje kolejne wersje kodu. Wybierz czynność, którą umiesz wykonać samodzielnie na kartce. Wtedy masz z czym porównać wynik. Zacznij od przygotowania listy pakowania dla dwóch fikcyjnych zamówień."
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że jedna osoba zbiera produkty z półek, a druga rozdziela je do paczek. Pierwsza chce widzieć łączną liczbę sztuk każdego produktu. Drugiej zależy na numerze paczki i liczbie sztuk w środku. Ustal też, co oznacza zaznaczenie pola „Spakowano”. W naszym przykładzie potwierdza włożenie całej pozycji do właściwej paczki."
+            },
+            {
+              "type": "heading",
+              "h": "Przygotuj trzy wiersze danych próbnych"
+            },
+            {
+              "type": "paragraph",
+              "p": "Skopiuj poniższe wartości do pustego pliku tekstowego, każdą w osobnym wierszu, bez punktorów. Pierwsza kolumna to zamówienie, druga to kod części, trzecia to liczba sztuk. Wszystkie dane są wymyślone."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Z101,F01,2",
+                "Z101,U07,1",
+                "Z102,F01,3"
+              ],
+              "copyLabel": "Kopiuj dane testowe"
+            },
+            {
+              "type": "paragraph",
+              "p": "Najpierw policz wynik ręcznie. Z półki zbierasz **pięć sztuk F01 i jedną U07**. Do paczki Z101 wkładasz dwa filtry F01 i jedną uszczelkę U07. Do Z102 wkładasz trzy filtry F01. W obu paczkach jest łącznie sześć sztuk, ale tylko trzy pozycje do potwierdzenia."
+            },
+            {
+              "type": "heading",
+              "h": "Gotowy prompt do skopiowania"
+            },
+            {
+              "type": "paragraph",
+              "p": "„Zaprojektuj demonstracyjną listę pakowania po polsku jako pojedynczy lokalny plik HTML. Ma działać bez sieci, zewnętrznych bibliotek, zapisywania danych i połączenia ze sklepem. Dodaj pole do wklejenia tekstu bez nagłówka i przycisk Przelicz. Każdy niepusty wiersz ma zawierać trzy wartości rozdzielone przecinkiem. Wymagam numeru zamówienia, kodu produktu i całkowitej liczby sztuk od 1 do 99. Odrzuć powtórzenie pary zamówienie i produkt. W razie błędu pokaż numer wiersza i powód. Zablokuj pakowanie do poprawy. Pokaż sumy według produktu oraz pozycje według zamówienia. Każda pozycja ma osobne pole Spakowano. Pokaż liczbę potwierdzonych pozycji i wszystkich pozycji. Po zmianie danych usuń stare wyniki i zaznaczenia. Przed napisaniem kodu opisz zachowanie ekranu i zapytaj o niejasności”.",
+              "copyLabel": "Kopiuj prompt"
+            },
+            {
+              "type": "heading",
+              "h": "Pięć prób przed pierwszym pokazem"
+            },
+            {
+              "type": "paragraph",
+              "p": "Po sprawdzeniu kodu z programistą uruchom plik w odizolowanym środowisku testowym. W kolejnych próbach wracaj do trzech oryginalnych wierszy."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Sumy.** Wklej zestaw i wybierz „Przelicz”. Sprawdź podział na paczki i licznik 0 z 3.",
+                "**Ten sam produkt.** Zaznacz F01 w Z101. Licznik ma wskazać 1 z 3. F01 w Z102 pozostaje niezaznaczony.",
+                "**Duplikat.** Wklej pierwszy wiersz ponownie jako czwarty. Narzędzie ma wskazać wiersz 4 i zablokować pakowanie.",
+                "**Błędna liczba.** W drugim wierszu wpisz 1.5 zamiast 1. Oczekujesz komunikatu o wymaganej liczbie całkowitej w wierszu 2.",
+                "**Korekta zamówienia.** Po zaznaczeniu wszystkich pozycji zmień 3 na 4 w ostatnim wierszu. Stary wynik znika. Po przeliczeniu F01 ma sześć sztuk, a licznik wraca do 0 z 3."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Co oddać programiście do przeglądu?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przekaż plik, dane, pięć oczekiwanych wyników i zapis rozbieżności. Przy błędzie opisz kolejność kliknięć. GitHub w dokumentacji Copilota zwraca uwagę, że kod wygenerowany przez AI może wyglądać poprawnie i nadal błędnie realizować zadanie. Zleć przegląd i testy przed użyciem prawdziwych danych.",
+              "link": {
+                "label": "Jak GitHub zaleca sprawdzać kod wygenerowany przez AI",
+                "href": "https://docs.github.com/en/copilot/responsible-use/agents"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Daj prototyp osobie pakującej. Jeżeli odkłada telefon, żeby policzyć sztuki w połowie pozycji, zapytaj o częściowe pakowanie. Taką obserwację wpisz do kolejnej wersji. Podobnie w KTBtask uporządkowaliśmy pracę wokół tabeli zadań, filtrów i kalendarza publikacji.",
+              "link": {
+                "label": "Zobacz, jak zaprojektowaliśmy KTBtask",
+                "href": "/realizacje/digital/ktbtask/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Przed podłączeniem sklepu ustal, co nastąpi po odświeżeniu ekranu, kto może zmienić status i jak dwie osoby unikną pakowania tej samej paczki. W tym ćwiczeniu odświeżenie celowo usuwa postęp.",
+              "link": {
+                "label": "Jak dopasować panel do pracy zespołu",
+                "href": "/blog/wlasny-panel-administracyjny-czy-wordpress/"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "bezpieczenstwo-panelu-administracyjnego-strony",
+          "cat": "Bezpieczeństwo",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Bezpieczeństwo panelu administracyjnego.",
+          "titleIt": "Czy jutro otworzysz firmę?",
+          "seoTitle": "Jak zabezpieczyć panel administracyjny strony firmowej",
+          "seoDescription": "Sprawdź konta, logowanie wieloskładnikowe i plan aktualizacji strony. Przećwicz odtworzenie kopii zapasowej w odizolowanym środowisku testowym.",
+          "lede": "O ósmej otwierasz warsztat. Osoba, która zwykle przyjmuje rezerwacje, zgubiła telefon z aplikacją do logowania. Czy ktoś poza nią może sprawdzić grafik? A gdyby wczoraj zniknęła część rezerwacji, do której godziny potrafisz je odtworzyć? Odpowiedzi szukaj razem z administratorem, zanim któreś z tych pytań padnie przy kliencie.",
+          "image": "/assets/digital-serwisplus-zlecenia.webp",
+          "imageAlt": "Widok zleceń warsztatu w panelu aplikacji Serwis+.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Kto może zrobić co na stronie firmy?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Weź kartkę i wypisz systemy potrzebne do obsługi strony. Uwzględnij panel treści, hosting, domenę, pocztę i usługę kopii zapasowych. Przy każdym wpisz opiekuna, zastępcę, właściciela umowy oraz sposób odzyskania dostępu. Hasła i kody awaryjne trzymaj poza tą listą."
+            },
+            {
+              "type": "paragraph",
+              "p": "Porównaj spis z aktywnymi kontami. Każda osoba powinna korzystać z własnego loginu. Sprawdź z opiekunem, które zadania wykonuje konto byłego pracownika lub poprzedniej agencji. Przekaż potrzebne zasoby, odbierz zbędny dostęp i zakończ aktywne sesje tych kont. Przy zmianach w zespole wpisz ten krok do procedury przekazania obowiązków."
+            },
+            {
+              "type": "paragraph",
+              "p": "W aplikacji Serwis+ połączyliśmy pracę warsztatu z widokiem klienta. W podobnym projekcie zapisz osobno, kto może przygotować wycenę, kto zatwierdza zakres i komu wolno przeglądać historię konkretnego auta.",
+              "link": {
+                "label": "Zobacz, jak wygląda obsługa zleceń w Serwis+",
+                "href": "/realizacje/digital/serwisplus/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Poproś wykonawcę o wyniki testów tych uprawnień na fikcyjnych zleceniach. **Serwer powinien sprawdzać dostęp przy każdym żądaniu.** Samo schowanie przycisku w menu nie chroni danych.",
+              "link": {
+                "label": "Zasady kontroli dostępu według OWASP",
+                "href": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Co się stanie po utracie telefonu?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Włącz logowanie wieloskładnikowe (MFA), zwłaszcza dla administratorów oraz skrzynki używanej do odzyskiwania kont. Gdy usługa to umożliwia, wybierz klucz dostępu chroniony PIN-em lub biometrią i wymagający weryfikacji użytkownika. Taka konfiguracja utrudnia przejęcie konta przez fałszywą stronę logowania."
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli usługa wydaje jednorazowe kody odzyskiwania, przechowuj je w chronionym miejscu dostępnym także po utracie telefonu. Na koncie szkoleniowym przećwicz z opiekunem odzyskanie dostępu. Ustal, kto potwierdzi tożsamość zgłaszającego i kto unieważni dostęp utraconego urządzenia.",
+              "link": {
+                "label": "Zalecenia OWASP dotyczące MFA i odzyskiwania kont",
+                "href": "https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Kto odpowiada za aktualizacje?"
+            },
+            {
+              "type": "paragraph",
+              "p": "W WordPressie sprawdzaj wersje systemu, motywów i wtyczek. Przy własnym panelu poproś o wykaz używanych bibliotek i środowiska serwera. Ustal, kto śledzi informacje o poprawkach, jak pilnie wdraża krytyczne zmiany i do kogo trafia alert po nieudanej aktualizacji.",
+              "link": {
+                "label": "Zalecenia bezpieczeństwa WordPressa",
+                "href": "https://developer.wordpress.org/advanced-administration/security/hardening/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Przed zmianą potwierdź dostępność aktualnej kopii i plan powrotu do działającej wersji. Na środowisku testowym przejdź trzy codzienne zadania, na przykład logowanie, zmianę opisu usługi i zapis rezerwacji. Po wdrożeniu opiekun powinien potwierdzić działanie kluczowych funkcji."
+            },
+            {
+              "type": "heading",
+              "h": "Jak sprawdzić kopię bez ryzyka dla bieżących rezerwacji?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ustal, ile godzin wpisów firma może odtworzyć ręcznie i jak długo może obsługiwać klientów bez systemu. Jeśli rezerwacje trafiają do zewnętrznej usługi, sprawdź jej zasady osobno. Kopia strony może w ogóle nie zawierać grafiku. CISA zaleca przechowywanie zaszyfrowanych kopii krytycznych danych także offline i regularne próby ich odtwarzania.",
+              "link": {
+                "label": "Poradnik CISA o kopiach zapasowych, strona 5 (PDF)",
+                "href": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=5"
+              }
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Przygotuj próbę.** Poproś administratora o osobne, odizolowane środowisko z ograniczonym dostępem. Przed uruchomieniem kopii zablokuj wysyłkę powiadomień, płatności i połączenia z działającymi systemami.",
+                "**Odtwórz kopię.** Administrator przywraca potrzebne pliki, bazę i konfigurację w tej przestrzeni. Dla zespołu przygotowuje widok z fikcyjnymi lub zanonimizowanymi rekordami. Produkcyjna strona działa dalej.",
+                "**Sprawdź wynik.** Zanotuj godzinę rozpoczęcia, czas uzyskania działającego widoku i datę ostatniego potwierdzonego zapisu. Sprawdź zdjęcie usługi oraz zapis fikcyjnego terminu.",
+                "**Zamknij próbę.** Opiekun usuwa tymczasowe dane zgodnie z zasadami firmy. Zapisz brakujące elementy, osobę odpowiedzialną za poprawki i termin ponownego testu."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Na kolejnym spotkaniu poproś o jedno zdanie uzupełnione wynikami. „Próbę wykonaliśmy dnia […], odtworzyliśmy dane do godziny […], po […] minutach recepcja mogła ponownie pracować”. Porównaj te liczby z granicami, które firma ustaliła przed próbą.",
+              "link": {
+                "label": "Jak zaprojektować prosty panel dla pracowników",
+                "href": "/blog/wlasny-panel-administracyjny-czy-wordpress/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli pierwszy ekran powstał z pomocą AI, odtwórz typowe czynności na wymyślonych danych i zachowaj wyniki dla osoby sprawdzającej kod.",
+              "link": {
+                "label": "Vibe coding w praktyce. Lista pakowania z AI",
+                "href": "/blog/vibe-coding-od-pomyslu-do-prototypu/"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
           "slug": "marketing-automotive-strategia-dla-marki-motoryzacyjnej",
           "cat": "Marketing automotive",
           "date": "28 grudnia 2026",
@@ -532,6 +1561,14 @@ const COPY = {
                 "href": "/marketing-dla-warsztatu-samochodowego/",
                 "label": "Zaplanuj marketing warsztatu z KTB Media"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "W szczycie sezonu sprawdź też, ile osób nie dodzwoniło się podczas przyjęć. Dopisz do grafiku dwa krótkie okna na oddzwanianie.",
+              "link": {
+                "label": "Jak odzyskać nieodebrane połączenia w warsztacie",
+                "href": "/blog/nieodebrane-telefony-warsztat-samochodowy/"
+              }
             }
           ],
           "inlineImage": null
@@ -732,6 +1769,14 @@ const COPY = {
               "link": {
                 "href": "/blog/kampania-meta-ads-dla-warsztatu-case-study-budzet/",
                 "label": "Od formularza do rozmowy z klientem warsztatu"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy kierowaniu ruchu na własną stronę spróbuj wysłać formularz z telefonu. Czasem wystarczy sprawdzić, co zasłania klawiatura.",
+              "link": {
+                "label": "Audyt strony na telefonie w 30 minut",
+                "href": "/blog/audyt-ux-strony-na-telefonie/"
               }
             }
           ],
@@ -1133,6 +2178,14 @@ const COPY = {
               "link": {
                 "label": "Jak pracujemy z firmami z Gdańska",
                 "href": "/agencja-marketingowa-gdansk/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy zamówieniu strony poproś o pierwszą makietę na podstawie rozmowy z kupującym. Sprawdź, czy ułatwia przesłanie danych do wyceny.",
+              "link": {
+                "label": "Od briefu do makiety strony WWW",
+                "href": "/blog/projektowanie-strony-www-od-briefu-do-makiety/"
               }
             }
           ]
@@ -1556,6 +2609,14 @@ const COPY = {
                 "label": "Porozmawiaj z KTB o własnej aplikacji"
               },
               "type": "paragraph"
+            },
+            {
+              "type": "paragraph",
+              "p": "Gdy dużą część czasu pochłania obsługa strony, zacznij od pomiaru jednej częstej poprawki. Może wystarczyć prostszy ekran edycji.",
+              "link": {
+                "label": "Własny panel czy WordPress? Test jednej zmiany",
+                "href": "/blog/wlasny-panel-administracyjny-czy-wordpress/"
+              }
             }
           ],
           "dateISO": "2026-11-18",
@@ -1649,6 +2710,14 @@ const COPY = {
                 "label": "Omów swój proces ofertowania z KTB"
               },
               "type": "paragraph"
+            },
+            {
+              "type": "paragraph",
+              "p": "W serwisie punkt wyjścia często zmienia się po oględzinach. Zobacz, jak pokazać dopłatę, nową sumę i dwie godziny odbioru w jednej wiadomości.",
+              "link": {
+                "label": "Jak uzgodnić z kierowcą zmianę kosztorysu",
+                "href": "/blog/kosztorys-naprawy-warsztat-akceptacja-klienta/"
+              }
             }
           ],
           "dateISO": "2026-11-18",
@@ -3193,6 +4262,14 @@ const COPY = {
             },
             {
               "p": "Vibe coding nie jest ani zabawką, ani automatem do budowania firm. To bardzo mocna dźwignia. W dobrych rękach skraca miesiące do tygodni. Bez procesu potrafi jedynie szybciej wyprodukować chaos."
+            },
+            {
+              "type": "paragraph",
+              "p": "Wykonaj pierwsze ćwiczenie na dwóch fikcyjnych zamówieniach. Skopiuj dane i polecenie, a później sprawdź prototyp na pięciu próbach.",
+              "link": {
+                "label": "Vibe coding w praktyce. Lista pakowania z AI",
+                "href": "/blog/vibe-coding-od-pomyslu-do-prototypu/"
+              }
             }
           ],
           "inlineImage": "/assets/digital-ktbtask-tabela.webp",
@@ -3828,6 +4905,14 @@ const COPY = {
             },
             {
               "p": "Najlepsze realizacje łączą oba poziomy. Przyciągają uwagę, ale nie kończą się na efekcie „wow”. Pomagają sprzedawać, orientować się, rozpoznawać markę i produkować kolejne materiały bez chaosu. Właśnie dlatego projektowanie kosztuje więcej niż wygenerowanie jednej grafiki: kupujesz nie tylko obraz, lecz także zestaw decyzji, który ma działać długo po eksporcie pliku."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przetestuj tę samą zasadę w ruchu. Narysuj cztery klatki i sprawdź, co każda z nich wyjaśnia klientowi.",
+              "link": {
+                "label": "Jak zaprojektować funkcjonalną animację na stronie",
+                "href": "/blog/strona-inna-niz-wszystkie-interaktywny-design/"
+              }
             }
           ],
           "inlineImage": "/assets/case-tomex-brakes-3.jpg",
@@ -4907,6 +5992,14 @@ const COPY = {
               "link": {
                 "href": "/realizacje/gt-serwis-barniewice/",
                 "label": "Zobacz stronę i materiały dla GT Serwis"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Sprawdź, czy kierowca po wysłaniu formularza potrafi powiedzieć, czy wizyta jest już potwierdzona.",
+              "link": {
+                "label": "Jak zaprojektować rezerwację w serwisie",
+                "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/"
               }
             }
           ],
@@ -7921,6 +9014,10 @@ const COPY = {
           {
             "label": "Jak zaplanować reklamę serwisu opon",
             "href": "/blog/marketing-serwisu-opon-przed-sezonem/"
+          },
+          {
+            "label": "Jak zaprojektować rezerwację w serwisie",
+            "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/"
           }
         ],
         "slug": "marketing-dla-serwisu-samochodowego",
@@ -8191,6 +9288,10 @@ const COPY = {
           {
             "label": "Jak policzyć koszt pozyskania klienta z Google Ads",
             "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/"
+          },
+          {
+            "label": "Jak odzyskać nieodebrane połączenia w warsztacie",
+            "href": "/blog/nieodebrane-telefony-warsztat-samochodowy/"
           }
         ],
         "slug": "marketing-dla-warsztatu-samochodowego",
@@ -8374,6 +9475,10 @@ const COPY = {
           {
             "label": "Jak porównać oferty agencji marketingowych w Gdańsku",
             "href": "/blog/jak-wybrac-agencje-marketingowa-w-gdansku/"
+          },
+          {
+            "label": "Od briefu do makiety strony WWW",
+            "href": "/blog/projektowanie-strony-www-od-briefu-do-makiety/"
           }
         ],
         "slug": "agencja-marketingowa-gdansk",
@@ -9037,6 +10142,1035 @@ const COPY = {
       "titleIt": "journal.",
       "items": [
         {
+          "slug": "panel-warsztatu-zmiana-godzin-otwarcia",
+          "dateISO": "2026-12-28",
+          "image": "/assets/digital-ktbtask-kalendarz.webp",
+          "inlineImage": null,
+          "cat": "Garage admin",
+          "date": "28 December 2026",
+          "title1": "Change opening hours once.",
+          "titleIt": "How to design a garage admin panel",
+          "seoTitle": "Garage admin panel demo. Change opening hours once",
+          "seoDescription": "Try a garage admin panel for yourself. Preview one schedule change in three places, then test how to protect existing bookings and avoid conflicting hours.",
+          "imageAlt": "Team calendar view in the KTBtask application.",
+          "lede": "The technicians have training until ten on Tuesday. Reception updates the Contact page. The homepage still says 08:00 and a driver can pick 08:30 in the booking form. Here is how to design a small admin panel so the team enters that change just once.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Try changing the opening time"
+            },
+            {
+              "type": "paragraph",
+              "p": "Pick a day from the sample week and move opening time to 11:00. Read what the driver sees in three places. Then choose Closed. The schedule is fictional and you can experiment freely.",
+              "hoursDemo": true
+            },
+            {
+              "type": "paragraph",
+              "p": "The same decision produces three different messages. A short notice works on the homepage. On the Contact page, the driver wants the full time range. In the booking form they need to know when they can drop off the car. **Earliest possible arrival** means the time reception starts accepting vehicles. Availability still depends on the work already booked into the garage.",
+              "link": {
+                "label": "Distinguish a booking request from a confirmed appointment",
+                "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Step 1. Find every place that uses the schedule"
+            },
+            {
+              "type": "paragraph",
+              "p": "Open the site on your phone. Follow the customer journey from finding a garage to sending an enquiry. Note every place that displays a time. Include the footer, photos showing opening hours and the confirmation message sent after the form is submitted. Take a screenshot of each."
+            },
+            {
+              "type": "paragraph",
+              "p": "Write down who can update each item today. Mark which times are part of a picture, which are editable text and which come from the booking calendar. That immediately reveals where updating a field would leave an old time on a graphic."
+            },
+            {
+              "type": "paragraph",
+              "p": "List Google Business Profile and any external booking platform separately. The sample panel controls the garage’s own website. Unless you have a tested integration, give someone responsibility for updating and verifying the other listings.",
+              "link": {
+                "label": "Google Business Profile checklist for garages",
+                "href": "/blog/google-business-profile-dla-warsztatu-checklista/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Step 2. Keep regular hours separate from exceptions"
+            },
+            {
+              "type": "paragraph",
+              "p": "Our example garage accepts cars Monday to Friday from 08:00 to 17:00. The training session affects one Tuesday. Let reception create a dated exception so nobody needs to remember to undo the change in the evening."
+            },
+            {
+              "type": "paragraph",
+              "p": "Copy the following requirements into a project brief. Agree whether these hours apply to drop-offs, collections or both. This example only covers drop-offs."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Show the current drop-off hours and branch name for the selected date.",
+                "Allow reception to set a later opening time or close for the whole day.",
+                "Before saving, preview the homepage, contact details and booking form alongside a count of conflicting appointments.",
+                "Return to the normal schedule when the day ends. Record the change history and let staff undo the exception."
+              ],
+              "copyLabel": "Copy brief requirements"
+            },
+            {
+              "type": "heading",
+              "h": "Step 3. Check what happens to existing bookings"
+            },
+            {
+              "type": "paragraph",
+              "p": "Enter two arrivals in a test calendar, one at 08:30 and one at noon. Change opening time to 10:00. The panel should flag exactly one conflict. Reception calls the driver to agree on a solution. Publishing a website notice must never silently cancel or move an appointment."
+            },
+            {
+              "type": "paragraph",
+              "p": "Try a driver opening the form before the change and submitting it afterwards. The system needs to check availability again on submission and offer an alternative while preserving the details already entered. Run these tests with your developer on a staging site. The demo above only previews the messages."
+            },
+            {
+              "type": "heading",
+              "h": "How do you know the job got easier?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask someone from another shift to set the next exception without instructions. Time how long it takes to obtain a correct preview, count the screens they visit and check whether they can undo their change. If they have to search three menus or email the agency, you have a specific step to simplify.",
+              "link": {
+                "label": "Choosing an admin panel around everyday tasks",
+                "href": "/blog/wlasny-panel-administracyjny-czy-wordpress/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "wlasny-panel-administracyjny-czy-wordpress",
+          "cat": "Websites",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "A custom admin panel or WordPress?",
+          "titleIt": "Try changing one price.",
+          "seoTitle": "Custom admin panel or WordPress? A practical CMS test",
+          "seoDescription": "Sketch a simpler website admin panel using a workshop price change. Compare adapting WordPress with building a custom CMS and calculate the time saved.",
+          "lede": "Just before closing on Friday, a garage changes its wheel alignment price. The manager remembers the price list. The service page comes to mind on Monday, when a driver holds up a phone showing the old figure. That incident makes a useful starting point for designing a website admin panel.",
+          "image": "/assets/digital-gt-cennik.webp",
+          "imageAlt": "The price list on the GT Serwis Barniewice website designed by KTB Media.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "What makes the current editor difficult to use?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask someone at reception to schedule a price change for next Monday on a test copy of the site. Sit beside them and resist the urge to help. Note each time they open another tab, look for instructions or ask whether it is safe to press Save."
+            },
+            {
+              "type": "paragraph",
+              "p": "Then ask them to show you every place a driver will see the new price. If two pages disagree, find out where the figure lives. A polished form still leaves room for mistakes if someone has to copy the number into a second field."
+            },
+            {
+              "type": "paragraph",
+              "p": "Our work on the GT Serwis Barniewice website included a price list and individual service pages. Use that layout as a starting point for the exercise. The panel below is a design you can sketch yourself.",
+              "link": {
+                "label": "Explore the GT Serwis Barniewice project",
+                "href": "/realizacje/digital/gt-serwis-www/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "What belongs on a single sheet of paper?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Write **“Change a service price”** at the top. Add the controls in the order staff make decisions. Borrow the names they use in conversations with customers."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Service.** “Wheel alignment, passenger car”. Show the existing wording alongside it, “from PLN 180 incl. VAT”. All figures here are illustrative.",
+                "**New price.** Give the number 210 its own field and offer a choice of “from” or “fixed price”. Specify whether the figures include VAT.",
+                "**Effective from.** Enter the day, time and time zone. Add a plain sentence below the controls. “Customers will see the current price until Monday at 8 am.”",
+                "**Where will this appear?** Show two previews using the same value. One displays the price list row, the other the relevant section of the service page.",
+                "**What happens next?** Reception sees “Send for approval”. The manager sees the difference between versions and a “Schedule publication” button."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Now suppose the supplier withdraws the increase. Ask a second person to cancel the scheduled change. If they start entering the old price as another change, add a visible list of pending updates with a cancel action."
+            },
+            {
+              "type": "heading",
+              "h": "Does that screen require a custom CMS?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Often you can simplify the WordPress installation you already have. A developer can register a custom post type called Services with its own management screen. The price fields, scheduling rules and previews still need design work. If the team likes its editor, ask for a quote for that change first.",
+              "link": {
+                "label": "How WordPress handles custom post types",
+                "href": "https://developer.wordpress.org/plugins/post-types/registering-custom-post-types/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Consider a custom panel when reception spends all day in a workshop system and that is where the price gets set. If the system lets you retrieve the figure, your panel could display the workshop price and let staff edit only the customer description. Decide what visitors should see if the connection fails."
+            },
+            {
+              "type": "paragraph",
+              "p": "WordPress lets you enable automatic updates for individual plugins and themes. A custom build still needs someone to maintain libraries, apply patches and run tests. Ask who will check that staff can publish and reverse a price change after an update.",
+              "link": {
+                "label": "WordPress guidance on plugin and theme updates",
+                "href": "https://wordpress.org/documentation/article/plugins-themes-auto-updates/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "How much time could you recover?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Suppose staff make 12 changes a month and each one takes four minutes instead of eleven. Over a year that saves **12 × 7 × 12 = 1,008 minutes, or 16 hours and 48 minutes**. Time your own process including approval and verification on the site. Deduct any extra time spent maintaining the new setup.",
+              "link": {
+                "label": "Compare software ownership costs with subscriptions",
+                "href": "/blog/jak-zastapic-abonamenty-wlasnym-oprogramowaniem/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Before accepting the work, hand the panel to someone just back from holiday. Ask them to prepare a change, find its publication time and cancel it. When they can do that without phoning a manager, you have a concrete measure of an easier working day.",
+              "link": {
+                "label": "Check admin permissions and backups",
+                "href": "/blog/bezpieczenstwo-panelu-administracyjnego-strony/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Try changing a single setting at reception and see what happens in three places on the website. You can also close the garage for a day.",
+              "link": {
+                "label": "Try updating opening hours in a garage admin panel",
+                "href": "/blog/panel-warsztatu-zmiana-godzin-otwarcia/"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "nieodebrane-telefony-warsztat-samochodowy",
+          "dateISO": "2026-12-28",
+          "image": "/assets/case-20261029d-sergiej-auto-serwis-photo.webp",
+          "inlineImage": null,
+          "date": "28 December 2026",
+          "cat": "Customer service",
+          "title1": "Missed calls at the garage.",
+          "titleIt": "Who calls the driver back?",
+          "seoTitle": "Missed calls at the garage. A workshop callback guide",
+          "seoDescription": "Set up a callback rota, spot repeat calls and track visits booked by phone. Includes a service adviser script and a worked example for independent garages.",
+          "imageAlt": "Cars on lifts inside the Sergiej Auto Serwis workshop.",
+          "lede": "A driver rings the garage at 8.04, again at 8.11 and once more at 8.19. At 8.25 a service adviser answers and books the car in. Half an hour later a colleague spots three missed calls and rings the same customer. How can you save everyone that extra conversation?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Which callers are still waiting?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Open yesterday’s call log and the appointments diary. For each missed call, look for a later conversation about the same issue from that number. Check website enquiries too. A driver may have sent a form before work and spoken to reception during a break."
+            },
+            {
+              "type": "paragraph",
+              "p": "Start with a single list shared by the people who deal with customers. Give each enquiry its own row. A phone number helps you spot repeats, although a fleet manager might use one number to book several vehicles. Leave the subject open until you know why someone rang."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**First call and contact.** Record the time and a link to the customer record or the call in your phone system.",
+                "**Reason.** A new booking, a car already in the workshop, a change of date or a question still to be identified.",
+                "**Owner and next action.** Name the person calling back and set a time to review the outcome.",
+                "**Outcome.** Add the time you spoke and a booking reference or a short reason for closing the enquiry."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "How do you handle callbacks with one person on reception?"
+            },
+            {
+              "type": "paragraph",
+              "p": "For three days, mark the quarter-hour periods when it is hard to answer. If the queue is longest between 8.00 and 8.30, set aside the first ten minutes after morning drop-offs for callbacks. Check the list again before the next collection. If you run out of time, agree which enquiries a colleague will pick up."
+            },
+            {
+              "type": "paragraph",
+              "p": "Give everyone the same handover rule. Put your name against the enquiry before you dial. If the customer rings again, whoever answers updates that very row. At handover, flag any outstanding calls where a customer has been promised an update at a particular time."
+            },
+            {
+              "type": "heading",
+              "h": "What do you say when you call back?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Try a short opening question. “Good morning, it’s [name] from [garage]. I’m returning your call from earlier. Has anyone here already helped you with that?” If they have, thank them and update the record. Otherwise, these three examples can help bring the conversation to a useful close."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**New appointment.** “We can take the car in on Tuesday at 9.00 or Wednesday at 11.30. Which would you like me to book?”",
+                "**Car already in the workshop.** “I’ll check the job with the technician. I’ll call you by 1 pm even if we’re still waiting for the part.”",
+                "**Bad time to talk.** “Would you like me to ring after 3 pm or would you prefer to pick a callback window on our website?”"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "If you cannot reach the caller, log the time of the attempt. The team could agree to try once more at a different time of day. Give customers a place to specify when they can answer in the online form.",
+              "link": {
+                "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/",
+                "label": "Design a mobile service appointment request"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "How many visits came from callbacks?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Try this worked example with your own numbers.** A garage recorded 30 missed calls covering 22 separate enquiries. Six people got their answer before reception called back. Of the 16 remaining enquiries the adviser reached 12 people, a contact rate of 75%. The reasons for the other four calls are still unknown."
+            },
+            {
+              "type": "paragraph",
+              "p": "Eight of the 12 conversations concerned a new appointment. Five customers booked and four came in. The booking rate among identified new enquiries was **5 out of 8, or 62.5%**. When reviewing an advertising campaign, count completed jobs only where you can link the job to that campaign.",
+              "link": {
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/",
+                "label": "Calculate the cost of a new customer from Google Ads"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "After a week, check which time slots leave the most enquiries waiting until the following day. Move one callback period and measure again. If most people call to ask about collection, try sending a progress update at a time agreed with the customer.",
+              "link": {
+                "href": "/blog/kosztorys-naprawy-warsztat-akceptacja-klienta/",
+                "label": "How to explain a change to a repair estimate"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "kosztorys-naprawy-warsztat-akceptacja-klienta",
+          "dateISO": "2026-12-28",
+          "image": "/assets/case-20261029d-wiktorowicz-hero.webp",
+          "inlineImage": null,
+          "date": "28 December 2026",
+          "cat": "Workshop management",
+          "title1": "Car repair estimates.",
+          "titleIt": "How to ask customers about extra work",
+          "seoTitle": "Garage repair estimates. A customer approval template",
+          "seoDescription": "Show the extra charge, revised total and collection time in one message. A worked garage estimate with labour costs and customer replies for service advisers.",
+          "imageAlt": "Work in progress on a car at Auto Serwis Wiktorowicz.",
+          "lede": "“One more filter at PLN 85. Shall we go ahead?” The driver replies “yes” and finds an extra PLN 123 on the bill at collection. The adviser quoted the part. The customer thought the price covered fitting too. How can you clear that up before work begins?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "What belongs in the original estimate?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Find a completed job that took two calls to explain. Remove personal details and ask a colleague from another shift to read the customer message. Can they tell you the final price and when the car will be ready? If they need to open the workshop system, find out what was missing from the message."
+            },
+            {
+              "type": "paragraph",
+              "p": "Try this with an oil change. **All prices, quantities and times below are illustrative.** Prices include tax and use Polish złoty. The labour rate is PLN 190 per hour. The garage selects the materials and estimates the time for the specific vehicle."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Engine oil.** Four litres at PLN 45 per litre come to PLN 180.",
+                "**Oil filter.** One filter costs PLN 45.",
+                "**Labour for the oil and filter change.** Half an hour at PLN 190 per hour comes to PLN 95.",
+                "**Original estimate.** The customer approved PLN 320 including tax and agreed to collect the car at 3 pm."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "How much does the extra job add?"
+            },
+            {
+              "type": "paragraph",
+              "p": "In our example, the driver had also asked about a cabin filter replacement. The adviser has checked availability. The filter costs PLN 85 and fitting takes an extra 0.2 hours. Multiply 0.2 by 60 to get 12 minutes. Labour adds PLN 38."
+            },
+            {
+              "type": "paragraph",
+              "p": "Put two figures side by side on the customer’s screen. **The additional charge is PLN 123 and the revised total is PLN 443 including tax.** If the two jobs share any steps, ask the technician how much extra time is required. Check when the supplier can deliver. That could have a bigger impact on collection time than fitting the filter."
+            },
+            {
+              "type": "heading",
+              "h": "How do you write a message about a revised estimate?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Adapt this template to fit a phone screen. Keep the two totals, the job reference and the collection time for each option. Check that the reply deadline leaves time to place the order with the supplier."
+            },
+            {
+              "type": "paragraph",
+              "p": "“Job 24, estimate 2. Your agreed oil and oil filter change is PLN 320, with collection at 3 pm. We can replace the cabin filter for an extra PLN 123 including fitting. **A** – keep the original PLN 320 and 3 pm collection. **B** – PLN 443 in total including tax, collect at 4 pm. Please reply A or B by 11.30 am so we can arrange delivery.”",
+              "copyLabel": "Copy message"
+            },
+            {
+              "type": "paragraph",
+              "p": "For Service+ we linked the workshop job to a customer notification, a breakdown of the work and an approval step. You can explore the project below. The prices and messages in this guide are examples for your team to practise with.",
+              "link": {
+                "href": "/realizacje/digital/serwisplus/",
+                "label": "Explore the Service+ workshop dashboard and customer app"
+              }
+            },
+            {
+              "type": "figure",
+              "image": "/assets/digital-serwisplus-wycena.webp",
+              "caption": "The estimate screen in the Service+ project by KTB Media."
+            },
+            {
+              "type": "heading",
+              "h": "What should the adviser record after a reply?"
+            },
+            {
+              "type": "list",
+              "list": [
+                "**The customer chooses B.** “Thanks for confirming both changes on job 24. The total is PLN 443 including tax. We’ll see you at 4 pm.” Update the technician and the person handing back the keys.",
+                "**The customer chooses A.** “We’ll stick with the oil and oil filter change at PLN 320 including tax. Your car will be ready at 3 pm.” Close the extra proposal.",
+                "**The reply says ‘OK’.** “Just checking which option to enter. Would you like A at PLN 320 or B at PLN 443?” Keep the extra work pending until the choice is clear.",
+                "**The order deadline has passed.** “The next delivery is tomorrow. Shall I check a convenient time for a separate visit?” Agree the new arrangements before ordering."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "At collection, check the invoice against the last approved set of work. For a week, record how often customers ask about the total, fitting or collection time. Move the answer to the most frequent question higher up in your next template.",
+              "link": {
+                "href": "/blog/automatyzacja-wycen-i-ofert-w-firmie-uslugowej/",
+                "label": "How to manage quotes and revisions in a service business"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "rezerwacja-online-na-stronie-serwisu-samochodowego",
+          "dateISO": "2026-12-28",
+          "image": "/assets/case-20261029-gt-serwis-barniewice-web.webp",
+          "inlineImage": null,
+          "date": "28 December 2026",
+          "cat": "Web design",
+          "title1": "Booking a garage visit.",
+          "titleIt": "Does the driver know if it’s confirmed?",
+          "seoTitle": "Online garage bookings. A mobile form walkthrough",
+          "seoDescription": "Build a mobile booking form for a garage. Try four sample fields, a confirmation message and a reception test covering double taps and connection loss.",
+          "imageAlt": "The GT Serwis Barniewice garage website designed by KTB Media.",
+          "lede": "On Sunday a driver picks Monday at 8 am and sees “Thanks for your enquiry”. On Monday morning the driver arrives with the keys. The service adviser has just opened the inbox and is about to check the diary. The same screen left two people expecting completely different things.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Step 1. Check what the website button actually does"
+            },
+            {
+              "type": "paragraph",
+              "p": "Submit a request on a test site and open the diary with a service adviser. Did the system hold a slot? Can a second driver still pick the same time? Use the answers to decide what to put on the button and on the next screen."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Appointment request.** If the adviser needs to assign a bay and work out how long the job will take, label the button “Request an appointment”. Tell the customer when to expect a reply.",
+                "**Online booking.** If the system takes the slot out of the available diary, use “Book appointment”. Once the booking succeeds, show the date, drop-off time, address and how to reschedule."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "For GT Serwis Barniewice, we connected service descriptions, pricing and the workshop gallery to a shared enquiry form. The driver selects a service, enters vehicle details and leaves contact information. The exercise below uses that type of journey to help you test your own appointment request form.",
+              "link": {
+                "href": "/realizacje/digital/gt-serwis-www/",
+                "label": "Explore the GT Serwis Barniewice website project"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Step 2. Sketch four fields on a phone-sized piece of paper"
+            },
+            {
+              "type": "paragraph",
+              "p": "Picture a driver reading about air conditioning servicing. If they tap “Request an appointment” there, carry the selected service into the form and let them change it. They can see straight away whether they are asking the right team."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**What do you need?** Preselect “Air conditioning service”. Include “I’d like to describe a symptom” for drivers unsure which service they need.",
+                "**What do you drive?** Suggest “Make, model and year”. Ask reception which services can wait for more detail until it is time to order parts.",
+                "**When can you drop off the car?** Give an example such as “Tuesday or Wednesday before 9 am”. Explain that this is a preference.",
+                "**Which number should we call?** Open a phone keypad. Try pasting a number containing spaces and a country code."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "If the garage takes enquiries for several branches, display the selected address above the button. Carry the location through from a branch page and let the driver change it before sending."
+            },
+            {
+              "type": "heading",
+              "h": "Step 3. Write the confirmation before commissioning the design"
+            },
+            {
+              "type": "paragraph",
+              "p": "On Sunday, a driver needs to know whether to leave for the garage the next morning. Try sending a clear acknowledgment like this one. “We’ve received your air conditioning enquiry, reference 84. You asked for Tuesday or Wednesday before 9 am. **Your appointment is awaiting confirmation.** We’ll call by 11 am on Monday. Please wait for confirmation before travelling.”"
+            },
+            {
+              "type": "paragraph",
+              "p": "Check that reception can keep that promise, including around public holidays. In the adviser’s dashboard, group the reference number, service and reply deadline together. Add a “Take this enquiry” button so a colleague can see who is dealing with it.",
+              "link": {
+                "href": "/blog/nieodebrane-telefony-warsztat-samochodowy/",
+                "label": "Set up a workshop callback routine"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Step 4. Test the handover from phone to reception"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask someone outside the project to report air conditioning that is barely cooling. Give them a phone and dummy vehicle details. Let them find their own way through. Note where they go back a screen or reach for paperwork. Then try these four situations together."
+            },
+            {
+              "type": "list",
+              "list": [
+                "A digit is missing from the phone number. After the driver corrects the error, do all the other fields keep their contents?",
+                "The driver taps the button twice. Does the adviser see exactly one enquiry?",
+                "The connection drops during submission. Can the driver check what happened without creating another request?",
+                "An adviser picks up the enquiry. Can they see the preferred days and say when a reply is due?"
+              ],
+              "copyLabel": "Copy test checklist"
+            },
+            {
+              "type": "paragraph",
+              "p": "Finally, ask the driver when they plan to turn up. If they name a time while the diary still has no booking, return to the first screen and revise the wording. Hand this test to your web team along with the design feedback.",
+              "link": {
+                "href": "/marketing-dla-serwisu-samochodowego/",
+                "label": "How KTB Media works with garages"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Now change the opening time on one day. Do the booking form, homepage and contact page still agree?",
+              "link": {
+                "label": "Try updating opening hours in a garage admin panel",
+                "href": "/blog/panel-warsztatu-zmiana-godzin-otwarcia/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "projektowanie-strony-www-od-briefu-do-makiety",
+          "cat": "Web design",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "How do you design a company website?",
+          "titleIt": "From a customer call to a wireframe",
+          "seoTitle": "Company website design. From a brief to a wireframe",
+          "seoDescription": "Turn a sales call into a website brief, rewrite the first screen and sketch a mobile wireframe. Test it with a real task before signing off on the design.",
+          "lede": "“Can you make just one? I only have the broken cover and a photo.” A call like this tells a designer where to start on a manufacturer’s website. It suggests a headline, a photograph and the questions to put on an enquiry form. Let’s sketch the first screen together.",
+          "image": "/assets/web-dejcomp.jpg",
+          "imageAlt": "The Dejcomp Laminates website with a blue background and navigation links to technology, certificates and the gallery.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Reconstruct a conversation that led to an order"
+            },
+            {
+              "type": "paragraph",
+              "p": "Spend fifteen minutes with the person who answers the phone. Ask them to recall how a specific conversation began, leaving out customer details. Note the first question, the words the buyer used for the product and the information that made the salesperson decide to prepare a quote. Repeat the exercise with an enquiry the company had to decline."
+            },
+            {
+              "type": "paragraph",
+              "p": "Imagine a workshop that reproduces fibreglass machine covers. It accepts orders for single units if the customer still has the original part. A photo and rough dimensions are enough for a preliminary assessment. The workshop needs to inspect the part before it can quote. A description over the phone alone will not do. Each of these facts affects the design."
+            },
+            {
+              "type": "heading",
+              "h": "How do you write a one-page design brief?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Divide a sheet of paper into four boxes. In each, write a statement the sales team can verify. Here is a completed example for our fictional workshop."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Who opens the page?** A maintenance manager has a cracked cover that the machine supplier no longer sells.",
+                "**What might stop them?** They have no technical drawing and suspect the workshop only accepts production runs.",
+                "**What evidence can we show?** Photograph a broken original next to its replacement. Use the caption to explain which mounting points the team reproduced.",
+                "**What should the customer send?** A picture of the entire part, approximate dimensions and an email address for the reply."
+              ],
+              "copyLabel": "Copy brief outline"
+            },
+            {
+              "type": "heading",
+              "h": "The first screen before and after the rewrite"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Before.** “Innovative solutions for industry.” Under the headline sits a photograph of the factory floor and a button saying “About us”. Try to answer the question about a single unit using just this information."
+            },
+            {
+              "type": "paragraph",
+              "p": "**After.** “We reproduce fibreglass machine covers, even if you only need one.” Follow it with “Still have the broken part? Send a photo and approximate dimensions. We’ll check whether we can reproduce it without a technical drawing.” A button labelled “Send a photo for assessment” opens a short form."
+            },
+            {
+              "type": "paragraph",
+              "p": "Allow space beside the button for a line reading “We’ll confirm the price after inspecting the part.” Read the screen aloud to the salesperson. If they immediately qualify the promise, revise the copy before the team starts choosing colours."
+            },
+            {
+              "type": "heading",
+              "h": "How do you sketch a website wireframe on paper?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Fold the sheet lengthwise to approximate a phone screen. Write out the headline, supporting sentence and button label at the top. Draw a box for the comparison photograph and add the caption. Use the next section to explain how to prepare the part for inspection. More about the workshop and its manufacturing process can follow."
+            },
+            {
+              "type": "paragraph",
+              "p": "Use a second sheet to sketch a failed photo upload. How will the buyer know the file is too large? Where can they find the size limit? Their dimensions and email address should remain in place when they select a smaller file. Write that requirement beside the form so the developer can test it."
+            },
+            {
+              "type": "paragraph",
+              "p": "On the Dejcomp Laminates website shown at the top of this article, we gave technology and certificates separate places in the menu. A purchasing manager checking supplier credentials before sharing drawings needs a different route through the site. Trace that second route on your sketch in another colour.",
+              "link": {
+                "href": "/blog/jak-wybrac-agencje-marketingowa-w-gdansku/",
+                "label": "Compare agency proposals using the same brief"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "When is the wireframe ready for visual design?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Show your sketch to someone outside the company. Say “You need one cover and have no drawings. What would you do?” Mark the first place they point to. Put the paper away and ask what they would send and when they expect to know the price."
+            },
+            {
+              "type": "paragraph",
+              "p": "If they expect an instant quote, move the inspection note closer to the button and try again with someone else. Give the designer your revised copy, a sample photograph and the answers you recorded. Keep the same scenario for testing the finished website.",
+              "link": {
+                "href": "/blog/audyt-ux-strony-na-telefonie/",
+                "label": "Test your website on a phone"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Once the offer is clear, find one task that is easier to show than explain. That is a good starting point for testing an interaction.",
+              "link": {
+                "label": "How to design a useful website interaction",
+                "href": "/blog/strona-inna-niz-wszystkie-interaktywny-design/"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "strona-inna-niz-wszystkie-interaktywny-design",
+          "cat": "Interaction design",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "A website unlike any other.",
+          "titleIt": "What can movement explain?",
+          "seoTitle": "Interactive web design. How to give motion a purpose",
+          "seoDescription": "Explore the KTB Media Process page, sketch an interaction in four frames and test whether customers can make the same choice with motion turned off.",
+          "lede": "Imagine rotating a cabinet on a furniture website. Can you tell whether the drawer will open next to your dishwasher? Moving the drawer itself might answer the question that decides the sale. That is a useful starting point for designing motion on a website.",
+          "image": "/assets/web-nagare-studio.jpg",
+          "imageAlt": "The Nagare Studio website opens with large type on a black background and two buttons below the description.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "What would customers want to try if they stood beside you?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Think of a sales meeting when a demonstration made something click. What did you do with your hands? Perhaps you separated two samples, pointed out a wear mark or spread successive design drafts across the table. Write down the gesture and the question it answered."
+            },
+            {
+              "type": "paragraph",
+              "p": "Choose one pair. A furniture maker can extend a drawer to show clearance. A design studio can move a divider between a sketch and the finished project. On the Nagare Studio website shown above, the arrangement of large words against black already guides the eye. A single moving element can be enough in that setting."
+            },
+            {
+              "type": "heading",
+              "h": "How does the KTB Media Process page work?"
+            },
+            {
+              "type": "paragraph",
+              "p": "At KTB we wanted visitors to explore how many directions a single idea could take. We placed a black dot labelled “Start the Process” in the centre of the page. It turns gold on hover. Select it to enter the first of three galaxies. Scroll through Strategy, Creative and Digital.",
+              "link": {
+                "href": "/proces/",
+                "label": "Try the KTB Media Process page"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "In Digital, choose the idea about fewer form fields. A line connects the selected point to a note about forms. From there you can open our Grupa Janisz website project. Select the same idea again to close the note. Notice how you can inspect another option without having to start from the beginning.",
+              "link": {
+                "href": "/realizacje/digital/grupa-janisz-www/",
+                "label": "Explore the Grupa Janisz website project"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "On desktop we distributed 57 ideas across three galaxies. On a phone we selected six for each one. Try your own design with the longest labels you actually use. Open a description and check whether you can still select the option next to it."
+            },
+            {
+              "type": "heading",
+              "h": "Sketch four frames before commissioning the animation"
+            },
+            {
+              "type": "paragraph",
+              "p": "Return to the kitchen example. Draw the same overhead view on four sheets of paper. Under each frame, note what the visitor can see, what they can do and what they will learn."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**At rest.** The cabinet doors are closed. A “Check opening clearance” button sits beside the model name and cabinet depth.",
+                "**Choice.** The visitor selects the aisle width. A diagram indicates which measurement the setting controls.",
+                "**Motion.** Starting the demonstration extends the drawer fully. The outline of the open dishwasher door stays visible.",
+                "**Result.** A line of text explains whether the components overlap at the selected dimensions. The visitor can return to the settings and compare a second layout."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Hand the sheets to a colleague. Ask them to put the frames in order and mark where they would tap. If they try to drag the drawing while you are planning a button, you have just discovered a mismatch you can fix on paper."
+            },
+            {
+              "type": "paragraph",
+              "p": "Have a product engineer verify the geometry before publishing. If the drawing only illustrates how the mechanism works, say so beside the diagram and link to the technical specifications. Customers need to know whether they can order furniture based on what they see."
+            },
+            {
+              "type": "heading",
+              "h": "What remains when motion is turned off?"
+            },
+            {
+              "type": "paragraph",
+              "p": "On the Process page, “Pause motion” quietens the background. When the operating system requests reduced motion, moving between galaxies skips the zoom effect. Six seconds after entering the experience, an invitation to get in touch appears. Holding it for 2.5 seconds opens the contact page. A regular contact link is available in the header from the outset."
+            },
+            {
+              "type": "paragraph",
+              "p": "For the kitchen prototype, offer a static view that opens on the final frame with the result in words. Ask one person to compare dimensions in that version and another to try the animated one. Find out which layout they would choose for their kitchen and why. If their interpretations differ, check whether movement obscures a critical dimension. A small trial can reveal a problem before development.",
+              "link": {
+                "href": "/blog/audyt-ux-strony-na-telefonie/",
+                "label": "Run a practical mobile UX audit"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "audyt-ux-strony-na-telefonie",
+          "cat": "UX audit",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "A mobile website UX audit.",
+          "titleIt": "Can customers finish the task with one hand?",
+          "seoTitle": "Mobile website UX audit. A 30-minute checklist",
+          "seoDescription": "Test forms, typography, contrast and speed on a phone. Learn to read PageSpeed Insights and write a bug report your developer can reproduce.",
+          "lede": "The front desk receives a complaint. “The button doesn’t work on my phone.” Everything looks fine on desktop. Only when you type a phone number does the problem appear. The keyboard covers the button and the page won’t scroll. Here is a first check and a report format that can help your developer reproduce the issue.",
+          "image": "/assets/web-autocentrum-lodz.jpg",
+          "imageAlt": "The AutoCentrum Elektronowa 18 website with separate options to request an appointment and call the workshop.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Minutes 0–5. Pick one task and the right URL"
+            },
+            {
+              "type": "paragraph",
+              "p": "Have a phone and a computer ready. Choose a page customers reach from search or an ad. Open it in a private tab on the phone so you see first-visit messages too. Note the URL, phone model, browser version and connection type."
+            },
+            {
+              "type": "paragraph",
+              "p": "The AutoCentrum Elektronowa 18 website pictured above offers two options. Drivers can call or request an appointment. Pick one intention for your test. Try “It’s Sunday. I want to request a bodywork appointment and follow up on Monday.”"
+            },
+            {
+              "type": "heading",
+              "h": "Minutes 5–12. Try completing the form with your thumb"
+            },
+            {
+              "type": "paragraph",
+              "p": "Give the phone to someone unfamiliar with the layout. Read out the task without naming any buttons. Record their first tap and any hesitation. Rotate the phone and repeat. Only submit forms in a test environment or by prior arrangement with the front desk."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Keyboard.** Tap the final field. Can you still see its label and scroll to the submit button?",
+                "**Mistake.** Enter an incomplete email address. Does the message explain how to fix it? Does the rest of the form retain your input?",
+                "**Confirmation.** After a test submission, check what reaches the business. Can customers tell whether they have requested a time or secured a confirmed appointment?"
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Minutes 12–20. Check typography, contrast and touch targets"
+            },
+            {
+              "type": "paragraph",
+              "p": "On your computer, open the responsive view in browser developer tools and set the width to 320 CSS pixels. Try reading an ordinary vertical article without scrolling sideways. Separately, enlarge text to 200%. Look for clipped headings, overlapping labels and functions that disappear."
+            },
+            {
+              "type": "paragraph",
+              "p": "Find the palest grey description and an error message. Read their foreground and background colours in the browser inspector and enter them in a contrast checker. WCAG 2.2 Level AA generally requires **at least 4.5:1 for regular text** and 3:1 for large text. For text over photography, check the area where the lettering is hardest to see."
+            },
+            {
+              "type": "paragraph",
+              "p": "Measure the clickable area of the close icon, including button padding. Criterion 2.5.8 sets a 24 × 24 CSS pixel minimum with exceptions, including sufficiently spaced targets. Record the dimensions and distance to the neighbouring button. This initial review covers selected criteria. A full accessibility assessment requires more extensive testing.",
+              "link": {
+                "href": "https://www.w3.org/TR/WCAG22/",
+                "label": "Read the W3C WCAG 2.2 criteria"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Minutes 20–26. How do you read PageSpeed Insights?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Enter the public URL in PageSpeed Insights and select mobile. Check whether the last 28 days of real-user data cover this URL or the entire origin, meaning the same protocol, host and port. Note any missing page-level data. A separate lab test can help identify potential causes.",
+              "link": {
+                "href": "https://developers.google.com/speed/docs/insights/v5/about",
+                "label": "How Google reports PageSpeed Insights data"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Read the 75th percentile for each available mobile metric. Good thresholds are **LCP of 2.5 seconds or less** for displaying the largest content element, **INP of 200 ms or less** for responsiveness and **CLS of 0.1 or less** for visual stability. If LCP is a concern, identify which element the lab test flagged.",
+              "link": {
+                "href": "https://web.dev/articles/vitals",
+                "label": "How to interpret Core Web Vitals"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Minutes 26–30. Send one actionable report"
+            },
+            {
+              "type": "paragraph",
+              "p": "Page [URL]. Device and browser [versions]. After opening [form] and typing [phone number], the keyboard covers [button]. I cannot scroll. I expect to reach the button without losing my entries. Reproduced [number of attempts].",
+              "copyLabel": "Copy issue template"
+            },
+            {
+              "type": "paragraph",
+              "p": "Attach a recording using fictional data. Repeat the same steps after the fix.",
+              "link": {
+                "href": "/blog/projektowanie-strony-www-od-briefu-do-makiety/",
+                "label": "Plan a form at the wireframe stage"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "vibe-coding-od-pomyslu-do-prototypu",
+          "cat": "Vibe coding",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Vibe coding at work.",
+          "titleIt": "Build and test a packing list with AI.",
+          "seoTitle": "Vibe coding tutorial. Build a packing list with AI",
+          "seoDescription": "Copy a prompt, build a packing list prototype and run five checks with sample data. Learn what to hand to a developer before connecting your shop.",
+          "lede": "You need five filters from the shelf. Two go in one parcel and three in another. If an app only shows the total, the packer has to look up both orders again. That small detail is a useful starting point for describing a work tool to an AI assistant.",
+          "image": "/assets/digital-ktbtask-tabela.webp",
+          "imageAlt": "The task table with filters in the KTBtask application.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Which task should you try first?"
+            },
+            {
+              "type": "paragraph",
+              "p": "In this exercise you describe a tool in everyday language and an AI assistant writes successive versions of the code. Choose a job you can do on paper. That gives you an independent result to compare against. Start with a packing list for two fictional orders."
+            },
+            {
+              "type": "paragraph",
+              "p": "Suppose one person picks products from the shelves and another packs them. The picker needs a total for each product. The packer needs quantities for each parcel. Agree what ticking “Packed” means. Here it confirms that the full quantity for one line has gone into the correct parcel."
+            },
+            {
+              "type": "heading",
+              "h": "Prepare three lines of sample data"
+            },
+            {
+              "type": "paragraph",
+              "p": "Copy these values into a blank text file, one per line without bullet points. The columns hold the order number, part code and quantity. The data is fictional."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Z101,F01,2",
+                "Z101,U07,1",
+                "Z102,F01,3"
+              ],
+              "copyLabel": "Copy test data"
+            },
+            {
+              "type": "paragraph",
+              "p": "Work it out by hand. Pick **five F01 filters and one U07 seal**. Order Z101 takes two filters and one seal. Z102 takes three filters. Across both parcels there are six individual items but only three lines to confirm."
+            },
+            {
+              "type": "heading",
+              "h": "A prompt you can copy"
+            },
+            {
+              "type": "paragraph",
+              "p": "“Design a demonstration packing list in English as a single local HTML file. It must work offline without external libraries, saved data or a shop connection. Add a field for pasting text without a header and a Calculate button. Each non-empty line should contain three comma-separated values. Require an order number, a product code and a whole number from 1 to 99 for quantity. Reject duplicate order and product pairs. Show the line number and reason for each error. Block packing until corrected. Show totals by product and separate lines grouped by order. Give each line its own Packed checkbox. Display the number of confirmed lines out of all lines. Clear old results and selections when the input changes. Before writing any code, explain how the screen will work and ask about anything unclear.”",
+              "copyLabel": "Copy prompt"
+            },
+            {
+              "type": "heading",
+              "h": "Five checks before the first demonstration"
+            },
+            {
+              "type": "paragraph",
+              "p": "After reviewing the code with a developer, open the file in an isolated test environment. Start each check with the original three lines."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Totals.** Paste the sample and press Calculate. Check the parcel breakdown and the counter showing 0 of 3.",
+                "**Same product.** Tick F01 in Z101. The count should be 1 of 3. F01 in Z102 should remain unticked.",
+                "**Duplicate.** Repeat the first line as line four. The tool should flag line 4 and block packing.",
+                "**Invalid quantity.** Enter 1.5 instead of 1 in the second line. Expect a message asking for a whole number on line 2.",
+                "**Order correction.** Tick every line and change 3 to 4 on the last line. The old result disappears. Calculate again. Expect six F01 filters and a counter reset to 0 of 3."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "What should a developer review?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Share the file, the sample, all five expected results and any differences you observed. Describe the sequence of clicks behind each error. GitHub’s Copilot guidance notes that plausible AI-generated code can still misinterpret a task. Arrange human review and testing before using any real data.",
+              "link": {
+                "label": "GitHub guidance on reviewing AI-generated code",
+                "href": "https://docs.github.com/en/copilot/responsible-use/agents"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Hand the prototype to a packer. If they put the phone down to count items halfway through a line, ask about partial packing. Use that observation to plan the next version. In our own KTBtask project, we organised work around a task table, filters and a publishing calendar.",
+              "link": {
+                "label": "Explore the KTBtask design",
+                "href": "/realizacje/digital/ktbtask/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Before connecting a shop, agree what happens on refresh, who can update the status and how two people can avoid packing the same order. Refreshing deliberately clears progress in this exercise.",
+              "link": {
+                "label": "Design an admin panel around your team’s work",
+                "href": "/blog/wlasny-panel-administracyjny-czy-wordpress/"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "bezpieczenstwo-panelu-administracyjnego-strony",
+          "cat": "Security",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "How secure is your website admin panel?",
+          "titleIt": "Could you open for business tomorrow?",
+          "seoTitle": "How to secure your website admin panel and test backups",
+          "seoDescription": "Review account access, multi-factor authentication and updates. Rehearse restoring a website backup in isolation and measure the time to resume work.",
+          "lede": "Your garage opens at eight. The receptionist has lost the phone with the sign-in app. Can anyone else see the bookings? If yesterday’s entries disappeared, how far into the day could you recover them? Work through both questions with your administrator before a customer is waiting at the desk.",
+          "image": "/assets/digital-serwisplus-zlecenia.webp",
+          "imageAlt": "Workshop jobs in the Service+ application.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Who can do what on your website?"
+            },
+            {
+              "type": "paragraph",
+              "p": "List the services needed to run the site. Include the content editor, hosting, domain, email and backup provider. Record the person in charge, their deputy, the contract holder and how to recover access. Store passwords and recovery codes separately."
+            },
+            {
+              "type": "paragraph",
+              "p": "Compare the list with active accounts. Each person should have an individual login. Check whether a former employee’s or agency’s account still runs essential tasks. Transfer ownership of any resources you need, revoke unnecessary access and end active sessions on those accounts. Add this to your staff handover procedure."
+            },
+            {
+              "type": "paragraph",
+              "p": "Our Service+ project connects the workshop team and the customer. In a similar project, write down who can prepare an estimate, who approves the work and who may read the history of a particular vehicle.",
+              "link": {
+                "label": "Explore the Service+ workflow",
+                "href": "/realizacje/digital/serwisplus/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask your developer for the results of permission tests using fictitious jobs. **The server should check authorisation on every request.** Hiding a menu button alone leaves the underlying data unprotected.",
+              "link": {
+                "label": "OWASP guidance on authorisation",
+                "href": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "What happens if someone loses a phone?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Enable multi-factor authentication (MFA), especially for administrators and the email account used for recovery. Where supported, choose a passkey that requires user verification with a PIN or biometrics. This setup helps protect people against fraudulent sign-in pages."
+            },
+            {
+              "type": "paragraph",
+              "p": "If the service supplies single-use recovery codes, keep them somewhere secure that remains accessible without the phone. Practise recovery with your administrator using a training account. Agree who will verify the person’s identity and who will revoke access from the lost device.",
+              "link": {
+                "label": "OWASP on MFA and account recovery",
+                "href": "https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Who handles updates?"
+            },
+            {
+              "type": "paragraph",
+              "p": "For WordPress, check the versions of the core software, themes and plugins. For a custom panel, ask about the libraries and server environment it uses. Agree who monitors patch announcements, how quickly critical fixes are applied and who gets an alert if an update fails.",
+              "link": {
+                "label": "WordPress security guidance",
+                "href": "https://developer.wordpress.org/advanced-administration/security/hardening/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Before a change, confirm that you have a recent backup and a plan to return to a working version. On a test system, complete three routine tasks such as signing in, editing a service description and saving a booking. After deployment, the person responsible should confirm that key functions work."
+            },
+            {
+              "type": "heading",
+              "h": "How do you test a backup while keeping current bookings safe?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Decide how many hours of records staff could re-enter manually and how long you can serve customers without the system. Check the terms of any external booking service separately. Your website backup might contain no appointments at all. CISA recommends keeping encrypted offline backups of critical data and regularly testing recovery.",
+              "link": {
+                "label": "CISA backup guidance, page 5 (PDF)",
+                "href": "https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=5"
+              }
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Prepare.** Ask the administrator for an isolated environment with restricted access. Before starting the restored application, block outgoing notifications, payments and connections to live systems.",
+                "**Restore.** The administrator restores files, the database and configuration in that environment. Staff get a view with fictional or anonymised records. The live site stays online.",
+                "**Verify.** Record the start time, the time the system became usable and the timestamp of the last confirmed entry. Check a service photograph and save a fictional appointment.",
+                "**Close the exercise.** The administrator removes temporary data under company policy. List missing items, who will fix each issue and when to repeat the test."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "At the next meeting, ask for a single sentence filled in with the results. “We ran the exercise on […], recovered entries up to […] and had reception working again after […] minutes.” Compare the figures with the tolerances you agreed before the exercise.",
+              "link": {
+                "label": "Design a straightforward panel for your team",
+                "href": "/blog/wlasny-panel-administracyjny-czy-wordpress/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "If you built the first version with AI, repeat common tasks using fictional data and keep the results for the code reviewer.",
+              "link": {
+                "label": "Vibe coding tutorial. Build a packing list with AI",
+                "href": "/blog/vibe-coding-od-pomyslu-do-prototypu/"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
           "slug": "marketing-automotive-strategia-dla-marki-motoryzacyjnej",
           "cat": "Automotive marketing",
           "date": "28 December 2026",
@@ -9447,6 +11581,14 @@ const COPY = {
                 "href": "/marketing-dla-warsztatu-samochodowego/",
                 "label": "Plan your garage marketing with KTB Media"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "At peak times check how many calls were missed while customers were dropping off their cars. Set aside two short callback windows.",
+              "link": {
+                "label": "How to follow up missed calls in a garage",
+                "href": "/blog/nieodebrane-telefony-warsztat-samochodowy/"
+              }
             }
           ],
           "inlineImage": null
@@ -9647,6 +11789,14 @@ const COPY = {
               "link": {
                 "href": "/blog/kampania-meta-ads-dla-warsztatu-case-study-budzet/",
                 "label": "From form submission to a conversation with a garage customer"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "If the ad leads to your own site, submit the form from a phone. Check what happens when the keyboard opens.",
+              "link": {
+                "label": "A 30-minute mobile website audit",
+                "href": "/blog/audyt-ux-strony-na-telefonie/"
               }
             }
           ],
@@ -10048,6 +12198,14 @@ const COPY = {
               "link": {
                 "label": "How we work with companies in Gdańsk",
                 "href": "/agencja-marketingowa-gdansk/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "When commissioning a website, ask for a wireframe based on a real buyer conversation. Check how easily someone can request a quote.",
+              "link": {
+                "label": "From a brief to a website wireframe",
+                "href": "/blog/projektowanie-strony-www-od-briefu-do-makiety/"
               }
             }
           ]
@@ -10471,6 +12629,14 @@ const COPY = {
                 "label": "Discuss a custom application with KTB"
               },
               "type": "paragraph"
+            },
+            {
+              "type": "paragraph",
+              "p": "If website maintenance takes up too much time, measure a frequent edit. A simpler editing screen may be enough.",
+              "link": {
+                "label": "A custom admin panel or WordPress? A practical test",
+                "href": "/blog/wlasny-panel-administracyjny-czy-wordpress/"
+              }
             }
           ],
           "dateISO": "2026-11-18",
@@ -10564,6 +12730,14 @@ const COPY = {
                 "label": "Discuss your quotation workflow with KTB"
               },
               "type": "paragraph"
+            },
+            {
+              "type": "paragraph",
+              "p": "In a garage, the scope can change after inspection. Put the additional charge, the revised total and both collection times into one message.",
+              "link": {
+                "label": "How to get approval for a revised estimate",
+                "href": "/blog/kosztorys-naprawy-warsztat-akceptacja-klienta/"
+              }
             }
           ],
           "dateISO": "2026-11-18",
@@ -13474,6 +15648,10 @@ const COPY = {
           {
             "label": "How to compare marketing agency proposals in Gdańsk",
             "href": "/blog/jak-wybrac-agencje-marketingowa-w-gdansku/"
+          },
+          {
+            "label": "From a brief to a website wireframe",
+            "href": "/blog/projektowanie-strony-www-od-briefu-do-makiety/"
           }
         ],
         "slug": "agencja-marketingowa-gdansk",
@@ -13735,6 +15913,10 @@ const COPY = {
           {
             "label": "Calculating the cost of a new customer from Google Ads",
             "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/"
+          },
+          {
+            "label": "How to follow up missed calls in a garage",
+            "href": "/blog/nieodebrane-telefony-warsztat-samochodowy/"
           }
         ],
         "slug": "marketing-dla-warsztatu-samochodowego",
@@ -13823,6 +16005,10 @@ const COPY = {
           {
             "label": "Planning a tyre service campaign",
             "href": "/blog/marketing-serwisu-opon-przed-sezonem/"
+          },
+          {
+            "label": "Designing an online booking form for a garage",
+            "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/"
           }
         ],
         "slug": "marketing-dla-serwisu-samochodowego",

@@ -857,6 +857,8 @@ collections:
                             summary: '{{fields.p}}'
                             fields:
                               - { label: Tekst (obsługuje **bold** i _italic_), name: p, widget: text }
+                              - { label: "Etykieta przycisku kopiowania", name: copyLabel, widget: string, required: false }
+                              - { label: "Dodaj demo godzin otwarcia", name: hoursDemo, widget: boolean, default: false, required: false }
                               - label: Odsyłacz po akapicie
                                 name: link
                                 widget: object
@@ -872,6 +874,7 @@ collections:
                             summary: 'Lista ({{fields.list.length}} pozycji)'
                             fields:
                               - { label: Numer pierwszej pozycji (opcjonalny), name: start, widget: number, min: 1, value_type: int, required: false }
+                              - { label: "Etykieta przycisku kopiowania", name: copyLabel, widget: string, required: false }
                               - label: Punkty
                                 name: list
                                 widget: list
@@ -1436,6 +1439,8 @@ collections:
                             summary: '{{fields.p}}'
                             fields:
                               - { label: Text, name: p, widget: text }
+                              - { label: "Copy button label", name: copyLabel, widget: string, required: false }
+                              - { label: "Show opening hours demo", name: hoursDemo, widget: boolean, default: false, required: false }
                               - label: Link at the end of the paragraph
                                 name: link
                                 widget: object
@@ -1451,6 +1456,7 @@ collections:
                             summary: 'List'
                             fields:
                               - { label: Starting number (optional), name: start, widget: number, min: 1, value_type: int, required: false }
+                              - { label: "Copy button label", name: copyLabel, widget: string, required: false }
                               - label: Items
                                 name: list
                                 widget: list
