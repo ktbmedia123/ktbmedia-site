@@ -3,7 +3,8 @@
 - Domyślnie zaznaczony jest tylko Social Standard. Suwak pozwala wybrać 4–24 publikacje, domyślnie 8. Liczba postów, rolek i plansz relacji aktualizuje się w karcie, podsumowaniu i kopiowanej wycenie. Google Ads (2–6, domyślnie 4) i Meta Ads (2–4, domyślnie 3) można włączyć niezależnie.
 - Kalkulator pobiera ceny z zatwierdzonego eksportu. Między pakietami stosuje interpolację liniową. Od 12 publikacji obowiązuje stała stawka jednostkowa Pro. Do pełnych złotych zaokrąglana jest kwota miesięczna. Oszczędność odnosi się do stawki jednostkowej Standard. Bez zmian pozostały dodatki, progi godzin bonusowych i oddzielny budżet na emisję.
 - Pliki w scripts/service-card są łączone z eksportem przez pack-service-card.mjs. Po zmianach trzeba ponownie spakować kartę z dotychczasowym plikiem linku, wykonać prepare, wdrożyć przez GitHub i Netlify, a następnie wykonać publish zgodnie z opisem krótkiego adresu poniżej. Ceny i klucz nadal pozostają poza repozytorium.
-- Lokalnie przeszły `node --test scripts/service-card/quantity.test.cjs`, build, kontrola SEO 128 stron i 394 sprawdzenia w przeglądarce. Zweryfikowano też układ na szerokościach 320–1440 px. Po wdrożeniu sprawdzić oba adresy, noindex i zgodność kwot.
+- Lokalnie przeszły `node --test scripts/service-card/quantity.test.cjs`, build, kontrola SEO 128 stron i 394 sprawdzenia w przeglądarce. Zweryfikowano też układ na szerokościach 320–1440 px.
+- Wdrożono bd40840 przez GitHub i Netlify. Pod krótkim adresem potwierdzono identyczność dokumentu z przygotowanym lokalnie i powtórzono 394 sprawdzenia. Przetestowano przeciąganie wszystkich suwaków z symulacją dotyku. Obie wersje krótkiej ścieżki zwracają HTTP 200, noindex i no-store. Starszy link z kluczem również otwiera nową wersję. Przy następnej zmianie stawek ponownie sprawdzić progi, rabat i podsumowanie.
 
 ---
 
