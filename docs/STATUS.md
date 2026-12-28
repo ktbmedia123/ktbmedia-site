@@ -1,3 +1,14 @@
+# 28 grudnia 2026 — poradniki marketingowe i karta usług udostępniana linkiem
+
+- Do CMS dodano dziesięć poradników PL/EN z przykładami, obliczeniami i materiałami z realizacji. Tematy obejmują strategię automotive, zdjęcia aut, Google Shopping dla części, serwis opon, koszt klienta z Google Ads, jakość leadów z Meta Ads, social media B2B, influencerów, produkcję wideo i porównanie ofert agencji w Gdańsku.
+- Nowe wersje angielskie mają własne adresy. Dodano powiązania między artykułami, ofertami i realizacjami, poprawiono nagłówki bloga na wąskich ekranach i uzupełniono llms.txt. Mapa bloga zawiera 65 adresów.
+- Karta usług z eksportu ZIP pozostaje poza CMS, nawigacją, analityką i mapami. Pełny dokument z logo jest zaszyfrowany. Do przeglądarki trafia klucz z fragmentu udostępnionego linku. Meta robots i nagłówek X-Robots-Tag wyłączają indeksowanie. Każdy posiadacz pełnego linku może go przekazać.
+- Przy aktualizacji uruchom lokalnie `node scripts/pack-service-card.mjs <sprawdzony-zip> <prywatny-plik-z-linkiem>`. Oba pliki trzymaj poza repozytorium i katalogiem publikacji. Istniejący plik z pełnym linkiem pozwala zachować adres. Nowa nazwa pliku generuje nowy klucz. Zmiana klucza nie usuwa już pobranych kopii ani historii wersji.
+- Lokalnie przeszły build, kontrola SEO 108 stron i testy przeglądarkowe 20 wariantów. Dla karty sprawdzono 28 pozycji, sumy, progi, kopiowanie, wybór jednego pakietu, przejście do rachunku i odświeżenie. Sprawdzono szerokości od 320 do 1440 px, brak cen bez poprawnego linku i brak odwołań do analityki.
+- Do weryfikacji po publikacji przez GitHub i Netlify pozostają odpowiedzi produkcji i nagłówki. W kolejnej kontroli Search Console sprawdzić faktyczną indeksację i zapytania osobno dla obu języków.
+
+---
+
 # 18 listopada 2026 — sześć poradników o GEO, AI i aplikacjach dla firm
 
 - Opublikowano sześć artykułów w CMS po polsku i angielsku. Dwa artykuły dotyczą cytowania firmy i pomiaru widoczności, kolejne omawiają adopcję AI, ranking siedmiu porównywanych modeli, zastąpienie abonamentów i automatyzację wycen.

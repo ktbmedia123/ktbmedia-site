@@ -122,6 +122,1022 @@
       "titleIt": "redakcji.",
       "items": [
         {
+          "slug": "marketing-automotive-strategia-dla-marki-motoryzacyjnej",
+          "cat": "Marketing automotive",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Marketing automotive.",
+          "titleIt": "Co się dzieje między reklamą a montażem?",
+          "seoTitle": "Marketing automotive dla marki, dystrybutora i warsztatu",
+          "seoDescription": "Jak połączyć kampanię marki motoryzacyjnej z dostępnością u dystrybutora i pracą warsztatu? Przykład wdrożenia w regionie oraz sposób liczenia sprzedaży.",
+          "seoKeywords": [
+            "marketing automotive",
+            "marketing dla branży motoryzacyjnej",
+            "strategia marki motoryzacyjnej",
+            "sprzedaż przez dystrybutorów"
+          ],
+          "lede": "Kierowca pokazuje w warsztacie reklamę produktu. Doradca otwiera katalog hurtowni, a tam trzy prawie identyczne opakowania i termin dostawy za tydzień. Co z tego spotkania trafi do raportu marketingu? Najczęściej samo kliknięcie. Taką kampanię warto zaplanować od końca, zaczynając przy ladzie serwisu.",
+          "image": "/assets/case-pmo-lubricants-produkcja-foto.webp",
+          "imageAlt": "Produkcja zdjęć oleju silnikowego PMO w warsztacie.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Kto decyduje o zakupie produktu motoryzacyjnego?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy zakupie części lub materiału eksploatacyjnego decyzja może przejść przez kilka osób. Kierowca pyta o markę. Mechanik weryfikuje zastosowanie. Doradca wycenia usługę i zamawia produkt tam, skąd dostanie go na czas. Producent może pomóc każdej z tych osób, jeśli z góry ustali, na jakie pytanie musi odpowiedzieć."
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że marka chce zwiększyć sprzedaż jednej linii filtrów kabinowych przez niezależne serwisy. Pierwsze zadanie dla zespołu to próbny zakup. Wybierz trzy auta z tych, które warsztat regularnie przyjmuje. Poproś doradcę o wycenę, obserwuj, jak szuka numeru produktu, i zanotuj, w którym miejscu musi zadzwonić do hurtowni. Właśnie tam może się przydać nowy materiał."
+            },
+            {
+              "type": "heading",
+              "h": "Jedna linia produktów, trzy zestawy informacji"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ustal z dystrybutorem i warsztatem, jak brzmi pełna nazwa wariantu oraz jaki kod widać w ich systemach. Umieść te dane obok zdjęcia aktualnego opakowania. Potem rozdziel treść według tego, co odbiorca chce zrobić w danej chwili."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Kierowca** dostaje krótki film pokazujący, czym różnią się warianty, oraz adres punktu, w którym doradca zweryfikuje dobór do auta.",
+                "**Serwis** otrzymuje kartę z oznaczeniami, odnośnikiem do aktualnego katalogu zastosowań i odpowiedzią na częste pytanie o różnicę w cenie. Za zgodność techniczną odpowiada wskazany specjalista marki.",
+                "**Dystrybutor** potrzebuje przypisania kodów, informacji o zmianach opakowań i jasnego sposobu zgłaszania braków. Opiekun handlowy powinien wiedzieć, które serwisy kierują klientów do jego oddziału."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Jak połączyć Google Ads, social media i sprzedaż przez partnerów?"
+            },
+            {
+              "type": "paragraph",
+              "p": "W wyszukiwarce sprawdź, dokąd trafiają osoby wpisujące dokładny kod produktu. Jeśli pierwszą rzeczą, którą muszą zrobić po wejściu na stronę, jest ponowne wpisanie tego kodu, link prowadzi za daleko od celu. W reklamie na Facebooku lub Instagramie można pokazać rozmowę doradcy z klientem, a pod filmem skierować zainteresowanych do listy lokalnych serwisów.",
+              "link": {
+                "label": "Jak reklamować części w Google Shopping",
+                "href": "/blog/reklama-czesci-samochodowych-google-shopping/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Przed zwiększeniem wydatków wybierz jeden region i ustal rytm aktualizacji dostępności. Kto zgłosi, że promowany wariant właśnie się skończył? Kto zmieni odnośnik, jeśli najbliższy oddział nie przyjmuje zamówień? Ustal odpowiedzi podczas przygotowania kampanii. Inaczej telefon z pytaniem o dostawę odbierze osoba, która ma właśnie na podnośniku samochód klienta."
+            },
+            {
+              "type": "paragraph",
+              "p": "W KTB Media dla PMO Lubricants połączyliśmy kampanie Google Ads i Meta Ads, produkcję materiałów produktowych, relacje z wydarzeń i wsparcie partnerów B2B. W realizacji można obejrzeć, jak marka prezentuje produkt w warsztacie i w środowisku motorsportowym.",
+              "link": {
+                "href": "/realizacje/pmo-lubricants/",
+                "label": "Zobacz współpracę z PMO Lubricants"
+              }
+            },
+            {
+              "type": "figure",
+              "image": "/assets/case-20261029b-pmo-lubricants-work.webp",
+              "caption": "Przykłady komunikacji produktowej PMO Lubricants w różnych formatach."
+            },
+            {
+              "type": "heading",
+              "h": "Kiedy pełny magazyn oznacza udany start?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zależy, czy liczysz pierwsze zamówienie hurtowni, czy sprzedaż dalej. W przykładowym miesiącu oddział zaczyna z 40 sztukami, odbiera 100, a kończy z 65. Gdy nie było przesunięć, strat ani zwrotów, do odbiorców wyszło **75 sztuk**. Raport producenta może w tym samym czasie poprawnie pokazać sprzedaż 100 sztuk do oddziału."
+            },
+            {
+              "type": "paragraph",
+              "p": "Żeby ustalić, ile z tych 75 filtrów trafiło do samochodów, potrzebujesz jeszcze danych o zamkniętych zleceniach. Na próbę kilka partnerskich serwisów może raz w tygodniu przekazać sumę zamontowanych sztuk według kodu. Dopisz liczbę warsztatów, które faktycznie odesłały raport. Przy porównaniu miesięcy sprawdź też sezon, liczbę dni otwarcia i dostępność na półce."
+            },
+            {
+              "type": "heading",
+              "h": "Co zabrać na pierwsze spotkanie z agencją?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przygotuj jedno zapytanie klienta, kartę produktu, widok po zalogowaniu do katalogu partnera z zasłoniętymi danymi handlowymi i zbiorcze wyniki sprzedaży z jednego regionu. Na tej podstawie ustalimy, czy najpierw potrzebna jest sesja produktowa, poprawa sposobu wyszukiwania wariantów czy kampania pozyskująca nowe serwisy do sieci.",
+              "link": {
+                "href": "/marketing-dla-motoryzacji/",
+                "label": "Jak KTB Media prowadzi marketing dla motoryzacji"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "fotografia-motoryzacyjna-sesja-samochodu-na-sprzedaz",
+          "cat": "Fotografia motoryzacyjna",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Jak sfotografować samochód na sprzedaż?",
+          "titleIt": "Lista 20 ujęć na placu i w salonie",
+          "seoTitle": "Fotografia motoryzacyjna. 20 zdjęć samochodu na sprzedaż",
+          "seoDescription": "Jak zrobić zdjęcia samochodu do ogłoszenia i reklamy? Lista 20 kadrów, ustawienie aparatu, praca z odbiciami na lakierze i przykład z salonu Grupy Janisz.",
+          "seoKeywords": [
+            "fotografia motoryzacyjna",
+            "zdjęcia samochodów na sprzedaż",
+            "sesja samochodu",
+            "fotografia dla dealerów samochodowych"
+          ],
+          "lede": "„Czy na prawym boku jest rysa, czy to odbicie płotu?” Jeśli po obejrzeniu zdjęć kupujący musi o to zapytać, przed wyjazdem z placu zabrakło jednego kadru. Przy sesji samochodu na sprzedaż warto na chwilę wejść w rolę osoby, która ma do przejechania 200 kilometrów, żeby obejrzeć auto.",
+          "image": "/assets/case-grupa-janisz-dongfeng-wiatrak.webp",
+          "imageAlt": "Biały Dongfeng sfotografowany w całości na tle drewnianego wiatraka.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Które zdjęcie samochodu dać jako pierwsze?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zacznij od całego samochodu widzianego z przodu pod kątem. Kupujący rozpozna przód modelu, zobaczy linię nadwozia i rodzaj felg. Zostaw trochę miejsca wokół auta. Zmniejsz próbne zdjęcie na telefonie do rozmiaru miniatury w ogłoszeniu. Jeśli zza dachu wystaje latarnia albo sąsiedni samochód zlewa się ze zderzakiem, przestaw auto, zanim zaczniesz serię."
+            },
+            {
+              "type": "heading",
+              "h": "Jak ustawić aparat na placu?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli fotografujesz kompaktowego SUV-a, zacznij w jasnym cieniu dużego budynku. Ustaw samochód tak, żeby na jego boku pojawiło się długie, jasne odbicie nieba. Stań siedem do ośmiu metrów od auta, pod kątem mniej więcej 45 stopni do jego osi. Opuść aparat na wysokość 1,1 metra. Spróbuj ogniskowej odpowiadającej 45 mm na pełnej klatce."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy aparacie z ręczną regulacją możesz zacząć od ISO 100, przysłony f/8 i czasu 1/200 s. To punkt wyjścia dla stojącego samochodu. Zrób próbę i dopasuj ekspozycję do światła. Powiększ na ekranie jasny fragment maski i ciemne fragmenty grilla. Czy w obu miejscach widać jeszcze fakturę?"
+            },
+            {
+              "type": "paragraph",
+              "p": "W telefonie zacznij od głównego obiektywu. Odsuń się na tyle, by narożnik najbliżej aparatu zachował naturalne proporcje. Jeśli przez drzwi biegnie ciemna linia, zrób krok w bok. Odbicie przesunie się względem klamki. To też prosty sposób na zrobienie drugiego zdjęcia fragmentu, który na pierwszym wyglądał podejrzanie."
+            },
+            {
+              "type": "heading",
+              "h": "Lista 20 zdjęć do ogłoszenia samochodu"
+            },
+            {
+              "type": "paragraph",
+              "p": "Obejdź auto w jednym kierunku. W ten sposób łatwiej zauważyć pominięty bok. W salonie z obrotnicą możesz zachować stałą pozycję aparatu i oznaczyć osiem ustawień samochodu."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**1–4.** Przód pod kątem od strony kierowcy, przód na wprost, przód pod kątem od pasażera i cały profil po stronie pasażera.",
+                "**5–8.** Tył pod kątem od pasażera, tył na wprost, tył pod kątem od kierowcy i drugi profil.",
+                "**9–12.** Deska rozdzielcza z tylnej kanapy, fotel kierowcy z boczkiem siedziska, tylna kanapa i miejsce na nogi przy normalnym ustawieniu przedniego fotela.",
+                "**13–16.** Licznik z przebiegiem, ekran po włączeniu, element wyróżniający wersję wyposażenia i zestaw dostępnych kluczyków. Zadbaj, by w kadrze nie było prywatnych adresów ani listy połączeń.",
+                "**17–20.** Otwarty bagażnik z widocznym progiem, przestrzeń pod podłogą, koło z felgą i zbliżenie bieżnika."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Każdą istotną wadę sfotografuj dodatkowo dwa razy. Szerszy plan pozwoli odnaleźć miejsce na aucie, a zbliżenie pokaże skalę uszkodzenia. Przy obróbce zachowaj rzeczywisty kolor lakieru i ślady użytkowania."
+            },
+            {
+              "type": "heading",
+              "h": "Co zmienić w sesji do reklamy salonu?"
+            },
+            {
+              "type": "figure",
+              "image": "/assets/case-grupa-janisz-dongfeng-auto.webp",
+              "caption": "Detal z sesji Grupy Janisz. Znak dealera i linia drzwi Dongfenga."
+            },
+            {
+              "type": "paragraph",
+              "p": "Na zdjęciu z naszej realizacji dla Grupy Janisz widać fragment ciemnego Dongfenga. W kadrze spotykają się koło, linia drzwi i jasny znak dealera. Takie ujęcie pomaga skojarzyć markę samochodu z konkretnym salonem. W ogłoszeniu tego auta umieścilibyśmy je po zdjęciach całej sylwetki.",
+              "link": {
+                "href": "/realizacje/grupa-janisz/",
+                "label": "Obejrzyj zdjęcia i materiały dla Grupy Janisz"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Po skończeniu podstawowej serii zrób jeszcze pion z przestrzenią na tekst nad dachem i szerokie zdjęcie z wolnym miejscem z boku. Przygotuj na próbę reklamę z nazwą modelu i zaproszeniem na jazdę próbną. Od razu zobaczysz, czy napis nie przykrywa reflektora albo znaku salonu.",
+              "link": {
+                "label": "Plan dnia zdjęciowego i scenopis rolki",
+                "href": "/blog/produkcja-wideo-reklamowego-rolki-i-kampanie/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jak przekazać zdjęcia handlowcom?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Nazwij folder numerem magazynowym auta. Oddziel zdjęcia do ogłoszenia od kadrów reklamowych. Niech handlowiec przed publikacją porówna widoczne wyposażenie z opisem konkretnego egzemplarza. W salonie, w którym stoją obok siebie trzy niemal identyczne auta, ta minuta potrafi oszczędzić obu stronom długiego wyjaśniania.",
+              "link": {
+                "href": "/marketing-dla-dealera-samochodowego/",
+                "label": "Zaplanuj sesję i kampanię dla salonu z KTB Media"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "reklama-czesci-samochodowych-google-shopping",
+          "cat": "E-commerce",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Reklama części samochodowych w Google Shopping.",
+          "titleIt": "Czy ta część będzie pasować?",
+          "seoTitle": "Google Shopping. Jak reklamować części samochodowe?",
+          "seoDescription": "Jak opisać część w Merchant Center, odróżnić kod producenta od numeru OE i policzyć koszt zamówienia z Google Shopping po uwzględnieniu zwrotów.",
+          "lede": "Kierowca zamówił prawe lusterko do swojego auta. Dostał samo szkło. W raporcie Google Ads pojawił się zakup, a kilka dni później w magazynie pojawiła się paczka ze zwrotem. Jak znaleźć błąd, zanim zapłacisz za kolejne takie zamówienie?",
+          "image": "/assets/case-pulsegt-plukanki-silnika.webp",
+          "imageAlt": "Trzy warianty produktów PulseGT w warsztacie samochodowym.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Zacznij od jednej pary podobnych części"
+            },
+            {
+              "type": "paragraph",
+              "p": "Wybierz z magazynu dwa produkty, które najczęściej mylą się kupującym. Mogą to być wkłady prawego lusterka do tego samego modelu samochodu, jeden z ogrzewaniem, drugi bez. Otwórz obie oferty na telefonie. Zasłoń ceny i spójrz tylko na pierwsze słowa tytułu oraz zdjęcie. Czy wiesz, który wkład kupić?"
+            },
+            {
+              "type": "paragraph",
+              "p": "„Lusterko samochodowe prawe, wysoka jakość” zostawia sporo miejsca na domysły. Lepszy początek to „Wkład lusterka prawy, podgrzewany, z płytką”. Dalej podaj markę części, numer katalogowy i potwierdzony model pojazdu. Każdy z tych szczegółów sprawdź w dokumentacji dostawcy. Jeśli sprzedajesz samo szkło, wykreśl płytkę."
+            },
+            {
+              "type": "paragraph",
+              "p": "Pokaż na głównym zdjęciu dokładnie to, co trafi do paczki. Na dodatkowym ujęciu pokaż tył wkładu, mocowanie i styki. Klient, który porównuje przedmiot ze zdemontowaną częścią, może znaleźć tam odpowiedź szybciej niż w opisie."
+            },
+            {
+              "type": "heading",
+              "h": "Co wysłać do Google Merchant Center?"
+            },
+            {
+              "type": "paragraph",
+              "p": "W sklepie z zamiennikami jedna część może mieć kilka przypisanych numerów. Podczas eksportu łatwo pomylić ich funkcje. Zanim poprawisz cały katalog, prześledź drogę jednego produktu z magazynu przez sklep do danych widocznych w Merchant Center."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**ID oferty (id).** Przypisz każdej sprzedawanej wersji własny, stały identyfikator. Może nim być unikalny kod magazynowy sklepu.",
+                "**Marka (brand).** Wpisz markę sprzedawanej części. Marka samochodu zwykle opisuje jej zastosowanie.",
+                "**Numer producenta (mpn).** Dla zamiennika weź numer nadany przez jego producenta. Numery oryginalnych części, które zamiennik zastępuje, przechowuj osobno jako odnośniki do katalogu OE.",
+                "**GTIN.** Jeśli produkt ma nadany kod, sprawdź go na opakowaniu tej konkretnej wersji. Brak danych u hurtownika to powód do weryfikacji. Nie kopiuj kodu z podobnego wkładu."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Google opisuje dobór identyfikatorów także dla części kompatybilnych.",
+              "link": {
+                "href": "https://support.google.com/merchants/answer/6324482?hl=pl",
+                "label": "Jak wypełnić atrybut MPN"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Dokąd prowadzi kliknięcie z reklamy produktowej?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przejdź do sklepu przez adres przesyłany w danych produktowych. Jeśli reklamujesz prawy wkład podgrzewany, właśnie ta wersja powinna być wybrana od razu. Porównaj cenę i dostępność z danymi w Merchant Center. Sprawdź również koszyk. Zdarza się, że po zmianie wariantu sklep przywraca domyślną wersję produktu.",
+              "link": {
+                "label": "Strategia marketingowa marki motoryzacyjnej",
+                "href": "/blog/marketing-automotive-strategia-dla-marki-motoryzacyjnej/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy przycisku zakupu dopisz, po czym rozpoznać właściwą część. Wskaż ograniczenia zastosowania potwierdzone w katalogu. Gdy w jednym roczniku występowały dwa mocowania, pokaż oba na osobnym rysunku porównawczym i zaproponuj pomoc w doborze.",
+              "link": {
+                "href": "https://support.google.com/merchants/answer/7052112?hl=pl",
+                "label": "Specyfikacja danych produktowych Google"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Wykonaj też próbę po kolejnej aktualizacji stanów z hurtowni. Wybierz wcześniej poprawiony wkład i sprawdź, czy skrócona nazwa dostawcy nie zastąpiła Twojego opisu. Jeśli po każdej synchronizacji wraca ogólne „lusterko prawe”, popraw regułę eksportu lub pole, z którego sklep pobiera tytuł do reklam."
+            },
+            {
+              "type": "heading",
+              "h": "Ile kosztuje sprzedaż po zwrotach?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Przykład obliczeniowy.** Przyjmijmy, że za 600 zł wydanych na reklamy sklep pozyskał 20 zamówień po jednej sztuce. Koszt zamówienia wyniósł 30 zł. Po zamknięciu okresu obserwacji cztery części wróciły do magazynu. Klienci zatrzymali 16, więc koszt reklamy na zatrzymaną sztukę wzrósł do 37,50 zł."
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że po odjęciu kosztów zmiennych z każdej zatrzymanej sztuki zostaje 55 zł. Przy każdym zwrocie sklep traci 25 zł na przesyłkę i obsługę paczki. Po odjęciu tych kosztów i wydatków na reklamę otrzymujemy **16 × 55 zł − 4 × 25 zł − 600 zł = 180 zł** na koszty stałe i zysk. Wszystkie kwoty liczymy netto."
+            },
+            {
+              "type": "paragraph",
+              "p": "Rozpisz zwroty według identyfikatora oferty i przyczyny. Jeśli trzy osoby oczekiwały kompletnego lusterka, zacznij od nazwy i zdjęcia. Jeżeli dostały inne mocowanie, sprawdź katalog i kompletację paczek. Po korekcie porównaj kolejne grupy zamówień, zostawiając obu tyle samo czasu na zwrot.",
+              "link": {
+                "href": "/marketing-dla-motoryzacji/",
+                "label": "Jak KTB Media pracuje z branżą motoryzacyjną"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "marketing-serwisu-opon-przed-sezonem",
+          "cat": "Marketing automotive",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Jak reklamować serwis opon,",
+          "titleIt": "kiedy soboty są już zajęte?",
+          "seoTitle": "Marketing serwisu opon przed sezonem. Jak zapełnić grafik?",
+          "seoDescription": "Jak zaplanować reklamę wymiany opon w Google Ads i Meta Ads? Policz wolne terminy, usprawnij rezerwacje i sprawdź koszt wykonanej usługi.",
+          "seoKeywords": [
+            "marketing serwisu opon",
+            "reklama wulkanizacji",
+            "kampania wymiany opon",
+            "rezerwacje w serwisie opon"
+          ],
+          "lede": "W poniedziałek rano telefon dzwoni bez przerwy. Wszyscy chcą przyjechać w sobotę, a we wtorek od jedenastej do czternastej jedno stanowisko stoi puste. Jak ustawić kampanię serwisu opon, żeby pomogła sprzedać właśnie te trzy godziny?",
+          "image": "/assets/case-extreme-tyres-opona-detail.webp",
+          "imageAlt": "Białe oznaczenia na boku opony Extreme Tyres i fragment czerwonej felgi.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Ile rezerwacji może przyjąć serwis opon?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zacznij od rozdzielenia wymiany kompletnych kół i przekładki opon na tych samych felgach. Sprawdź zeszłoroczne zlecenia. Ile czasu naprawdę upływało od wjazdu samochodu do zwolnienia stanowiska? Zwróć uwagę na rozmiary kół i rodzaje pojazdów, przy których zespół regularnie potrzebował więcej czasu."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przyjmijmy przykładowy dzień z dwoma stanowiskami i obsadą, która może pracować na obu jednocześnie. Każde stanowisko ma siedem godzin pracy po odjęciu przerw. Łącznie to 840 minut. Zostawiamy 120 minut rezerwy na opóźnienia i dodatkowe prace. Do zaplanowania zostaje **720 minut**."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Na wymianę kół przyjmujemy w tym przykładzie 30 minut. Dziewięć potwierdzonych wizyt zajmie 270 minut.",
+                "Na przekładkę opon przyjmujemy 60 minut. Pięć umówionych samochodów zajmie 300 minut.",
+                "Pozostałe 150 minut wystarczy na trzy krótsze wizyty i jedną dłuższą, jeśli pozwala na to układ przerw w grafiku."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Przed ogłoszeniem wolnych terminów spójrz jeszcze na grafik drugiego stanowiska. Czy oba auta będą w tej samej chwili potrzebować jedynej wyważarki? Suma dostępnych minut to dobry punkt wyjścia. Ostatnie słowo ma człowiek, który układa dzień zespołu."
+            },
+            {
+              "type": "heading",
+              "h": "Co reklamować na trzy tygodnie przed sezonem?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli przechowujesz koła klientów, najpierw daj im możliwość umówienia wizyty z wyprzedzeniem. Do wiadomości wysyłanych uzgodnionym kanałem dołącz prostą instrukcję, jak podać numer depozytu. Magazyn dostanie czas na przygotowanie kompletu, a recepcja szybciej ustali, które godziny można zaoferować nowym osobom."
+            },
+            {
+              "type": "paragraph",
+              "p": "Na stronie rozdziel dwie ścieżki. Kierowca, który ma gotowy drugi komplet kół, może od razu szukać odpowiedniej godziny. Osoba dopiero kupująca opony potrzebuje potwierdzenia dostępności i wyceny. Zapytaj o rozmiar i pozwól przesłać zdjęcie oznaczenia. Podaj, kiedy doradca wróci z odpowiedzią."
+            },
+            {
+              "type": "heading",
+              "h": "Google Ads i Meta Ads w tygodniu wymiany"
+            },
+            {
+              "type": "paragraph",
+              "p": "W Google Ads warto osobno przejrzeć zapytania o lokalną wymianę, zakup kompletu i pilną naprawę przebicia. Jeśli w szczycie sezonu warsztat nie przyjmuje aut bez rezerwacji, doprecyzuj to w reklamie. Po kliknięciu kierowca powinien od razu widzieć adres, wjazd i sposób umówienia usługi.",
+              "link": {
+                "label": "Jak policzyć koszt pozyskania klienta z Google Ads",
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Na Facebooku i Instagramie pokaż drogę od bramy do stanowiska. Gdy problemem są wolne godziny w środku dnia, wypróbuj komunikat „Pracujesz w okolicy? Zostaw auto przed pracą, odbierz po południu”. Najpierw potwierdź z zespołem, że jest miejsce na parkingu i ktoś odbierze kluczyki o tej porze."
+            },
+            {
+              "type": "paragraph",
+              "p": "W pracy dla GT Serwis w Barniewicach połączyliśmy stronę z opisami usług i formularzem kontaktowym z materiałami z warsztatu. Warto zobaczyć, jak można pokazać miejsce, do którego kierowca przyjedzie po raz pierwszy.",
+              "link": {
+                "href": "/realizacje/gt-serwis-barniewice/",
+                "label": "Zobacz realizację dla GT Serwis"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jak uniknąć reklamowania zajętych terminów?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Wyznacz w recepcji osobę, która rano i po południu sprawdzi najbliższe wolne godziny. Przy ręcznej aktualizacji grafiku używaj w reklamie wezwania „Sprawdź wolne terminy”. Konkretne daty pokazuj tam, gdzie można je szybko zmienić. Po odwołaniu wizyty zaproponuj okienko osobom, które poprosiły o wcześniejszy termin."
+            },
+            {
+              "type": "heading",
+              "h": "Ile kosztuje pozyskanie wykonanej usługi?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że reklama kosztowała 480 zł i przyniosła 12 potwierdzonych rezerwacji. Jedna kosztowała 40 zł. Dwie osoby nie przyjechały, więc na każdą z dziesięciu wykonanych usług przypadło **48 zł wydatków reklamowych**. To model obliczenia, a podane liczby są przykładowe."
+            },
+            {
+              "type": "paragraph",
+              "p": "Porównaj tę kwotę z marżą na danym rodzaju zlecenia. Sprawdź też, ile wizyt wypełniło godziny, które zwykle zostawały puste. Jeśli kampania przyciągnęła głównie stałych klientów w sobotę, na kolejny sezon masz już konkretne zadanie. Oddziel wcześniejsze rezerwacje od pozyskiwania nowych osób w tygodniu.",
+              "link": {
+                "href": "/marketing-dla-warsztatu-samochodowego/",
+                "label": "Zaplanuj marketing warsztatu z KTB Media"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "google-ads-dla-firm-uslugowych-koszt-klienta",
+          "cat": "Google Ads",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Google Ads dla firm usługowych.",
+          "titleIt": "Ile kosztuje klient, który zapłacił?",
+          "seoTitle": "Google Ads dla usług. Jak policzyć koszt pozyskania klienta",
+          "seoDescription": "Policz koszt klienta z Google Ads po odjęciu powtórnych kontaktów. Sprawdź próg rentowności, słowa wykluczające i import sprzedaży z CRM.",
+          "lede": "Klient wysłał formularz, zadzwonił po godzinie i umówił usługę. W raporcie kampanii mogą się pojawić dwie konwersje. Na koniec miesiąca księgowość widzi jedną opłaconą fakturę. Jak połączyć te informacje i zdecydować, czy dołożyć pieniędzy do reklamy?",
+          "image": "/assets/case-20261029-gt-serwis-barniewice-hero.webp",
+          "imageAlt": "Wjazd do GT Serwis w Barniewicach.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Których klientów zaliczyć do kampanii?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Wyobraź sobie ekipę z Gdańska, która montuje klimatyzację w mieszkaniach. W czerwcu domyka oferty z maja i zbiera zapytania na lipiec. Jeśli podzieli czerwcowy wydatek na Google Ads przez wszystkie czerwcowe montaże, połączy ze sobą dwie różne grupy klientów."
+            },
+            {
+              "type": "paragraph",
+              "p": "Wybierz osoby, które zgłosiły się po raz pierwszy w czerwcu dzięki reklamie. Zarezerwuj im tyle czasu na decyzję, ile zwykle mija od zapytania do płatności. Jeśli ostatnie zlecenia zamykały się w ciągu 45 dni, podsumuj cały czerwiec po upływie 45 dni od jego końca. Wcześniejszy wynik oznacz jako wstępny. Osobno pokaż serwis urządzeń u dotychczasowych klientów."
+            },
+            {
+              "type": "paragraph",
+              "p": "W arkuszu wystarczy jeden wiersz na sprawę. Zapisz datę pierwszego kontaktu, źródło, identyfikator klienta, proponowaną usługę, wynik rozmowy i datę płatności. Jeśli ktoś pytał o dwa pokoje przez telefon i formularz, przypisz oba kontakty do tej samej sprawy. Przy liczeniu nowych klientów uwzględnij danego nabywcę tylko raz."
+            },
+            {
+              "type": "heading",
+              "h": "Ile można wydać na reklamę jednego montażu?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Przykład obliczeniowy.** Przyjmijmy, że firma wydała 3000 zł na kliknięcia i 600 zł na obsługę kampanii. Kwoty netto dotyczą jednej grupy zapytań. Po rozliczeniu wszystkich spraw zespół widzi następujące wyniki."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Google Ads zarejestrował 50 kontaktów. Koszt mediowy kontaktu wyniósł 60 zł.",
+                "Po połączeniu powtarzających się zgłoszeń zostało 40 spraw. Za każdą firma zapłaciła średnio 75 zł w wydatkach na reklamę.",
+                "Handlowiec wysłał 24 oferty. Dziesięciu nowych klientów zamówiło montaż i zapłaciło.",
+                "Koszt mediów na klienta wyniósł 300 zł. Po doliczeniu obsługi kampanii pozyskanie klienta kosztowało 360 zł."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Po zakupie urządzenia, robociźnie, dojeździe i innych kosztach zmiennych zostaje średnio 520 zł z montażu. Z tej kwoty firma chce zachować co najmniej 150 zł na koszty stałe i zysk. Może więc wydać **370 zł na pozyskanie klienta**. Przy dziesięciu klientach limit na kliknięcia wynosi 10 × 370 zł − 600 zł za obsługę, czyli 3100 zł."
+            },
+            {
+              "type": "paragraph",
+              "p": "Do granicy zostało zaledwie 100 zł. Gdyby z tej samej grupy zapłaciło osiem osób, koszt pozyskania wzrósłby do 450 zł. Przed zwiększeniem budżetu warto odszukać kilka ostatnich przegranych ofert i ustalić, czy przeszkodą był termin, zakres prac czy cena."
+            },
+            {
+              "type": "heading",
+              "h": "Które wyszukiwania wykluczyć?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przeczytaj raport wyszukiwanych haseł obok notatek z rozmów. Firma zajmująca się wyłącznie montażem może odrzucić „kurs montażu klimatyzacji”. Z hasłem „klimatyzacja bez montażu” trzeba uważać. W pytaniu „kupiłem klimatyzację bez montażu, kto ją zainstaluje?” kryje się potencjalne zlecenie, jeśli ekipa przyjmuje takie urządzenia."
+            },
+            {
+              "type": "paragraph",
+              "p": "Sprawdź zakres wykluczenia i jego typ dopasowania. Wykluczające słowa kluczowe w wyszukiwarce nie obejmują automatycznie wszystkich bliskich odmian. Po zmianie sprawdź, jakie zapytania nadal sprowadzają ruch.",
+              "link": {
+                "href": "https://support.google.com/google-ads/answer/2453972?hl=pl",
+                "label": "Jak Google Ads dopasowuje wykluczające słowa kluczowe"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jak przekazać do Google Ads informację o sprzedaży?"
+            },
+            {
+              "type": "paragraph",
+              "p": "W CRM rozdziel etapy „zakwalifikowany kontakt” i „opłacony montaż”. Przy pierwszym zdarzeniu doradca potwierdza zakres i lokalizację. Drugie pochodzi z rozliczenia zlecenia. Do każdego przypisz czas zdarzenia i własny identyfikator, żeby ponowny import tego samego wyniku dało się wykryć."
+            },
+            {
+              "type": "paragraph",
+              "p": "Google umożliwia powiązanie późniejszej sprzedaży z reklamą przez import konwersji offline. Zależnie od wdrożenia można wykorzystać identyfikator kliknięcia GCLID oraz dane przekazane przez klienta w ramach konwersji rozszerzonych dotyczących potencjalnych klientów. Ustal z osobą wdrażającą pomiar, które dane i zgody są dostępne. Porównaj import z kilkoma zakończonymi sprawami w CRM.",
+              "link": {
+                "href": "https://support.google.com/google-ads/answer/2998031?hl=pl",
+                "label": "Dokumentacja importu konwersji offline"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Na kolejnym spotkaniu zapytaj, ile kosztowało pozyskanie klienta dla każdego rodzaju usługi. Jeśli serwis i montaż mają różne marże, obie kategorie potrzebują osobnego limitu. Tę samą kalkulację możesz zastosować do wizyt z dwóch kanałów reklamowych.",
+              "link": {
+                "href": "/blog/meta-ads-vs-google-ads-dla-serwisu-lokalnego/",
+                "label": "Jak porównać Google Ads i Meta Ads w firmie lokalnej"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "meta-ads-jak-poprawic-jakosc-leadow",
+          "cat": "Meta Ads",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Jak poprawić jakość leadów z Meta Ads?",
+          "titleIt": "Test jednego pytania w formularzu B2B",
+          "seoTitle": "Meta Ads. Jak poprawić jakość leadów z formularzy B2B?",
+          "seoDescription": "Sprawdź, kiedy warto dodać pytanie do formularza na Facebooku i Instagramie. Porównaj koszt kontaktu, kwalifikacji i odbytego spotkania z klientem.",
+          "lede": "„Za dużo prywatnych aut, za mało flot” to konkretna uwaga od handlowca. Możesz ją wykorzystać do zaprojektowania testu w Meta Ads. Jak sprawdzić, czy pytanie o liczbę pojazdów pomoże pozyskać więcej rozmów z firmami przy tym samym budżecie?",
+          "image": "/assets/case-autocentrum-elektronowa-zespol.webp",
+          "imageAlt": "Zespół serwisu przy ul. Elektronowej.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Po czym poznasz dobry kontakt z reklamy?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że serwis w Gdyni szuka firm, które zlecą mu roczną obsługę co najmniej pięciu samochodów dostawczych. Potrafi podstawić kierowcę po odbiór auta w Trójmieście, ale dalsze dojazdy są dla niego za drogie. To od razu podpowiada, co napisać w reklamie na Facebooku i Instagramie."
+            },
+            {
+              "type": "paragraph",
+              "p": "„Masz co najmniej 5 dostawczaków w Trójmieście? Odbierzemy auto z bazy i odstawimy po przeglądzie. Zostaw numer. Doradca oddzwoni w sprawie harmonogramu i wyceny obsługi floty”."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przed uruchomieniem reklamy umów się z doradcą, kiedy zapisze w CRM „kontakt zakwalifikowany”. W tym przykładzie musi potwierdzić liczbę aut, miejsce odbioru i chęć omówienia współpracy przez osobę odpowiedzialną za serwis w firmie. Samo zaznaczenie odpowiedzi w formularzu jeszcze tego nie rozstrzyga."
+            },
+            {
+              "type": "heading",
+              "h": "Jakie pytanie dodać do formularza Meta Ads?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Wariant A zbiera nazwę firmy, imię i telefon. Wariant B zawiera jeszcze jedno obowiązkowe pytanie. „Ile aut dostawczych chcecie objąć obsługą?” Odpowiedzi do wyboru to „1–4”, „5–14”, „15 lub więcej” oraz „jeszcze ustalamy”. Ostatnia opcja przyda się osobie z działu zakupów, która zbiera oferty dla kilku oddziałów."
+            },
+            {
+              "type": "paragraph",
+              "p": "W obu wersjach pozwól wysłać zgłoszenie każdemu. Jeśli od razu zablokujesz jedną grupę, jednocześnie zmienisz formularz i sposób przyjmowania zgłoszeń. Podziel losowo odbiorców na rozłączne grupy. Zachowaj tę samą reklamę, lokalizację, daty, budżet i cel kampanii. W CRM zapisz wersję przy każdym zgłoszeniu."
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli chcesz sprawdzić, czy skuteczniejszy jest formularz na własnej stronie, przeznacz na to osobny test. Na stronie możesz chociażby pokazać mapę obszaru odbioru samochodów.",
+              "link": {
+                "href": "https://www.facebook.com/business/ads/ad-objectives/lead-generation/lead-ads-with-forms",
+                "label": "Formaty reklam kontaktowych w Meta"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Co zapisać po telefonie?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Doradca może zacząć od pytania „Z którego miejsca mielibyśmy odbierać auta i jak dziś organizują Państwo ich przeglądy?”. Właśnie wtedy może się okazać, że firma posiada 30 pojazdów, ale w Trójmieście parkują tylko dwa."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Przydzielaj rozmowy z obu wersji tym samym osobom na zmianę. Ustal wspólny czas na oddzwonienie i liczbę prób kontaktu.",
+                "Rozdziel brak odpowiedzi, błędny numer i potwierdzony brak dopasowania. Zapisz konkretną przyczynę odmowy.",
+                "Połącz powtórne zapytania o tę samą flotę. Oddziel spotkania zaplanowane od tych, które się odbyły.",
+                "Obu grupom daj tyle samo czasu na rozmowę. Jeśli wybierzesz 14 dni, poczekaj dwa tygodnie od ostatniego zgłoszenia."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Kiedy droższy lead daje tańsze spotkanie?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Przykład obliczeniowy.** Przyjmijmy, że każdy formularz pochodził od innej firmy. Porównujemy wyłącznie wydatki na emisję reklam."
+            },
+            {
+              "type": "list",
+              "list": [
+                "A. Przy budżecie 1200 zł wpłynęło 40 zgłoszeń po 30 zł. Osiem firm spełniło kryteria, a z czterema odbyły się spotkania. Koszt zakwalifikowanego kontaktu wyniósł 150 zł, spotkania 300 zł.",
+                "B. Za 1200 zł wpłynęły 24 zgłoszenia po 50 zł. Kryteria spełniło 12 firm. Odbyło się sześć spotkań. Jedna zakwalifikowana firma kosztowała 100 zł, a spotkanie 200 zł."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Wariant B dał dwa dodatkowe spotkania. Przy takiej liczbie rozmów wystarczą dwie zmiany terminu, by przewaga zniknęła. Powtórz test i sprawdź, ile ofert zakończyło się umową. Jedna duża flota może zupełnie zmienić wynik finansowy.",
+              "link": {
+                "label": "Jak policzyć koszt pozyskania klienta z Google Ads",
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Zanim wydasz kolejne 1200 zł, porównaj odpowiedzi z formularza B z ustaleniami doradcy. Jeśli rozmówcy regularnie wpisują liczbę wszystkich aut w firmie, zmień treść pytania na „Ile dostawczaków z bazą w Trójmieście chcecie objąć obsługą?”. Taką zmianę łatwo potem ocenić na podstawie tych samych notatek."
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli chcesz zobaczyć, jak wyglądała kwalifikacja w rzeczywistej kampanii KTB Media, opisaliśmy ją na przykładzie warsztatu samochodowego.",
+              "link": {
+                "href": "/blog/kampania-meta-ads-dla-warsztatu-case-study-budzet/",
+                "label": "Od formularza do rozmowy z klientem warsztatu"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "strategia-social-media-dla-firm-b2b",
+          "cat": "Social media B2B",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Jak prowadzić social media w B2B,",
+          "titleIt": "gdy ekspert ma pół godziny w miesiącu?",
+          "seoTitle": "Strategia social media B2B. Plan publikacji na miesiąc",
+          "seoDescription": "Jak przełożyć rozmowę z ekspertem na cztery publikacje na LinkedIn? Plan dla firmy B2B z przykładowymi pytaniami i prostym pomiarem zapytań.",
+          "lede": "Klient wysyła zdjęcie części i pyta, czy zdążycie na piątek. Handlowiec odpisuje, że potrzebuje jeszcze rysunku i kilku wymiarów. W tej krótkiej wymianie zdań jest temat na miesiąc komunikacji B2B. Wystarczy ustalić, co konkretnie zatrzymuje wycenę i jak klient może to sprawdzić przed wysłaniem zapytania.",
+          "image": "/assets/case-ddp-supply-praca-stocznia.webp",
+          "imageAlt": "Pracownik DDP Supply podczas realizacji w stoczni.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Jak wyznaczyć cel prowadzenia social media w firmie B2B?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Na początku miesiąca otwórz z handlowcem dziesięć ostatnich zapytań. Przy każdym zaznacz pierwszą informację, o którą trzeba było poprosić klienta. Jeśli w kilku sprawach wraca ten sam brak, masz temat pierwszej serii oraz mierzalny cel. Dla zakładu wykonującego części na zamówienie celem może być większy udział zapytań, które da się wycenić od razu."
+            },
+            {
+              "type": "paragraph",
+              "p": "W tym przykładzie piszemy dla dwóch osób. Pracownik utrzymania ruchu zrobi zdjęcie i zna warunki pracy części. Kupiec zbierze dokumentację oraz porówna oferty. Pierwszemu przyda się instrukcja, co pokazać w kadrze. Drugiemu potrzebny jest wzór wiadomości, który może też przesłać koledze z hali."
+            },
+            {
+              "type": "heading",
+              "h": "Jak wykorzystać 30 minut z ekspertem?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Redaktor przed spotkaniem wybiera dwie podobne sprawy. Jedną udało się policzyć od ręki, w drugiej ustalenia trwały tydzień. Usuwa z materiałów nazwiska, ceny i dane klienta. W trakcie rozmowy prosi technologa o wskazanie momentu, w którym drogi obu zamówień się rozeszły. Na takie porównanie warto przeznaczyć pierwsze dziesięć minut."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Kolejne osiem minut.** „Gdybyś dostał tylko to zdjęcie, które dwa pytania zadałbyś przed podaniem terminu?” Zapisz odpowiedź słowami rozmówcy.",
+                "**Następne siedem minut.** „Pokaż na naszym wzorze, co trudno ocenić ze zdjęcia. Który wymiar zmienia sposób wykonania?” Zanotuj też wyjątek od reguły.",
+                "**Ostatnie pięć minut.** Przeczytaj ekspertowi roboczy opis i ustal, co wolno opublikować. Jeśli potrzebna jest dodatkowa akceptacja, wskaż jej właściciela, zanim zaczniesz montaż lub projekt grafiki."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Co publikować na LinkedIn przez cztery tygodnie?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Tydzień pierwszy.** Pokaż obok siebie dwa zdjęcia tego samego elementu demonstracyjnego. Na pierwszym brakuje punktu odniesienia, na drugim widać oznaczenie i skalę. Zacznij wpis od pytania „Czy na podstawie tych zdjęć podalibyście ten sam termin?”. Wyjaśnij, co można już ocenić i kiedy technolog nadal potrzebuje rysunku."
+            },
+            {
+              "type": "paragraph",
+              "p": "**Tydzień drugi.** Przygotuj krótką prezentację dla osoby zamawiającej. Na pierwszej stronie pokaż, do czego służy część, na kolejnych zaznacz miejsce montażu, materiał i potrzebną liczbę sztuk. Na końcu umieść listę danych do skopiowania. Sprawdź na telefonie, czy oznaczenia na zdjęciach można odczytać bez powiększania."
+            },
+            {
+              "type": "paragraph",
+              "p": "**Tydzień trzeci.** Pokaż dwie wyceny o różnych zakresach na wymyślonym przykładzie. Jedna obejmuje sam element, druga także pomiar i dostawę. Kupiec powinien po lekturze wiedzieć, o co zapytać obu dostawców, zanim porówna kwoty. Handlowiec może potem wykorzystać ten wpis w odpowiedzi na pytanie o różnicę w cenie."
+            },
+            {
+              "type": "paragraph",
+              "p": "**Tydzień czwarty.** Opublikuj wzór zapytania. „Potrzebujemy [liczba] sztuk do [zastosowanie], w [miejscowość], do [data]. Mamy [dokumentacja]. Brakuje nam [dane]. Czy możecie wykonać pomiar?”. Podaj kontakt do osoby, która przyjmie dokumentację. Poufne pliki powinny trafić uzgodnioną drogą bezpośrednio do firmy.",
+              "link": {
+                "label": "Test formularza kontaktowego w Meta Ads",
+                "href": "/blog/meta-ads-jak-poprawic-jakosc-leadow/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Co zostaje z publikacji po miesiącu?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli seria działa, przenieś wzór zapytania na stałą stronę usługi. Dodaj do niego najlepszą ilustrację i odpowiedź na pytanie, które powtarzało się w komentarzach. Adres strony przyda się w kolejnych postach, stopce handlowca i materiałach na targi. Przy następnym zamówieniu klient znajdzie aktualną wersję w jednym miejscu."
+            },
+            {
+              "type": "paragraph",
+              "p": "W KTB Media przy projekcie dla DDP Supply połączyliśmy fotografie pracy w branży morskiej z komunikacją na LinkedIn, katalogiem i prezentacjami. W realizacji można zobaczyć, jak ten sam temat techniczny pokazaliśmy w różnych materiałach dla partnerów biznesowych.",
+              "link": {
+                "href": "/realizacje/ddp-supply/",
+                "label": "Zobacz komunikację B2B dla DDP Supply"
+              }
+            },
+            {
+              "type": "figure",
+              "image": "/assets/case-20261029b-ddp-supply-detail.webp",
+              "caption": "Jedna oferta w trzech odsłonach. Przykładowe materiały B2B dla DDP Supply."
+            },
+            {
+              "type": "heading",
+              "h": "Jak powiązać publikacje z jakością zapytań?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Uzgodnij z działem sprzedaży, co dokładnie znaczy „gotowe do wyceny”. W obu miesiącach policz zapytania spełniające ten warunek i podziel je przez wszystkie zapytania o tę samą usługę. Przykładowo 9 z 30 daje 30%, a 14 z 35 daje 40%. Zapisz też, ile osób skorzystało ze wzoru i które pole nadal pomijały."
+            },
+            {
+              "type": "paragraph",
+              "p": "Taki wzrost o 10 punktów procentowych warto omówić z zespołem. Sprawdź, czy w drugim miesiącu nie przybyło stałych odbiorców, którzy już znają wymagania. Jeśli poprawę widać również wśród nowych klientów korzystających ze wzoru, kolejny miesiąc poświęć informacji, o którą sprzedawcy nadal pytają najczęściej.",
+              "link": {
+                "href": "/blog/marketing-b2b-w-branzy-morskiej/",
+                "label": "Jak wykorzystać materiały ekspertów w sprzedaży dla branży morskiej"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "influencer-marketing-jak-wybrac-tworce",
+          "cat": "Influencer marketing",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Jak wybrać influencera,",
+          "titleIt": "którego widzowie mogą zostać klientami?",
+          "seoTitle": "Influencer marketing. Jak wybrać twórcę i policzyć efekt",
+          "seoDescription": "Sprawdź widownię twórcy, ułóż brief, ustal licencję i oznaczenia reklamy. Przykład kampanii automotive z rachunkiem kosztu pozyskania zamówienia.",
+          "lede": "Wyobraź sobie sklep z akcesoriami samochodowymi. Jeden kanał ma pół miliona widzów, którzy lubią premiery supersamochodów. Na drugim właściciele kombi pytają, czy pod matą bagażnika nadal otworzą schowek. Któremu twórcy powierzyć premierę maty? Zacznij od sprawdzenia, co jego widzowie chcą kupić i jakiego dowodu potrzebują.",
+          "image": "/assets/case-20261029-extreme-tyres-hero.webp",
+          "imageAlt": "Zawodnicy i zespół Extreme Tyres podczas wydarzenia motorsportowego.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Jak sprawdzić, do kogo dociera influencer?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zapisz w jednym zdaniu, kto ma wykonać jaką czynność po obejrzeniu materiału. W naszym przykładzie kierowca ma znaleźć w sklepie matę do swojej wersji nadwozia i wybrać odpowiednią wysokość podłogi bagażnika. Twórca, który potrafi pokazać tę różnicę w dwóch autach, wnosi do kampanii coś, czego nie zastąpi szeroki zasięg."
+            },
+            {
+              "type": "paragraph",
+              "p": "Poproś każdego kandydata o statystyki z tego samego okresu, na przykład ostatnich 90 dni. Porównuj podobne formaty i oddziel materiały wspierane płatnie. Sprawdź kraje odbiorców, medianę wyświetleń dziesięciu porównywalnych publikacji oraz wyniki ostatnich współprac. Przy dziesięciu wynikach uporządkuj je rosnąco i wyciągnij średnią z piątego i szóstego. Jeden viral mniej wpłynie na taką ocenę typowego filmu."
+            },
+            {
+              "type": "paragraph",
+              "p": "Otwórz też kilka starszych materiałów sponsorowanych. Czy widzowie pytają o cenę, wariant albo dostępność? Czy autor wraca do wątku, kiedy pojawi się problem z montażem? Sporządź krótką notatkę o tym, czego można się dowiedzieć z rozmowy pod filmem. To dobry sposób na odkrycie wątpliwości, których marka nie uwzględniła w opisie produktu."
+            },
+            {
+              "type": "heading",
+              "h": "Co wpisać do briefu dla twórcy?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przekaż produkt, zakres sprawdzenia i granice deklaracji. Twórca powinien móc opisać także niedogodności, które zauważy w trakcie używania produktu. Poniżej przykład dla fikcyjnej premiery akcesorium."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Zadanie.** Pokaż, jak przed zakupem rozpoznać dwa położenia podłogi w konkretnym modelu auta.",
+                "**Dowód.** Nagraj jednym ujęciem dopasowanie maty przy progu, a potem otwórz schowek. Podaj rocznik i wersję nadwozia testowanego auta.",
+                "**Ograniczenie.** Wynik próby dotyczy pokazanej konfiguracji. Przy pytaniach o inne wersje odeślij widza do tabeli dopasowania.",
+                "**Działanie widza.** Pokaż, gdzie w sklepie wybrać wersję. Sprawdź z telefonu, czy link otwiera tę samą kategorię, którą widać w filmie.",
+                "**Odbiór.** Ustal termin na weryfikację danych technicznych, osobę po stronie marki oraz sposób poprawienia błędu już po publikacji."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "W komunikacji dla Extreme Tyres pokazywaliśmy opony w kontekście toru i zawodników. Warto przyjrzeć się temu, jak kadr z użytkownikiem pomaga wyjaśnić przeznaczenie produktu.",
+              "link": {
+                "href": "/realizacje/extreme-tyres/",
+                "label": "Zobacz materiały KTB Media dla Extreme Tyres"
+              }
+            },
+            {
+              "type": "figure",
+              "image": "/assets/case-20261029-extreme-tyres-work.webp",
+              "caption": "Jak pokazać oponę w kontekście rywalizacji na torze. Materiały KTB Media dla Extreme Tyres."
+            },
+            {
+              "type": "heading",
+              "h": "Jak oznaczyć reklamę i ustalić prawa do filmu?"
+            },
+            {
+              "type": "paragraph",
+              "p": "W Polsce UOKiK zaleca, by odbiorca od początku widział reklamowy charakter materiału oraz nazwę reklamodawcy. Wykorzystaj narzędzie platformy i dodaj własne czytelne oznaczenie, na przykład „Reklama marki XYZ”. Przy uzgodnionej promocji w zamian za produkt lub usługę również trzeba oznaczyć reklamę. Sprawdź na telefonie, czy przyciski aplikacji nie zasłaniają oznaczenia.",
+              "link": {
+                "href": "https://uokik.gov.pl/influencer-marketing",
+                "label": "Rekomendacje i odpowiedzi UOKiK dotyczące współpracy z twórcami"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Zanim uzgodnisz wynagrodzenie, opisz także drugie życie filmu. Czy marka ma go udostępnić na swoim profilu, zamieścić w sklepie, skrócić, dodać tłumaczenie lub promować płatnie z konta twórcy? Uzgodnij oddzielnie kanały, okres, terytorium, prawa do wizerunku i możliwość użycia muzyki w reklamie. Zapisz datę wyłączenia kampanii i koszt przedłużenia licencji."
+            },
+            {
+              "type": "heading",
+              "h": "Jak policzyć, czy kampania się opłaciła?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ustal okres rozliczenia i oznacz link każdego twórcy. Dołącz kod, jeśli sprzedaż domyka się później. Zamówienie z kodem i linkiem licz raz, po numerze transakcji. Wyłącz anulacje i zwroty, a koszty produkcji, produktu, licencji i emisji uwzględnij po stronie wydatków."
+            },
+            {
+              "type": "paragraph",
+              "p": "W przykładowym rachunku kampania kosztowała 6000 zł, a przypisano jej 80 zrealizowanych zamówień po zwrotach. Koszt jednego wyniósł 75 zł. Jeśli z zamówienia po kosztach zmiennych zostaje 60 zł przed marketingiem, 80 zamówień daje 4800 zł. Do pokrycia kampanii brakuje 1200 zł. Próg zwrotu to 100 takich zamówień."
+            },
+            {
+              "type": "paragraph",
+              "p": "Część osób mogła i tak planować zakup. Przy kolejnej edycji sprawdź, ilu kupujących było nowych, jak zmieniła się sprzedaż względem podobnych tygodni i czy w tym czasie działały dodatkowe promocje. To ułatwi decyzję o kolejnym materiale lub wykorzystaniu istniejącego nagrania w reklamie.",
+              "link": {
+                "href": "/blog/produkcja-wideo-reklamowego-rolki-i-kampanie/",
+                "label": "Jak przygotować warianty filmu do kampanii reklamowej"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "produkcja-wideo-reklamowego-rolki-i-kampanie",
+          "cat": "Produkcja wideo",
+          "date": "28 grudnia 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Jeden dzień zdjęciowy.",
+          "titleIt": "Jak zaplanować rolki i reklamy wideo?",
+          "seoTitle": "Produkcja wideo reklamowego. Plan dnia i scenopis rolki",
+          "seoDescription": "Jak z jednego dnia zdjęciowego przygotować rolkę i reklamy do kampanii? Zobacz plan ośmiu godzin pracy, scenopis na 20 sekund i sposób oceny montażu.",
+          "lede": "Kiedy w ostatnim ujęciu szuflada lekko się domyka, klient wciąż może mieć jedno pytanie. Czy taki wkład zmieści się w jego kuchni? Od odpowiedzi zależy, czy po obejrzeniu rolki wyśle wymiary do wyceny. To wystarczający powód, żeby na plan zabrać miarkę i zarezerwować czas na jedno precyzyjne zbliżenie.",
+          "image": "/assets/case-pulsegt-warsztat-produkcja.webp",
+          "imageAlt": "Dwie osoby przy stanowisku serwisowym podczas produkcji materiałów dla PulseGT.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Co ustalić przed wyceną produkcji wideo reklamowego?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przyjmijmy, że pracownia stolarska sprzedaje wkłady do szuflad na wymiar. Klienci mylą szerokość frontu z dostępnym miejscem w środku. Właściciel chce pokazać, gdzie przyłożyć miarkę, a potem zaprosić widza do przesłania wymiarów. Producent filmu ma już podstawę do wyceny. Potrzebuje kuchni, przykładowego wkładu pasującego do konkretnej szuflady i osoby, która pokaże pomiar."
+            },
+            {
+              "type": "paragraph",
+              "p": "Ustal, ile gotowych materiałów ma odebrać firma. W tym przykładzie przygotujemy instruktażową rolkę, dwie reklamy z różnym początkiem i krótkie przypomnienie. Rolka będzie pionowa w proporcjach 9:16. Obie reklamy powstaną w wersjach 9:16 i 4:5, a przypomnienie tylko w pionie. To cztery montaże i sześć plików do sprawdzenia. Dodatkowy język napisów wymaga osobnego czasu na tłumaczenie i kontrolę.",
+              "link": {
+                "label": "Jak wybrać twórcę i zmierzyć efekt współpracy",
+                "href": "/blog/influencer-marketing-jak-wybrac-tworce/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jak podzielić osiem godzin na planie?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Producent pilnuje kolejności ujęć, czasu i zgód. Operator sprawdza światło, ostrość i kadry. Stolarz odpowiada za poprawność instrukcji. Montażysta jeszcze przed zdjęciami zaznacza na liście ujęcia potrzebne w kilku wersjach. W małej ekipie jedna osoba może pełnić kilka funkcji. Ważne, żeby ktoś miał ostatnie słowo w sprawie poprawności pomiaru."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**8.00–9.00.** Ustaw światło i nagraj próbę. Otwórz ją na telefonie. Jeżeli stalowa miarka odbija lampę, zmień kąt, zanim ekipa zarejestruje całą instrukcję.",
+                "**9.00–11.00.** Nagraj pełny pomiar z góry i osobne zbliżenia obu końców miarki. Zrób zdjęcie położenia dłoni, żeby zachować ciągłość między ujęciami.",
+                "**11.00–12.00.** Przygotuj dwa początki reklamy. W pierwszym zbyt szeroki wkład zatrzymuje się na krawędzi. W drugim stolarz przykłada miarkę do frontu i pyta „Też mierzysz tutaj?”.",
+                "**12.00–12.30.** Przerwa dla ekipy.",
+                "**12.30–14.00.** Pokaż montaż właściwego wkładu i gotową szufladę. Powtórz prezentację z miejscem w kadrze na napisy.",
+                "**14.00–15.00.** Nagraj krótkie wypowiedzi stolarza i naturalne dźwięki kuchni. Zarejestruj ekran z przykładowym formularzem bez danych klientów.",
+                "**15.00–16.00.** Zostaw godzinę na brakujące ujęcia, kopię nagrań i oddanie lokacji."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Jak rozpisać reklamę na 20 sekund?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przykładowy scenopis pozwala ocenić jeszcze przed zdjęciami, czy w filmie wystarczy czasu na pokazanie produktu i kolejnego kroku. Przeczytaj tekst na głos ze stoperem, równocześnie wykonując ruchy z instrukcji."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**0–3 s.** Wkład nie mieści się w szufladzie. Widz słyszy krótkie stuknięcie drewna o krawędź.",
+                "**3–8 s.** Kamera pokazuje wnętrze z góry. Stolarz mówi „Zmierz odległość między wewnętrznymi ściankami”.",
+                "**8–13 s.** Zbliżenie na podziałkę przechodzi w prosty rysunek. Strzałki pokazują, gdzie zmierzyć głębokość i wysokość.",
+                "**13–17 s.** Wkład trafia na swoje miejsce. Dłoń układa w nim sztućce.",
+                "**17–20 s.** Na ekranie widać trzy pola formularza i wezwanie „Wyślij wymiary do wyceny”."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "W pracy dla QARMAX również osadziliśmy produkt w sytuacji, którą klient rozpoznaje. Połączyliśmy materiały z warsztatu i motorsportu z regularną produkcją wideo oraz kampaniami Meta Ads.",
+              "link": {
+                "href": "/realizacje/qarmax/",
+                "label": "Zobacz projekt dla QARMAX"
+              }
+            },
+            {
+              "type": "figure",
+              "image": "/assets/case-20261029-qarmax-work.webp",
+              "caption": "Materiały KTB Media dla QARMAX. Od prezentacji produktu do ujęć z warsztatu i toru."
+            },
+            {
+              "type": "heading",
+              "h": "Po czym poznać, który montaż zostawić w kampanii?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Obejrzyj każdy plik na telefonie bez dźwięku. Poproś kogoś spoza ekipy, żeby pokazał, gdzie przyłoży miarkę. Jeżeli wybierze front, sprawdź, czy błędny przykład nie pozostał na ekranie dłużej niż poprawna instrukcja. Przed emisją potwierdź też, że uzgodniony zakres wykorzystania wizerunku, nagrań i ewentualnej muzyki obejmuje płatne kampanie."
+            },
+            {
+              "type": "paragraph",
+              "p": "W dwóch reklamach zmień tylko pierwsze trzy sekundy. Zachowaj tę samą ofertę, grupę odbiorców i stronę docelową. Oznacz odrębnie linki, a w formularzu policz kompletne zgłoszenia przypisane do każdej wersji. Dla każdej wersji podziel wydatek na emisję przez liczbę takich zgłoszeń. Jeżeli jedna reklama przyciąga wielu widzów i prawie żadnych wycen, sprawdź, czy jej otwarcie zapowiada usługę na wymiar wystarczająco jasno.",
+              "link": {
+                "href": "/blog/strategia-social-media-dla-firm-b2b/",
+                "label": "Jak ułożyć miesięczny plan publikacji z udziałem eksperta"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "jak-wybrac-agencje-marketingowa-w-gdansku",
+          "dateISO": "2026-12-28",
+          "image": "/assets/case-ddp-supply-targi.webp",
+          "inlineImage": null,
+          "cat": "Strategia",
+          "date": "28 grudnia 2026",
+          "title1": "Jak wybrać agencję marketingową w Gdańsku?",
+          "titleIt": "Daj każdej ten sam brief.",
+          "seoTitle": "Agencja marketingowa w Gdańsku. Jak porównać oferty?",
+          "seoDescription": "Gotowy brief, pięć kryteriów oceny ofert i plan na 90 dni. Sprawdź, jak wybrać agencję marketingową w Gdańsku do współpracy przy usługach i sprzedaży B2B.",
+          "imageAlt": "Rozmowy przy stoisku DDP Supply na targach branżowych.",
+          "lede": "Jedna agencja proponuje dwanaście postów, druga dzień zdjęciowy, a trzecia chce zacząć od rozmowy z handlowcami. Jak porównać te oferty? Daj każdej do rozwiązania to samo zadanie. Zobacz, jak taki brief może wyglądać dla firmy technicznej z Gdańska.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Co wysłać agencji przed pierwszą rozmową?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Weź ostatnie pięć zapytań, które skończyły się zleceniem, i pięć, które utknęły po wycenie. Usuń dane klientów. Przy każdym zapisz, o co pytał kupujący i czego zabrakło sprzedawcy. Jeśli w czterech rozmowach wraca pytanie o termin dojazdu do portu, masz pierwszy temat do sprawdzenia na stronie."
+            },
+            {
+              "type": "paragraph",
+              "p": "Poniżej znajdziesz **przykładowy brief do skopiowania**. Podmień usługę, liczby i ograniczenia na własne. Odpowiedź powinna zmieścić się na jednej stronie."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Usługa i obszar.** Serwisujemy urządzenia na obiektach przemysłowych w Gdańsku i Gdyni. Poza Trójmiastem przyjmujemy tylko planowane przeglądy.",
+                "**Odbiorca.** Pierwszy kontakt inicjuje kierownik utrzymania ruchu. Zamówienie zatwierdza dział zakupów, który potrzebuje pisemnego zakresu i terminu.",
+                "**Cel na kwartał.** Mamy miejsce na cztery dodatkowe przeglądy miesięcznie. Chcemy wypełnić wolne terminy w środku tygodnia.",
+                "**Punkt wyjścia.** W ubiegłym miesiącu dostaliśmy 18 zapytań. Sześć zawierało model urządzenia, lokalizację i oczekiwany termin. Dwa zakończyły się przeglądem.",
+                "**Ograniczenia.** Możemy nagrywać w naszej hali przez dwie godziny w miesiącu. U klientów obowiązuje zakaz zdjęć. Wpisz tu również limit wydatków na cały kwartał.",
+                "**Zadanie.** Wskaż jedną rzecz, którą zmienisz w pierwszym miesiącu. Podaj całkowity koszt próby, potrzebny czas naszego zespołu oraz warunek jej zakończenia."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Kiedy obecność agencji w Trójmieście ma znaczenie?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Gdy dokumentujesz pracę na miejscu, zapytaj, kto przyjedzie do hali, ile potrwa przygotowanie planu i co się stanie, jeśli urządzenie pojedzie wcześniej do klienta. Poproś o plan awaryjny. Ekipa może najpierw nagrać tabliczkę znamionową i dwa objawy usterki, a po południu dograć komentarz serwisanta."
+            },
+            {
+              "type": "paragraph",
+              "p": "W projekcie KTB Media dla DDP Supply zdjęcia i materiały wideo z branży morskiej zasilały komunikację na LinkedIn. Opracowaliśmy też katalog i prezentacje dla zespołu. Oglądając portfolio agencji, poproś o pokazanie dwóch zastosowań tego samego materiału. Sprawdź, co handlowiec mógł wysłać po spotkaniu na targach.",
+              "link": {
+                "label": "Zobacz materiały dla DDP Supply",
+                "href": "/realizacje/ddp-supply/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jak ocenić oferty w skali 100 punktów?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Oto proponowane wagi dla firmy z przykładu. Za każdą pozycję przyznaj zero, połowę lub pełną pulę. Zero oznacza brak odpowiedzi, połowa to ogólna deklaracja. Komplet punktów daj za konkret, który da się sprawdzić. Ustal wagi, zanim otworzysz wyceny."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**30 punktów za cel.** Jak odróżnimy zamówiony przegląd od prośby o instrukcję obsługi?",
+                "**25 punktów za pomiar.** Kto połączy źródło zapytania z decyzją działu zakupów i wykonanym zleceniem?",
+                "**20 punktów za realizację.** Kto nagrywa, kto sprawdza poprawność techniczną i kiedy otrzymamy pierwszą wersję?",
+                "**15 punktów za pełny koszt.** Czy wycena uwzględnia dojazd, poprawki, budżet reklamowy i pracę przy stronie?",
+                "**10 punktów za przekazanie pracy.** Które konta, pliki i prawa do wykorzystania materiałów zostaną w firmie po zakończeniu współpracy?"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Przykładowo oferta z pełną punktacją za cel, realizację i przekazanie, połową za pomiar i zerem za koszt uzyska 72,5 punktu. Przed decyzją poproś o rozpisanie brakujących wydatków. Jeśli nie znasz całkowitej kwoty, sam wynik w arkuszu nie wystarczy."
+            },
+            {
+              "type": "heading",
+              "h": "Co sprawdzić po 30, 60 i 90 dniach?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Po 30 dniach** wyślij próbne zapytanie i prześledź je aż do osoby przygotowującej ofertę. **Po 60 dniach** porównaj odsetek kompletnych zapytań oraz czas do wysłania wyceny. **Po 90 dniach** policz dodatkowe wykonane przeglądy i zestaw ich marżę z wydatkami. Otwartych ofert nie zaliczaj do sprzedaży.",
+              "link": {
+                "label": "Jak obliczyć koszt klienta z Google Ads",
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli kupujący czeka na decyzję centrali dłużej niż kwartał, ustal kolejny termin oceny. Na spotkanie z nami możesz zabrać wypełniony brief i jedno zanonimizowane zapytanie. Wspólnie sprawdzimy, gdzie klientowi najtrudniej przejść od pytania do zamówienia.",
+              "link": {
+                "label": "Jak pracujemy z firmami z Gdańska",
+                "href": "/agencja-marketingowa-gdansk/"
+              }
+            }
+          ]
+        },
+        {
           "slug": "jak-zwiekszyc-widocznosc-firmy-w-odpowiedziach-ai",
           "cat": "SEO i GEO",
           "date": "18 listopada 2026",
@@ -1212,6 +2228,14 @@
             },
             {
               "p": "SEO dużego serwisu nie kończy się po publikacji. Wycofane produkty, zmiany numerów, nowe homologacje i aktualizacje kompatybilności muszą trafiać do strony bez tworzenia martwych adresów. Potrzebny jest proces przekierowań, aktualizacji danych i kontroli błędów w Search Console. Raz na kwartał warto przeglądać strony z malejącym ruchem, zapytania bez dobrego wyniku i treści wymagające potwierdzenia technicznego. Regularne utrzymanie chroni widoczność oraz sprawia, że handlowcy mogą bez obaw wysyłać linki klientom."
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli te same dane trafiają do reklam produktowych, porównaj oznaczenie wariantu w katalogu, sklepie i Merchant Center.",
+              "link": {
+                "label": "Jak reklamować części w Google Shopping",
+                "href": "/blog/reklama-czesci-samochodowych-google-shopping/"
+              }
             }
           ],
           "titleIt": "części samochodowych.",
@@ -1355,6 +2379,14 @@
             },
             {
               "p": "Nie każdą realizację można opublikować, a w branży morskiej część informacji podlega umowom, bezpieczeństwu lub interesowi klienta. Warto wcześniej ustalić zasady akceptacji zdjęć, nazw i parametrów. Gdy pełny case jest niemożliwy, można opisać typ problemu, zakres kompetencji i proces bez ujawniania jednostki. Firma powinna mieć również prosty plan reagowania na incydenty oraz pytania publiczne. Spójność między marketingiem, zarządem i osobami technicznymi chroni reputację znacznie lepiej niż nerwowe usuwanie publikacji po fakcie."
+            },
+            {
+              "type": "paragraph",
+              "p": "Zacznij od jednego pytania, które regularnie wraca do działu technicznego. Z krótkiej rozmowy z inżynierem możesz przygotować serię dla kupców.",
+              "link": {
+                "label": "Miesięczny plan social media dla firmy B2B",
+                "href": "/blog/strategia-social-media-dla-firm-b2b/"
+              }
             }
           ],
           "titleIt": "w branży morskiej.",
@@ -1467,6 +2499,14 @@
             },
             {
               "p": "Pierwszy miesiąc zwykle obejmuje ustawienie procesu, zebranie materiałów i poznanie odbiorców. Nie warto oceniać strategii po dwóch publikacjach, ale nie ma też sensu wiązać się bez możliwości weryfikacji. Rozsądny etap testowy trwa trzy do sześciu miesięcy i ma konkretne cele pośrednie: bibliotekę treści, regularność, koszt kampanii, liczbę wartościowych rozmów lub aktywność właściwych firm. Umowa powinna opisywać wypowiedzenie, dostęp do kont, własność materiałów i przekazanie danych po zakończeniu współpracy."
+            },
+            {
+              "type": "paragraph",
+              "p": "Zanim porównasz miesięczne stawki, wyślij każdej agencji opis tego samego zadania. Uwzględnij czas zespołu, produkcję zdjęć i koszty emisji.",
+              "link": {
+                "label": "Jak porównać oferty agencji marketingowych w Gdańsku",
+                "href": "/blog/jak-wybrac-agencje-marketingowa-w-gdansku/"
+              }
             }
           ],
           "titleIt": "w Gdańsku.",
@@ -3436,6 +4476,14 @@
                 "href": "/realizacje/wiktorowicz/",
                 "label": "Zobacz filmy i treści dla Wiktorowicz Auto Serwis"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeżeli oprócz wypowiedzi mechanika potrzebujesz kilku wersji reklamy, rozpisz ujęcia i czas na powtórki jeszcze przed wejściem na halę.",
+              "link": {
+                "label": "Plan dnia zdjęciowego i scenopis rolki",
+                "href": "/blog/produkcja-wideo-reklamowego-rolki-i-kampanie/"
+              }
             }
           ],
           "titleIt": "5 lekcji z produkcji.",
@@ -3708,6 +4756,14 @@
               "link": {
                 "href": "/marketing-dla-warsztatu-samochodowego/",
                 "label": "Prowadzenie marketingu warsztatu"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Rozważasz rolkę z lokalnym twórcą motoryzacyjnym? Sprawdź najpierw, ilu oglądających mieszka w zasięgu dojazdu do warsztatu.",
+              "link": {
+                "label": "Jak wybrać twórcę i zmierzyć efekt współpracy",
+                "href": "/blog/influencer-marketing-jak-wybrac-tworce/"
               }
             }
           ],
@@ -4127,6 +5183,14 @@
                 "href": "/marketing-dla-dealera-samochodowego/",
                 "label": "Marketing dla dealera samochodowego"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy autach używanych stała kolejność kadrów ułatwia kupującym porównanie dwóch egzemplarzy. Przekaż fotografowi wspólną listę.",
+              "link": {
+                "label": "20 zdjęć do ogłoszenia samochodu",
+                "href": "/blog/fotografia-motoryzacyjna-sesja-samochodu-na-sprzedaz/"
+              }
             }
           ],
           "titleIt": "nowe auta vs używane.",
@@ -4263,6 +5327,14 @@
               "link": {
                 "href": "/marketing-dla-warsztatu-samochodowego/",
                 "label": "Kampanie dla warsztatów samochodowych"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Gdy część zgłoszeń odpada już przy pierwszej rozmowie, wybierz najczęstszy powód i sprawdź, czy da się go rozpoznać wcześniej.",
+              "link": {
+                "label": "Test formularza kontaktowego w Meta Ads",
+                "href": "/blog/meta-ads-jak-poprawic-jakosc-leadow/"
               }
             }
           ],
@@ -6472,6 +7544,10 @@
           {
             "label": "Marketing dla branży morskiej",
             "href": "/marketing-dla-branzy-morskiej"
+          },
+          {
+            "label": "Jak reklamować części w Google Shopping",
+            "href": "/blog/reklama-czesci-samochodowych-google-shopping/"
           }
         ],
         "slug": "marketing-dla-producenta-czesci-samochodowych",
@@ -6841,6 +7917,10 @@
           {
             "label": "Agencja marketingowa Gdynia",
             "href": "/agencja-marketingowa-gdynia"
+          },
+          {
+            "label": "Jak zaplanować reklamę serwisu opon",
+            "href": "/blog/marketing-serwisu-opon-przed-sezonem/"
           }
         ],
         "slug": "marketing-dla-serwisu-samochodowego",
@@ -7107,6 +8187,10 @@
           {
             "label": "Agencja marketingowa Gdynia",
             "href": "/agencja-marketingowa-gdynia"
+          },
+          {
+            "label": "Jak policzyć koszt pozyskania klienta z Google Ads",
+            "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/"
           }
         ],
         "slug": "marketing-dla-warsztatu-samochodowego",
@@ -7286,6 +8370,10 @@
           {
             "label": "Marketing dla auto detailingu",
             "href": "/marketing-dla-auto-detailingu"
+          },
+          {
+            "label": "Jak porównać oferty agencji marketingowych w Gdańsku",
+            "href": "/blog/jak-wybrac-agencje-marketingowa-w-gdansku/"
           }
         ],
         "slug": "agencja-marketingowa-gdansk",
@@ -7371,6 +8459,10 @@
           {
             "label": "Agencja marketingowa Gdynia",
             "href": "/agencja-marketingowa-gdynia"
+          },
+          {
+            "label": "20 zdjęć do ogłoszenia samochodu",
+            "href": "/blog/fotografia-motoryzacyjna-sesja-samochodu-na-sprzedaz/"
           }
         ],
         "slug": "marketing-dla-dealera-samochodowego",
@@ -7674,6 +8766,10 @@
           {
             "label": "Marketing dla branży morskiej",
             "href": "/marketing-dla-branzy-morskiej"
+          },
+          {
+            "label": "Strategia marketingowa marki motoryzacyjnej",
+            "href": "/blog/marketing-automotive-strategia-dla-marki-motoryzacyjnej/"
           }
         ],
         "slug": "marketing-dla-motoryzacji",
@@ -7940,6 +9036,1022 @@
       "title1": "Editor's",
       "titleIt": "journal.",
       "items": [
+        {
+          "slug": "marketing-automotive-strategia-dla-marki-motoryzacyjnej",
+          "cat": "Automotive marketing",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Automotive marketing.",
+          "titleIt": "What happens between the ad and the fitting bay?",
+          "seoTitle": "Automotive marketing for brands, distributors and garages",
+          "seoDescription": "Connect an automotive campaign to distributor stock and workshop sales. Learn how to run a regional pilot and measure what reaches the vehicle.",
+          "seoKeywords": [
+            "automotive marketing",
+            "automotive brand strategy",
+            "automotive aftermarket",
+            "distributor marketing"
+          ],
+          "lede": "A driver shows a service adviser an advert. The distributor lists three almost identical boxes and the next delivery is a week away. What will marketing see in its report? Probably a click. To plan a better campaign, start at the service counter and work backwards.",
+          "image": "/assets/case-pmo-lubricants-produkcja-foto.webp",
+          "imageAlt": "A photographer shooting a PMO engine oil bottle in a workshop.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Who decides which automotive product to buy?"
+            },
+            {
+              "type": "paragraph",
+              "p": "A single order for a part or consumable can involve several decisions. The driver asks about a brand. A technician checks the application. A service adviser quotes for the job and orders from a supplier who can deliver in time. A manufacturer can help each person once it knows which question they need answered."
+            },
+            {
+              "type": "paragraph",
+              "p": "Imagine a brand looking to sell more of one range of cabin filters through independent garages. Start with a trial purchase. Pick three vehicles the garage regularly sees. Ask an adviser to quote for the work, watch how they find the part number and note the point at which they have to phone the distributor. That moment gives the marketing team a specific job to do."
+            },
+            {
+              "type": "heading",
+              "h": "One product range, three sets of information"
+            },
+            {
+              "type": "paragraph",
+              "p": "Agree on the full variant name with the distributor and the garage. Find the codes that appear in their respective systems and put them next to a photograph of the current packaging. Then give each person the information they need to act."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**The driver** gets a short film showing how the variants differ and the location of a garage that can check which one fits.",
+                "**The workshop** gets a reference sheet with the identifiers, a link to the current application catalogue and an answer to a common question about the price difference. A named technical specialist at the brand signs off the details.",
+                "**The distributor** needs a cross-reference between codes, notice of packaging changes and a clear way to report stock shortages. Its account manager should know which workshops are involved in the local campaign."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "How do Google Ads, social media and trade partners work together?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Follow a search for the exact part number. If the first thing a customer has to do on your landing page is type that number again, the link has taken them to the wrong place. A Facebook or Instagram ad can show a conversation at the service desk and give interested drivers a link to garages in their area.",
+              "link": {
+                "label": "Advertising car parts on Google Shopping",
+                "href": "/blog/reklama-czesci-samochodowych-google-shopping/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Before increasing spending, choose a single region and agree how often stock information will be updated. Who will tell the team when a promoted variant sells out? Who can switch the destination when the local branch stops taking orders? Leave that unresolved and the person chasing delivery may be the technician who already has the customer’s car on a lift."
+            },
+            {
+              "type": "paragraph",
+              "p": "For PMO Lubricants, KTB Media combined Google Ads and Meta Ads with product photography and video, event coverage and support for trade partners. The project shows how the same brand presents its products in a working garage and in motorsport.",
+              "link": {
+                "href": "/realizacje/pmo-lubricants/",
+                "label": "See the PMO Lubricants project"
+              }
+            },
+            {
+              "type": "figure",
+              "image": "/assets/case-20261029b-pmo-lubricants-work.webp",
+              "caption": "Examples of product creative for PMO Lubricants in several formats."
+            },
+            {
+              "type": "heading",
+              "h": "Does a full warehouse mean a successful launch?"
+            },
+            {
+              "type": "paragraph",
+              "p": "That depends on whether you are measuring the first order from the distributor or units sold on to buyers. In this example a branch starts the month with 40 filters, receives 100 and ends with 65. Assuming no transfers, losses or returns, **75 units** left the branch for customers. The manufacturer's own sales report can correctly record 100 units sold to the branch over the same period."
+            },
+            {
+              "type": "paragraph",
+              "p": "To establish how many of those 75 filters went into vehicles, you also need completed job records. For a pilot, ask a few partner garages to report their weekly fitting totals by part number. Record how many garages actually replied. When comparing months, check seasonality, opening days and product availability too."
+            },
+            {
+              "type": "heading",
+              "h": "What should you bring to a first agency meeting?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Bring a customer enquiry, a product sheet, a screenshot of the trade catalogue with commercial details obscured and aggregate sales for one region. Together we can decide whether to start with a product shoot, make variants easier to find or run a campaign to recruit additional garages into the network.",
+              "link": {
+                "href": "/marketing-dla-motoryzacji/",
+                "label": "How KTB Media works with automotive businesses"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "fotografia-motoryzacyjna-sesja-samochodu-na-sprzedaz",
+          "cat": "Automotive photography",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "How to photograph a car for sale.",
+          "titleIt": "A 20-shot dealership checklist",
+          "seoTitle": "Automotive photography. 20 shots for a car listing",
+          "seoDescription": "Photograph a car for a listing and a dealership campaign. Use a 20-shot checklist, try a camera setup and see how a detail shot works for Grupa Janisz.",
+          "seoKeywords": [
+            "automotive photography",
+            "car listing photos",
+            "car photography checklist",
+            "dealership photography"
+          ],
+          "lede": "“Is that a scratch on the right-hand door or a reflection of the fence?” If a buyer has to ask, the photographer left the forecourt one frame too soon. Plan a car shoot from the point of view of someone who might drive 200 kilometres to see the vehicle.",
+          "image": "/assets/case-grupa-janisz-dongfeng-wiatrak.webp",
+          "imageAlt": "A white Dongfeng photographed in full against a wooden windmill.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Which photo should lead a car listing?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Start with a front three-quarter view of the whole car. Buyers can recognise the front of the model, see the body shape and identify the wheels. Leave space around the vehicle. Shrink the test image on your phone to the size of a listing thumbnail. If a lamp post sticks out of the roof or a neighbouring car merges with the bumper, move the vehicle before shooting the series."
+            },
+            {
+              "type": "heading",
+              "h": "How do you set up the camera on a forecourt?"
+            },
+            {
+              "type": "paragraph",
+              "p": "For a compact SUV, try open shade beside a large building. Position the vehicle so that the open sky casts a long, bright reflection along the side. Stand about seven to eight metres away, roughly 45 degrees off the car’s centre line. Lower the camera to 1.1 metres and try a focal length equivalent to 45 mm on a full-frame camera."
+            },
+            {
+              "type": "paragraph",
+              "p": "With manual controls, try ISO 100, f/8 and 1/200 s as a starting point for a stationary car. Take a test shot and adjust the exposure to the light. Zoom in on a bright area of the bonnet and the dark parts of the grille. Can you still see texture in both?"
+            },
+            {
+              "type": "paragraph",
+              "p": "On a phone, start with the main lens. Step back until the nearest corner looks natural. If a dark line runs across a door, take a step sideways. A reflection will move relative to the handle. You now have a second view of a panel that looked questionable in the first shot."
+            },
+            {
+              "type": "heading",
+              "h": "A 20-photo checklist for a car listing"
+            },
+            {
+              "type": "paragraph",
+              "p": "Walk around the car in one direction so you can easily spot a missing angle. In a showroom with a turntable, keep the camera in place and mark eight positions for the car."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**1–4.** Driver’s side front three-quarter view, straight front, passenger’s side front three-quarter view and full passenger’s side profile.",
+                "**5–8.** Passenger’s side rear three-quarter view, straight rear, driver’s side rear three-quarter view and the other profile.",
+                "**9–12.** Dashboard from the back seat, driver’s seat including the outer bolster, rear bench and legroom with the front seat in a normal driving position.",
+                "**13–16.** Odometer reading, display switched on, a feature specific to the trim level and all available keys. Keep private addresses and call history off the screen.",
+                "**17–20.** Open boot including the loading lip, space under the boot floor, wheel and rim, and a close-up of the tyre tread."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Add two frames for each significant defect. A wider shot locates the damage and a close-up shows its extent. Keep the paint colour true and signs of wear visible when editing."
+            },
+            {
+              "type": "heading",
+              "h": "What changes for a dealership campaign?"
+            },
+            {
+              "type": "figure",
+              "image": "/assets/case-grupa-janisz-dongfeng-auto.webp",
+              "caption": "A detail from the Grupa Janisz shoot showing the dealer’s lettering and the door line of a Dongfeng."
+            },
+            {
+              "type": "paragraph",
+              "p": "One photograph from our Grupa Janisz project shows part of a dark Dongfeng. The frame brings together the wheel, the line of the door and the dealer’s bright lettering. The shot connects the car brand to a particular showroom. In a vehicle listing we would place it after the full views.",
+              "link": {
+                "href": "/realizacje/grupa-janisz/",
+                "label": "Explore the Grupa Janisz photos and campaign"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Once the core series is complete, shoot a vertical frame with space above the roof and a wide frame with room to one side. Try placing the model name and a test drive invitation on each. You can instantly see whether the words cover a headlamp or the dealer’s name.",
+              "link": {
+                "label": "A shoot schedule and short video script",
+                "href": "/blog/produkcja-wideo-reklamowego-rolki-i-kampanie/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "How should the sales team receive the photographs?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Name the folder after the car’s stock number. Keep listing photos and campaign shots separate. Before publishing, ask a salesperson to check the visible equipment against the description of that particular vehicle. When three almost identical cars are parked side by side, a minute spent checking can save everyone a lengthy explanation.",
+              "link": {
+                "href": "/marketing-dla-dealera-samochodowego/",
+                "label": "Plan a dealership shoot and campaign with KTB Media"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "reklama-czesci-samochodowych-google-shopping",
+          "cat": "E-commerce",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Selling car parts on Google Shopping.",
+          "titleIt": "Will this part fit?",
+          "seoTitle": "Google Shopping for car parts. Fitment, feeds and returns",
+          "seoDescription": "Learn how to describe car parts in Merchant Center, distinguish an MPN from an OE reference and calculate ad spend per order after returns.",
+          "lede": "A driver orders a right-hand door mirror and receives just the glass. Google Ads records a purchase. A few days later the warehouse records a return. Where do you look for the mistake before paying for another order like this?",
+          "image": "/assets/case-pulsegt-plukanki-silnika.webp",
+          "imageAlt": "Three PulseGT product variants on a workshop bench.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Start with two parts that look alike"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask your warehouse team for two items buyers often confuse. Take two replacement mirror glasses for the right side of the same car, one heated and one unheated. Open both listings on a phone. Cover the prices and look at the first few words of each title and the main photograph. Can you tell which one to buy?"
+            },
+            {
+              "type": "paragraph",
+              "p": "“High-quality right door mirror” leaves plenty to the imagination. Start with “Right-hand mirror glass, heated, with backing plate”. Add the part brand, manufacturer part number and a confirmed vehicle application. Check each detail against the supplier’s documentation. If you sell bare glass, leave out the backing plate."
+            },
+            {
+              "type": "paragraph",
+              "p": "Show exactly what arrives in the parcel in the main image. Use a second shot for the back of the glass, the mounting points and the terminals. A buyer holding the old part may find the answer faster in that photograph than in a paragraph of copy."
+            },
+            {
+              "type": "heading",
+              "h": "Which details go into Google Merchant Center?"
+            },
+            {
+              "type": "paragraph",
+              "p": "An aftermarket part can have several numbers associated with it. It is easy to mix them up during an export. Before editing the entire catalogue, follow one item from the warehouse through the online shop to the product data in Merchant Center."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Offer ID (id).** Give each version you sell its own stable identifier. A unique stock code from your inventory system can work here.",
+                "**Brand (brand).** Enter the brand of the part on sale. The vehicle make usually tells the buyer what the part fits.",
+                "**Manufacturer part number (mpn).** For a replacement part, use the number assigned by its manufacturer. Keep the original equipment numbers it replaces in separate OE reference fields.",
+                "**GTIN.** If the product has one, check the packaging for that exact version. A blank field in a wholesaler’s spreadsheet calls for a check. Never borrow a code from a similar item."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Google includes specific guidance on identifiers for compatible products.",
+              "link": {
+                "href": "https://support.google.com/merchants/answer/6324482?hl=en",
+                "label": "How to submit an MPN"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Where does the Shopping ad take the buyer?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Visit the URL supplied in the product feed. If the ad shows heated right-hand mirror glass, that option should already be selected. Compare the price and availability with Merchant Center. Check the basket too. Some shops revert to the default option after a buyer switches variants.",
+              "link": {
+                "label": "Marketing strategy for an automotive brand",
+                "href": "/blog/marketing-automotive-strategia-dla-marki-motoryzacyjnej/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Near the buy button, explain how to recognise the correct part. List any fitment restrictions confirmed by the catalogue. If two mountings were used in the same model year, show both in a separate comparison diagram and offer help identifying the right one.",
+              "link": {
+                "href": "https://support.google.com/merchants/answer/7052112?hl=en",
+                "label": "Google’s product data specification"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Repeat the check after the next stock update from your wholesaler. Has the supplier’s abbreviated product name overwritten the title you edited? If the listing reverts to “right mirror” after every update, check the export rule and which field your shop uses for ad titles."
+            },
+            {
+              "type": "heading",
+              "h": "What does a sale cost after returns?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Worked example.** Suppose PLN 600 in ad spend generated 20 orders for one item each. Each order cost PLN 30 in advertising. By the end of the observation period, four parts had come back. Buyers kept 16, bringing ad spend per item kept to PLN 37.50."
+            },
+            {
+              "type": "paragraph",
+              "p": "Assume each retained sale contributes PLN 55 after variable costs and each return costs the shop PLN 25 in unrecoverable expenses. That leaves **16 × PLN 55 − 4 × PLN 25 − PLN 600 = PLN 180** to cover fixed costs and profit. All figures exclude VAT."
+            },
+            {
+              "type": "paragraph",
+              "p": "Break down returns by offer ID and reason. If three customers expected an entire mirror assembly, start with the title and photograph. If the mounting was wrong, check the applications catalogue and the picking process. After the change, compare two groups of orders allowing the same amount of time for returns in each.",
+              "link": {
+                "href": "/marketing-dla-motoryzacji/",
+                "label": "How KTB Media works with automotive businesses"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "marketing-serwisu-opon-przed-sezonem",
+          "cat": "Automotive marketing",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "How do you market a tyre centre",
+          "titleIt": "when Saturdays are fully booked?",
+          "seoTitle": "Tyre fitting campaigns. How to fill the gaps in your diary",
+          "seoDescription": "Plan Google Ads and Meta Ads for tyre change season. Work out how many jobs you can take, improve bookings and measure ad spend per completed fitting.",
+          "seoKeywords": [
+            "tyre centre marketing",
+            "tyre fitting advertising",
+            "seasonal tyre changes",
+            "tyre service bookings"
+          ],
+          "lede": "The phone rings all Monday morning. Everyone wants a Saturday appointment, yet one fitting bay stands empty on Tuesday from eleven until two. How do you plan a tyre centre campaign that helps sell those particular three hours?",
+          "image": "/assets/case-extreme-tyres-opona-detail.webp",
+          "imageAlt": "White lettering on an Extreme Tyres sidewall and part of a red wheel.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "How many tyre appointments can you take?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Separate complete wheel swaps from jobs that involve fitting tyres to the existing rims. Look at last season’s job sheets. How long did it actually take from driving the car in to freeing up the bay? Flag any wheel sizes and vehicle types that regularly needed extra time."
+            },
+            {
+              "type": "paragraph",
+              "p": "Consider a day with two bays and enough people to use both at once. Each bay has seven working hours after breaks. Together they give you 840 minutes. Keep 120 minutes in reserve for delays and additional work. That leaves **720 minutes** to allocate."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Allow 30 minutes per complete wheel swap in this example. Nine confirmed appointments take 270 minutes.",
+                "Allow 60 minutes to change tyres on the existing rims. Five booked cars take 300 minutes.",
+                "The remaining 150 minutes can accommodate three shorter visits and a longer one if the gaps are in the right places."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Before releasing those appointments, look across both columns in the diary. Will two cars need your only wheel balancer at the same time? Total minutes give you a starting point. The person organising the team’s day makes the final call."
+            },
+            {
+              "type": "heading",
+              "h": "What should you promote three weeks before the rush?"
+            },
+            {
+              "type": "paragraph",
+              "p": "If you store customers’ wheels, give those customers a chance to book ahead. Use the channel they have agreed to and explain how to provide their storage reference. The team can retrieve the right set in advance and reception can see which times to offer new customers."
+            },
+            {
+              "type": "paragraph",
+              "p": "Give people two routes through the website. A driver with a second set of complete wheels can go straight to suitable appointments. Someone still shopping for tyres needs a quote and a stock check. Ask for the size, offer the option to send a picture of the markings and say when an adviser will get back to them."
+            },
+            {
+              "type": "heading",
+              "h": "Google Ads and Meta Ads during the peak"
+            },
+            {
+              "type": "paragraph",
+              "p": "In Google Ads, review searches for local fitting, a new set of tyres and urgent puncture repair separately. If the centre cannot take walk-ins at the busiest times, say so in the ad. Once drivers click through, they should immediately see the address, the entrance and how to book.",
+              "link": {
+                "label": "Calculating the cost of a new customer from Google Ads",
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "On Facebook and Instagram, show the route from the gate to the fitting bay. If you have long gaps around lunchtime, try a message like “Work nearby? Drop the car off before work and pick it up in the afternoon.” Check that you have parking space and someone to take the keys that early."
+            },
+            {
+              "type": "paragraph",
+              "p": "For GT Serwis in Barniewice, KTB Media combined a website featuring service descriptions and an enquiry form with material shot at the garage. The project shows how to introduce drivers to a place they are about to visit for the first time.",
+              "link": {
+                "href": "/realizacje/gt-serwis-barniewice/",
+                "label": "Explore the GT Serwis project"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "How can you avoid advertising slots that have gone?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask a member of the reception team to check the next openings each morning and afternoon. If you update the diary manually, use “Check availability” in the ad. Keep specific dates where staff can change them quickly. When someone cancels, offer the opening to customers who asked for an earlier slot."
+            },
+            {
+              "type": "heading",
+              "h": "What is the advertising cost per completed fitting?"
+            },
+            {
+              "type": "paragraph",
+              "p": "In a worked example, PLN 480 of advertising brought in 12 confirmed bookings at PLN 40 each. Two customers did not turn up, leaving ten completed jobs at **PLN 48 of advertising per job**. These figures illustrate the calculation."
+            },
+            {
+              "type": "paragraph",
+              "p": "Compare that amount with the margin on each type of job. Check how many customers filled hours that would usually have gone empty. If the campaign mainly attracted returning customers on Saturdays, you have a clear brief for next season. Handle advance bookings separately from the work of attracting new customers on weekdays.",
+              "link": {
+                "href": "/marketing-dla-warsztatu-samochodowego/",
+                "label": "Plan your garage marketing with KTB Media"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "google-ads-dla-firm-uslugowych-koszt-klienta",
+          "cat": "Google Ads",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Google Ads for service businesses.",
+          "titleIt": "What does a paying customer cost?",
+          "seoTitle": "Google Ads for services. Calculate cost per new customer",
+          "seoDescription": "Deduplicate enquiries, match ad spend to paid jobs and work out your acquisition ceiling. Includes a worked example, negative keywords and offline conversions.",
+          "lede": "A buyer fills in a form, calls an hour later and books an installation. The campaign report may show two conversions. Accounts sees one paid invoice. How do you reconcile the two before deciding whether to increase ad spend?",
+          "image": "/assets/case-20261029-gt-serwis-barniewice-hero.webp",
+          "imageAlt": "The entrance to the GT Serwis workshop in Barniewice.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Which customers belong in the calculation?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Consider a Gdańsk contractor fitting air conditioning in flats. In June, the team closes quotes from May and takes enquiries for July. Dividing June ad spend by all the installations completed in June would mix customers acquired at different times."
+            },
+            {
+              "type": "paragraph",
+              "p": "Start with people who first approached the business through an ad in June. Allow the usual time between enquiry and payment. If recent jobs took up to 45 days to settle, review the whole month 45 days after June ends. Label any earlier calculation provisional. Track maintenance visits from existing customers separately."
+            },
+            {
+              "type": "paragraph",
+              "p": "Keep one row per opportunity in a spreadsheet. Record the date of first contact, source, customer ID, service requested, outcome of the call and payment date. A form and a phone call about the same two rooms belong to one opportunity. Count each new buyer once when working out acquisition cost."
+            },
+            {
+              "type": "heading",
+              "h": "How much can you spend to win an installation?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Worked example.** Suppose the contractor spends PLN 3,000 on clicks and PLN 600 on campaign management. All figures exclude VAT and cover the same group of enquiries. Once every opportunity has an outcome, the team can work through the numbers."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Google Ads recorded 50 contacts. Media spend per contact was PLN 60.",
+                "Matching repeat enquiries left 40 opportunities. Media spend per opportunity came to PLN 75.",
+                "The salesperson sent 24 quotes. Ten new customers ordered an installation and paid for it.",
+                "Media spend came to PLN 300 per customer. Including campaign management brings acquisition cost to PLN 360."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "After buying the equipment and paying for labour, travel and other variable costs, the business retains PLN 520 per installation on average. It wants to keep at least PLN 150 for overheads and profit. That leaves **PLN 370 to acquire a customer**. At ten customers, the maximum budget for clicks is ten times PLN 370 less the PLN 600 management fee, or PLN 3,100."
+            },
+            {
+              "type": "paragraph",
+              "p": "That leaves just PLN 100 of headroom. Had eight people in the same group paid, acquisition cost would have risen to PLN 450. Before raising the budget, review a few lost quotes. Did the buyer object to the installation date, the scope or the price?"
+            },
+            {
+              "type": "heading",
+              "h": "Which searches should you exclude?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Read the search terms report alongside notes from actual calls. A contractor focused on installations can exclude “air conditioning installer training”. Take more care with “air conditioning without installation”. A search such as “bought air conditioning without installation who can fit it” could bring in a customer if the team accepts equipment purchased elsewhere."
+            },
+            {
+              "type": "paragraph",
+              "p": "Check where each exclusion applies and which match type you chose. Negative keywords in search campaigns do not automatically cover all close variants. Once the exclusion is live, check which searches still bring people to the site.",
+              "link": {
+                "href": "https://support.google.com/google-ads/answer/2453972?hl=en",
+                "label": "How Google Ads matches negative keywords"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "How can Google Ads see a sale completed offline?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Give “qualified enquiry” and “paid installation” separate stages in your CRM. An adviser confirms the location and scope for the first stage. Accounts supplies the second. Give each event a timestamp and an identifier so your team can detect a repeat import."
+            },
+            {
+              "type": "paragraph",
+              "p": "Offline conversion imports let you match a later sale to an ad interaction. Depending on your setup, you can use the Google click identifier (GCLID) and customer-provided information through enhanced conversions for leads. Ask the person responsible for measurement to check what data and permissions are available. Reconcile a few imported events against completed jobs in the CRM.",
+              "link": {
+                "href": "https://support.google.com/google-ads/answer/2998031?hl=en",
+                "label": "Google’s guide to importing offline conversions"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "At the next review, ask for acquisition cost by service. If maintenance and installation earn different margins, each needs its own spending limit. You can apply the same calculation to bookings from two advertising channels.",
+              "link": {
+                "href": "/blog/meta-ads-vs-google-ads-dla-serwisu-lokalnego/",
+                "label": "Compare Google Ads and Meta Ads for a local business"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "meta-ads-jak-poprawic-jakosc-leadow",
+          "cat": "Meta Ads",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "Better leads from Meta Ads.",
+          "titleIt": "Is one extra question worth it?",
+          "seoTitle": "How to improve B2B lead quality in Meta Ads",
+          "seoDescription": "Test one extra question on a Facebook and Instagram lead form. Compare spend per enquiry, qualified company and meeting held in a fleet servicing example.",
+          "lede": "“Too many private owners, too few fleets.” That observation from a sales rep gives you a specific question to test in Meta Ads. Would asking how many vans a company runs secure more meetings with fleet managers for the same budget?",
+          "image": "/assets/case-autocentrum-elektronowa-zespol.webp",
+          "imageAlt": "The service team at Elektronowa.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "What makes a lead worth pursuing?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Suppose a garage in Gdynia wants annual service contracts for fleets of at least five vans. It can send a driver to collect vehicles across Gdańsk, Gdynia and Sopot. Longer trips are too expensive. You already have the essentials for a Facebook and Instagram ad."
+            },
+            {
+              "type": "paragraph",
+              "p": "“Run five or more vans in the Tri-City area? We’ll collect each van from your depot and bring it back after servicing. Leave your number and an adviser will call to discuss a maintenance schedule and quote.”"
+            },
+            {
+              "type": "paragraph",
+              "p": "Before the campaign starts, agree when a salesperson should mark a lead as qualified in the CRM. For this offer, the rep needs to confirm fleet size, collection location and whether the person responsible for maintenance wants to discuss an agreement. A tick on a form only tells part of that story."
+            },
+            {
+              "type": "heading",
+              "h": "Which question should you add to a Meta lead form?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Version A asks for a company name, a first name and a phone number. Version B adds one required question. “How many vans would you like the agreement to cover?” Offer four choices, “1–4”, “5–14”, “15 or more” and “Still working it out”. That last option helps a procurement officer gathering quotes for several branches."
+            },
+            {
+              "type": "paragraph",
+              "p": "Let everyone submit either form. Blocking one group at this stage would change both the question and who can enquire. Randomly split your audience into two groups without overlap. Keep the ad, location, dates, budget and campaign objective the same. Record the form version against each enquiry in the CRM."
+            },
+            {
+              "type": "paragraph",
+              "p": "Save the comparison with a form on your website for a separate experiment. Your site could include a map showing the vehicle collection area, for instance.",
+              "link": {
+                "href": "https://www.facebook.com/business/ads/ad-objectives/lead-generation/lead-ads-with-forms",
+                "label": "Explore Meta’s lead ad formats"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "What should the sales team record after a call?"
+            },
+            {
+              "type": "paragraph",
+              "p": "The rep might open with “Where would we collect your vans and how do you arrange servicing at the moment?” A business may own 30 vehicles and keep just two of them in the area."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Rotate enquiries from both forms across the same people. Agree on a target response time and a set number of call attempts.",
+                "Keep unanswered calls, incorrect numbers and confirmed poor fits separate. Record the actual reason a company declined.",
+                "Merge repeat requests about the same fleet. Track meetings booked and meetings held separately.",
+                "Allow both groups the same time to meet. If you choose a 14-day window, wait two weeks after the last submission."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "When does a more expensive lead buy a cheaper meeting?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Worked example.** Assume every submission came from a different business. The figures below cover ad spend alone."
+            },
+            {
+              "type": "list",
+              "list": [
+                "A. Spending PLN 1,200 generated 40 enquiries at PLN 30 each. Eight companies qualified and four attended meetings. Each qualified lead cost PLN 150 and each meeting cost PLN 300.",
+                "B. The same PLN 1,200 brought in 24 enquiries at PLN 50 each. Twelve businesses qualified and six attended meetings. Each qualified lead cost PLN 100 and each meeting cost PLN 200."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Version B delivered two extra meetings. With numbers this small, two rescheduled appointments could wipe out the difference. Repeat the test and track how many quotes turn into contracts. One large fleet could change the financial result considerably.",
+              "link": {
+                "label": "Calculating the cost of a new customer from Google Ads",
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Before spending another PLN 1,200, compare the answers on form B with the call notes. If people keep entering the size of their entire fleet, try “How many vans based in the Tri-City area would you like the agreement to cover?” The same call notes will let you assess the revised wording."
+            },
+            {
+              "type": "paragraph",
+              "p": "For a real example of how KTB Media assessed incoming enquiries, see our campaign for a car repair shop.",
+              "link": {
+                "href": "/blog/kampania-meta-ads-dla-warsztatu-case-study-budzet/",
+                "label": "From form submission to a conversation with a garage customer"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "strategia-social-media-dla-firm-b2b",
+          "cat": "B2B social media",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "How to run B2B social media",
+          "titleIt": "with 30 minutes of expert time a month",
+          "seoTitle": "B2B social media strategy. A four-week LinkedIn plan",
+          "seoDescription": "Turn one expert interview into four useful LinkedIn posts. A B2B editorial plan with sample questions and a way to track the quality of enquiries.",
+          "lede": "A buyer emails a photograph of a part and asks if you can deliver by Friday. Sales replies asking for a drawing and a few dimensions. That exchange can supply a month of B2B content. Find out what stops the estimator from quoting and show buyers how to check it before sending an enquiry.",
+          "image": "/assets/case-ddp-supply-praca-stocznia.webp",
+          "imageAlt": "A DDP Supply team member at work in a shipyard.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "What should B2B social media achieve?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Sit down with sales and open the last ten enquiries. For each one, note the first missing detail the salesperson had to request. A recurring gap gives you both a subject and a measurable objective. A company that makes parts to order might aim to increase the proportion of enquiries its team can quote on the first attempt."
+            },
+            {
+              "type": "paragraph",
+              "p": "Two people need help in this example. The maintenance engineer can photograph the part and describe its working conditions. The buyer assembles the documents and compares suppliers. Give the engineer a guide to framing a useful photograph. Give the buyer an email template that can be forwarded to the workshop floor."
+            },
+            {
+              "type": "heading",
+              "h": "How do you spend half an hour with an expert?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Before the meeting, the editor picks two similar jobs. One was priced immediately. The other took a week of correspondence. Remove customer details, names and prices from the working examples. Spend the first ten minutes asking the engineer to pinpoint the moment the two orders began to follow different paths."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Next eight minutes.** “If this photograph were all you had, which two questions would you ask before promising a date?” Record the engineer’s own words.",
+                "**Next seven minutes.** “Use this sample to show me what is difficult to judge from a photo. Which dimension changes the manufacturing process?” Ask for an exception to the rule.",
+                "**Final five minutes.** Read the summary back and agree on what can be published. If another approval is needed, name the reviewer before anyone starts designing or editing."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "What should you publish on LinkedIn for four weeks?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Week one.** Show two photographs of the same sample part. One lacks a reference point. The other shows the markings and scale. Open with “Would you commit to the same delivery date from either photo?” Explain what the estimator can establish and when the team still needs a drawing."
+            },
+            {
+              "type": "paragraph",
+              "p": "**Week two.** Produce a short slide deck for the person placing the order. The first slide shows the purpose of the component. Use the others to mark up where it fits, what material is needed and the quantity required. End with a list the buyer can copy. Check that the labels are legible on a phone without zooming in."
+            },
+            {
+              "type": "paragraph",
+              "p": "**Week three.** Invent two quotes with different scopes. One covers the part alone. The other includes taking measurements and delivery. A buyer should finish the post knowing what to ask both suppliers before comparing prices. Sales can reuse it when a customer asks about a price difference."
+            },
+            {
+              "type": "paragraph",
+              "p": "**Week four.** Publish an enquiry template. “We need [quantity] parts for [application], delivered to [location] by [date]. We have [documents] and are missing [details]. Can you take the measurements?” Name the person who handles drawings and provide an agreed private channel for confidential files.",
+              "link": {
+                "label": "Testing a Meta Ads lead form",
+                "href": "/blog/meta-ads-jak-poprawic-jakosc-leadow/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Where should the material live afterwards?"
+            },
+            {
+              "type": "paragraph",
+              "p": "If buyers use the template, put it on the service page with the best illustration and the answer to a recurring question from the comments. Share that URL in future posts, sales emails and trade show materials. Buyers will have one reliable place to find the current version when ordering again."
+            },
+            {
+              "type": "paragraph",
+              "p": "For DDP Supply, KTB Media combined photography of maritime work with LinkedIn content, a catalogue and sales presentations. The project shows how the same technical subject can serve several conversations with prospective business partners.",
+              "link": {
+                "href": "/realizacje/ddp-supply/",
+                "label": "Explore the DDP Supply project"
+              }
+            },
+            {
+              "type": "figure",
+              "image": "/assets/case-20261029b-ddp-supply-detail.webp",
+              "caption": "Three ways of presenting a service. B2B materials for DDP Supply."
+            },
+            {
+              "type": "heading",
+              "h": "How can you track enquiry quality?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Agree on what “ready to quote” means. For each month, divide the number of enquiries that meet the criteria by all enquiries for that service. In an illustrative comparison, nine out of 30 is 30% and 14 out of 35 is 40%. Record how many buyers used the template and which fields they still skipped."
+            },
+            {
+              "type": "paragraph",
+              "p": "Take that ten-percentage-point improvement to the sales team. Did more repeat customers order in the second month? They may already know what to send. If first-time buyers who used the template also supplied better information, build the next series around the most common remaining gap.",
+              "link": {
+                "href": "/blog/marketing-b2b-w-branzy-morskiej/",
+                "label": "How expert content supports maritime B2B sales"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "influencer-marketing-jak-wybrac-tworce",
+          "cat": "Influencer marketing",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "How to choose a creator",
+          "titleIt": "whose viewers could become customers",
+          "seoTitle": "Influencer marketing. How to choose a creator and measure sales",
+          "seoDescription": "Audit a creator’s audience, write a brief and agree on usage rights and advertising disclosures. An automotive example shows how to calculate cost per order.",
+          "lede": "Imagine an automotive accessories shop. Half a million people follow one channel for supercar launches. On a smaller channel, estate car owners ask whether a boot liner will still let them open the storage compartment. Who should launch the liner? Start with what their viewers might buy and what they need to see before deciding.",
+          "image": "/assets/case-20261029-extreme-tyres-hero.webp",
+          "imageAlt": "Drivers and the Extreme Tyres team at a motorsport event.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Who does the creator actually reach?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Write down who should do what after watching. Here, a driver needs to find a liner for the right body style and boot floor height. A creator able to demonstrate the difference in two vehicles can resolve a purchase question that even a large audience cannot answer for itself."
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask each candidate for figures covering the same period, such as the past 90 days. Compare similar formats and separate paid distribution. Look at audience countries, the median views of ten comparable posts and results from recent sponsorships. To find the median, sort the ten counts and average the fifth and sixth. A single viral hit will have less influence on your estimate of a typical video."
+            },
+            {
+              "type": "paragraph",
+              "p": "Read the comments on several older sponsored posts. Do viewers ask about price, variants or availability? Does the presenter come back to answer fitting questions? Write down what you learned from the conversation. You may uncover a buying concern the brand has left out of the product description."
+            },
+            {
+              "type": "heading",
+              "h": "What belongs in an influencer brief?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Explain what to test and where the evidence ends. Leave room for the creator to describe any inconvenience they encounter while using the product. Here is a sample brief for a fictional launch."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Task.** Show buyers how to recognise the two boot floor positions on a particular model before ordering.",
+                "**Evidence.** In one continuous shot, show the fit at the sill and then open the storage compartment. Identify the model year and body style.",
+                "**Limits.** Report the result for the configuration tested. Point viewers asking about other versions to the fit guide.",
+                "**Next step.** Demonstrate the selector in the online shop. Open the link on a phone and check it leads to the category shown on screen.",
+                "**Review.** Agree on a deadline for the brand’s technical check, identify the reviewer and decide how to correct a mistake after publication."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "For Extreme Tyres, we featured tyres alongside drivers and race circuits. The work illustrates how seeing a product in use can help a buyer understand what it was designed for.",
+              "link": {
+                "href": "/realizacje/extreme-tyres/",
+                "label": "See KTB Media’s work for Extreme Tyres"
+              }
+            },
+            {
+              "type": "figure",
+              "image": "/assets/case-20261029-extreme-tyres-work.webp",
+              "caption": "Showing the tyre in its racing context. Work by KTB Media for Extreme Tyres."
+            },
+            {
+              "type": "heading",
+              "h": "How should you disclose the ad and agree on usage rights?"
+            },
+            {
+              "type": "paragraph",
+              "p": "For campaigns in Poland, the consumer protection authority UOKiK recommends identifying the commercial relationship and advertiser clearly from the outset. Use the platform’s disclosure tool and add a legible label of your own, such as “Reklama marki XYZ” for Polish viewers. An agreed promotion in exchange for goods or services also requires disclosure. Check that the app’s controls leave the label visible on a phone.",
+              "link": {
+                "href": "https://uokik.gov.pl/influencer-marketing",
+                "label": "UOKiK guidance and answers for creators and advertisers in Poland"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Before settling the fee, describe what the brand wants to do with the finished video. Will it repost the clip, embed it in the shop, shorten it, translate it or run paid advertising from the creator’s account? Agree on channels, duration, territory, appearance permissions and music clearance for commercial use. Record the date advertising must stop and the renewal fee."
+            },
+            {
+              "type": "heading",
+              "h": "How do you know whether the campaign paid for itself?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Set a measurement window and give each creator a tagged link. Add a code if purchases often happen later. When one order carries both identifiers, count it once using its transaction number. Deduct cancellations and returns. Include production, product, licensing and media in your campaign costs."
+            },
+            {
+              "type": "paragraph",
+              "p": "In a worked example, a campaign costs PLN 6,000 and receives credit for 80 completed orders after returns. That is PLN 75 per order. If each sale contributes PLN 60 after variable costs and before marketing, 80 orders contribute PLN 4,800. The campaign falls PLN 1,200 short of covering its costs. Breaking even requires 100 such orders."
+            },
+            {
+              "type": "paragraph",
+              "p": "Some customers may have planned to buy anyway. Check the share of first-time customers, compare sales with similar trading weeks and record any overlapping promotions. That evidence will help you choose between commissioning a follow-up and licensing the existing footage for another ad.",
+              "link": {
+                "href": "/blog/produkcja-wideo-reklamowego-rolki-i-kampanie/",
+                "label": "How to plan multiple advertising edits from one shoot"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "produkcja-wideo-reklamowego-rolki-i-kampanie",
+          "cat": "Video production",
+          "date": "28 December 2026",
+          "dateISO": "2026-12-28",
+          "title1": "One day on set.",
+          "titleIt": "How many Reels and ads can you make?",
+          "seoTitle": "Video ad production. A shoot plan and a 20-second script",
+          "seoDescription": "Plan a product Reel and paid video ads in one shoot. See an eight-hour schedule, a timed script and a way to compare edits using qualified enquiries.",
+          "lede": "A drawer glides shut in the final shot. There is still one question on the buyer’s mind. Would that organiser fit in my kitchen? The answer could determine whether they send their measurements for a quote. That is a good reason to pack a tape measure and make time for one very precise close-up.",
+          "image": "/assets/case-pulsegt-warsztat-produkcja.webp",
+          "imageAlt": "Two people at the workbench during a shoot for PulseGT.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "What does a production team need to quote for a shoot?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Imagine a joinery business selling made-to-measure drawer organisers. Buyers often send the width of the drawer front when the joiner needs the space available inside. The owner wants to demonstrate where to place the tape and invite viewers to send their measurements. The producer can now plan for a kitchen, an organiser made for that particular drawer and someone who can demonstrate the measurement."
+            },
+            {
+              "type": "paragraph",
+              "p": "Agree on deliverables before booking the crew. We will plan a tutorial Reel, two ads with different openings and a short reminder. The Reel will be vertical at 9:16. Both ads will come in 9:16 and 4:5, while the reminder will run in portrait only. That makes four edits and six files to review. A second subtitle language would need additional translation and review time.",
+              "link": {
+                "label": "How to select a creator and measure the results",
+                "href": "/blog/influencer-marketing-jak-wybrac-tworce/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "How should you spend eight hours on set?"
+            },
+            {
+              "type": "paragraph",
+              "p": "The producer manages the schedule and permissions. The camera operator checks lighting, focus and framing. The joiner verifies the instructions. Before the shoot, the editor flags shots needed for more than one cut. A small crew can combine roles as long as someone has final say on whether the demonstration is accurate."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**8.00–9.00 am.** Set up the lights and play a test clip on a phone. If the steel tape reflects a light, change the angle before filming the full demonstration.",
+                "**9.00–11.00 am.** Film the measurement from above, then capture both ends of the tape in close-up. Photograph the position of the joiner’s hands for continuity.",
+                "**11.00 am–noon.** Record two openings. In one, an oversized organiser catches on the edge. In the other, the joiner holds the tape against the drawer front and asks, “Is this where you measure?”",
+                "**Noon–12.30 pm.** Break for the crew.",
+                "**12.30–2.00 pm.** Show the right organiser going into the drawer and film the finished result. Repeat the action with space for captions.",
+                "**2.00–3.00 pm.** Record the joiner’s lines and natural kitchen sounds. Capture the enquiry form on screen using dummy data.",
+                "**3.00–4.00 pm.** Reserve the last hour for missing shots, backups and clearing the location."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "What fits into a 20-second video ad?"
+            },
+            {
+              "type": "paragraph",
+              "p": "A timed script tells you whether a viewer has enough time to follow the demonstration and see what to do next. Read the lines aloud with a stopwatch while going through the motions."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**0–3 seconds.** The organiser catches on the drawer. We hear wood tap against the edge.",
+                "**3–8 seconds.** An overhead shot reveals the inside. The joiner says, “Measure between the two inside faces.”",
+                "**8–13 seconds.** A close-up of the scale cuts to a drawing. Arrows mark the depth and available height.",
+                "**13–17 seconds.** The organiser slides into place. A hand lays out the cutlery.",
+                "**17–20 seconds.** Three form fields appear with the prompt “Send your measurements for a quote”."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "For QARMAX, we also showed products in situations familiar to customers. KTB Media brought workshop and motorsport content into a regular video production schedule and paid Meta campaigns.",
+              "link": {
+                "href": "/realizacje/qarmax/",
+                "label": "Explore the QARMAX project"
+              }
+            },
+            {
+              "type": "figure",
+              "image": "/assets/case-20261029-qarmax-work.webp",
+              "caption": "KTB Media creative for QARMAX, from product shots to workshop and track footage."
+            },
+            {
+              "type": "heading",
+              "h": "How do you decide which edit to keep running?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Watch every export on a phone with the sound off. Ask someone outside the crew to show you where they would place the tape. If they choose the front panel, check whether the mistake stayed on screen longer than the correct technique. Before launch, also check that permissions for the people featured, footage and any music cover paid advertising."
+            },
+            {
+              "type": "paragraph",
+              "p": "Change only the first three seconds between the ads. Keep the offer, audience and landing page consistent. Tag each link separately and count completed requests containing all the measurements for each version. Divide each ad’s spend by its number of usable enquiries. If one opening attracts plenty of viewers and hardly any requests, look at how clearly it signals a made-to-measure service.",
+              "link": {
+                "href": "/blog/strategia-social-media-dla-firm-b2b/",
+                "label": "How to plan a month of posts around one expert interview"
+              }
+            }
+          ],
+          "inlineImage": null
+        },
+        {
+          "slug": "jak-wybrac-agencje-marketingowa-w-gdansku",
+          "dateISO": "2026-12-28",
+          "image": "/assets/case-ddp-supply-targi.webp",
+          "inlineImage": null,
+          "cat": "Strategy",
+          "date": "28 December 2026",
+          "title1": "How to choose a marketing agency in Gdańsk.",
+          "titleIt": "Give each team the same brief.",
+          "seoTitle": "Choosing a marketing agency in Gdańsk. A buyer’s guide",
+          "seoDescription": "Compare Gdańsk marketing agencies with a sample B2B brief, a 100-point scorecard and a 90-day plan for tracking enquiries through to completed jobs.",
+          "imageAlt": "Visitors speaking with the DDP Supply team at an industry trade show.",
+          "lede": "One agency offers twelve posts. Another recommends a day of filming. A third wants to interview your sales team. How do you compare the proposals? Ask each team to solve the same business problem. Here is a brief for a technical services company in Gdańsk that you can adapt for your own business.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "What should you send before the first call?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Take the last five enquiries that became orders and five that stalled after the quote. Remove identifying details. For each one, note what the buyer asked and what the salesperson needed to move the conversation forward. If four buyers asked how quickly you can reach the port, check whether your website answers that question."
+            },
+            {
+              "type": "paragraph",
+              "p": "Copy this **sample agency brief** and replace the figures, service and constraints with your own. Ask for a one-page response."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Service area.** We service equipment at industrial sites in Gdańsk and Gdynia. Outside the Tri-City area we only take scheduled inspections.",
+                "**Buying team.** A maintenance manager makes the first call. The purchasing department approves orders and needs a written scope of work and a proposed date.",
+                "**Quarterly objective.** We have capacity for four more inspections per month. We want to fill the gaps in the middle of the week.",
+                "**Baseline.** Last month we received 18 enquiries. Six included the equipment model, site and preferred date. Two led to completed inspections.",
+                "**Constraints.** We can film at our workshop for two hours per month. Clients prohibit photography on site. Add your total spending limit for the quarter here.",
+                "**Assignment.** Recommend one change for the first month. Tell us the total cost of testing it, how much time you need from our team and when you would stop the test."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "When does having a local team in Gdańsk matter?"
+            },
+            {
+              "type": "paragraph",
+              "p": "If you need to document work on site, ask who will visit the workshop, how long setup takes and what happens if a machine leaves early for delivery. A practical answer would be to film the identification plate and two visible symptoms first, then record the technician’s commentary in the afternoon."
+            },
+            {
+              "type": "paragraph",
+              "p": "At KTB Media we used maritime photography and video for DDP Supply’s LinkedIn communications. We also produced a catalogue and presentations for the team. When reviewing an agency portfolio, ask to see two uses of the same source material. Find out what a sales representative could send to a buyer after meeting at a trade show.",
+              "link": {
+                "label": "See the DDP Supply project",
+                "href": "/realizacje/ddp-supply/"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "How can you score proposals out of 100?"
+            },
+            {
+              "type": "paragraph",
+              "p": "These weights suit the service business in our example. Set your own before opening proposals. Award zero for a missing answer, half the points for a general promise and full marks for a commitment you can check."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**30 points for the objective.** How will we distinguish a booked inspection from a request for a user manual?",
+                "**25 points for measurement.** Who will connect the original enquiry to the purchasing decision and the completed job?",
+                "**20 points for delivery.** Who films, who checks the technical details and when will we receive the first cut?",
+                "**15 points for total cost.** Does the estimate include travel, revisions, media spend and changes to the website?",
+                "**10 points for handover.** Which accounts, files and rights to use the material will stay with our company after the engagement ends?"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "A proposal earning full marks for the objective, delivery and handover, half for measurement and zero for cost scores 72.5. Ask for the missing breakdown before making a decision. A score alone cannot tell you whether the investment makes sense."
+            },
+            {
+              "type": "heading",
+              "h": "What should you review after 30, 60 and 90 days?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**On day 30**, send a test enquiry and follow it to the person preparing the quote. **On day 60**, compare the proportion of complete enquiries and the time it takes to issue a quote. **On day 90**, count the extra inspections delivered and compare their contribution margin with marketing spend. Keep open quotes out of the sales total.",
+              "link": {
+                "label": "Calculate the cost of acquiring a customer through Google Ads",
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "If head office typically takes more than a quarter to approve an order, set a later review date for those enquiries. Bring your brief and one anonymised sales enquiry to a conversation with us. We can trace the steps from the initial question to the purchase and identify where buyers get stuck.",
+              "link": {
+                "label": "How we work with companies in Gdańsk",
+                "href": "/agencja-marketingowa-gdansk/"
+              }
+            }
+          ]
+        },
         {
           "slug": "jak-zwiekszyc-widocznosc-firmy-w-odpowiedziach-ai",
           "cat": "SEO and GEO",
@@ -8739,6 +10851,14 @@
                 "href": "/marketing-dla-branzy-morskiej/",
                 "label": "Explore KTB Media’s maritime marketing services"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "Start with a question that keeps coming back to the technical department. A short interview with an engineer can supply a series of posts for buyers.",
+              "link": {
+                "label": "A month of B2B social media content",
+                "href": "/blog/strategia-social-media-dla-firm-b2b/"
+              }
             }
           ]
         },
@@ -9171,6 +11291,14 @@
                 "href": "/realizacje/wiktorowicz/",
                 "label": "See the Wiktorowicz workshop project"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "If you also need several ad versions, plan the shots and allow time for retakes before you enter the workshop.",
+              "link": {
+                "label": "A shoot schedule and short video script",
+                "href": "/blog/produkcja-wideo-reklamowego-rolki-i-kampanie/"
+              }
             }
           ]
         },
@@ -9216,6 +11344,14 @@
               "link": {
                 "href": "/marketing-dla-warsztatu-samochodowego/",
                 "label": "Marketing for repair workshops"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Planning a reel with an automotive creator? First check how much of their audience lives within driving distance of the workshop.",
+              "link": {
+                "label": "How to select a creator and measure the results",
+                "href": "/blog/influencer-marketing-jak-wybrac-tworce/"
               }
             }
           ]
@@ -9290,6 +11426,14 @@
                 "href": "/marketing-dla-dealera-samochodowego/",
                 "label": "Marketing for automotive dealerships"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "A consistent sequence of photographs helps buyers compare two used cars. Give the photographer a shared shot list.",
+              "link": {
+                "label": "20 photos for a vehicle listing",
+                "href": "/blog/fotografia-motoryzacyjna-sesja-samochodu-na-sprzedaz/"
+              }
             }
           ]
         },
@@ -9341,6 +11485,14 @@
               "link": {
                 "href": "/marketing-dla-warsztatu-samochodowego/",
                 "label": "Marketing for repair workshops"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "When enquiries fall through on the first call, pick the most common reason and see whether you can identify it earlier.",
+              "link": {
+                "label": "Testing a Meta Ads lead form",
+                "href": "/blog/meta-ads-jak-poprawic-jakosc-leadow/"
               }
             }
           ],
@@ -11318,6 +13470,10 @@
           {
             "label": "Marketing for service centres",
             "href": "/marketing-dla-serwisu-samochodowego"
+          },
+          {
+            "label": "How to compare marketing agency proposals in Gdańsk",
+            "href": "/blog/jak-wybrac-agencje-marketingowa-w-gdansku/"
           }
         ],
         "slug": "agencja-marketingowa-gdansk",
@@ -11575,6 +13731,10 @@
           {
             "label": "Agencja marketingowa Gdynia",
             "href": "/agencja-marketingowa-gdynia"
+          },
+          {
+            "label": "Calculating the cost of a new customer from Google Ads",
+            "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/"
           }
         ],
         "slug": "marketing-dla-warsztatu-samochodowego",
@@ -11659,6 +13819,10 @@
           {
             "label": "Agencja marketingowa Gdynia",
             "href": "/agencja-marketingowa-gdynia"
+          },
+          {
+            "label": "Planning a tyre service campaign",
+            "href": "/blog/marketing-serwisu-opon-przed-sezonem/"
           }
         ],
         "slug": "marketing-dla-serwisu-samochodowego",
@@ -11744,6 +13908,10 @@
           {
             "label": "Agencja marketingowa Gdynia",
             "href": "/agencja-marketingowa-gdynia"
+          },
+          {
+            "label": "20 photos for a vehicle listing",
+            "href": "/blog/fotografia-motoryzacyjna-sesja-samochodu-na-sprzedaz/"
           }
         ],
         "slug": "marketing-dla-dealera-samochodowego",
@@ -11940,6 +14108,10 @@
           {
             "label": "Marketing dla dealera",
             "href": "/marketing-dla-dealera-samochodowego"
+          },
+          {
+            "label": "Marketing strategy for an automotive brand",
+            "href": "/blog/marketing-automotive-strategia-dla-marki-motoryzacyjnej/"
           }
         ],
         "slug": "marketing-dla-motoryzacji",

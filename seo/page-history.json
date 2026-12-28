@@ -8,8 +8,8 @@
     "lastmod": "2026-11-17"
   },
   "/agencja-marketingowa-gdansk/": {
-    "fingerprint": "510c60cb80878074bdb43af54bba38108b4662735b3b9a654c76bef658db5689",
-    "lastmod": "2026-11-17"
+    "fingerprint": "760734e19e760666300795a9afe1d41362e30fe65917f1830e3893abba80c542",
+    "lastmod": "2026-12-28"
   },
   "/agencja-marketingowa-gdynia/": {
     "fingerprint": "e2a744fbd35045bacac143da867fc524ed418ce4e14819a4d7a8807bf393d491",
@@ -32,8 +32,8 @@
     "lastmod": "2026-11-17"
   },
   "/blog/": {
-    "fingerprint": "86c40f1984dfc6269e46e7f66fc1802fe9bf2af66da73fd16ededf6f41a81862",
-    "lastmod": "2026-11-18"
+    "fingerprint": "5463ebe40d2eef2b977b0a077dce8ff6a7534cb0e3a4c9fef42caf7dbf335455",
+    "lastmod": "2026-12-28"
   },
   "/blog/ai-slop-co-to-jest-i-jak-go-unikac/": {
     "fingerprint": "6ffca17946eed3583172bf7440cac746125b9cdac39f100aa5360b6e4481b0a0",
@@ -55,9 +55,17 @@
     "fingerprint": "bd776a613a203694d97b4901f26d77f9d64129683aea0a1f94ed6529388f032c",
     "lastmod": "2026-11-18"
   },
+  "/blog/fotografia-motoryzacyjna-sesja-samochodu-na-sprzedaz/": {
+    "fingerprint": "2836400eb8e271af5654e47b8a7fcda2cd8330a2edd7ced8345a647fdf663aeb",
+    "lastmod": "2026-12-28"
+  },
   "/blog/google-ads-dla-dealera-samochodowego/": {
     "fingerprint": "7c26eaa6f9324029a9a2fc2fe489027da8cf6145a839cb1f49c1e77b220a575c",
     "lastmod": "2026-11-18"
+  },
+  "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/": {
+    "fingerprint": "4fdc688d7b398757bda26db7977555a6d0dbe9291608bba1da04b2e38a407609",
+    "lastmod": "2026-12-28"
   },
   "/blog/google-business-profile-dla-warsztatu-checklista/": {
     "fingerprint": "e77dac38c88244adddcc772ebecb7aae5a0706fb51d7e6d99c147593dff04384",
@@ -72,24 +80,28 @@
     "lastmod": "2026-11-17"
   },
   "/blog/ile-kosztuje-prowadzenie-social-media-gdansk/": {
-    "fingerprint": "62f6d75b0604407a8c1baddce3937909ff13abda6823b7921d63bd3d5ebc5496",
-    "lastmod": "2026-11-18"
+    "fingerprint": "c202c826a4844ce04d9928ee9da20fb9e41d18335bb8e688a87496e6f87c17e0",
+    "lastmod": "2026-12-28"
   },
   "/blog/ile-kosztuje-stworzenie-aplikacji-webowej-dla-firmy/": {
     "fingerprint": "f7ac6aa25b09234d2de7dc276a5a53d9089806703ac686fcd10907a105c42083",
     "lastmod": "2026-11-18"
   },
+  "/blog/influencer-marketing-jak-wybrac-tworce/": {
+    "fingerprint": "06287c8e9f0c9a72af7bd44b0a9ffceb154fd17ab32d81e179b704f2a420ebf0",
+    "lastmod": "2026-12-28"
+  },
   "/blog/instagram-dla-warsztatu-samochodowego/": {
-    "fingerprint": "38234d29adbdc354e3ae2bddf6c11bdcdb006481f1874461e9942ee73529372f",
-    "lastmod": "2026-11-17"
+    "fingerprint": "cb842ed36b13ac7cdb49873215476e2230ddd58314980bd1c607b33ad9cb52a0",
+    "lastmod": "2026-12-28"
   },
   "/blog/jak-mierzyc-cytowania-marki-w-ai/": {
     "fingerprint": "0e33172ab97162cdf36ea39348584bf41025e1db3eb881497e525afe934e3dd2",
     "lastmod": "2026-11-18"
   },
   "/blog/jak-nagrac-wideo-z-klientem-mechanikiem/": {
-    "fingerprint": "857b5a05244e0fcb010493ebbcbb655d2b32ae36a3ef7518052ebfb36c4cc1c8",
-    "lastmod": "2026-11-17"
+    "fingerprint": "3ef6a59c984fc675fc6eb32646d681b24550225afb9b3f30cef1e94c87472cc8",
+    "lastmod": "2026-12-28"
   },
   "/blog/jak-pozyskac-wiecej-recenzji-google-automotive/": {
     "fingerprint": "1aa9f804986125ef75bbe01ef05f7b6331ccc8a623ba1c8eea03fba0a50a0929",
@@ -103,6 +115,10 @@
     "fingerprint": "4de98cf1977cd484e0c5ed367b3ebc043ceb9f635cc2e3552a3cd537d90803c9",
     "lastmod": "2026-11-18"
   },
+  "/blog/jak-wybrac-agencje-marketingowa-w-gdansku/": {
+    "fingerprint": "e56bd8df3f52438f7113436c7957cdcf414e839eb7c4e423a422cd378f2d7226",
+    "lastmod": "2026-12-28"
+  },
   "/blog/jak-zastapic-abonamenty-wlasnym-oprogramowaniem/": {
     "fingerprint": "c449b99d3bd8b8aa66616081a14c472a529e17489824d7f6eed9874dec111047",
     "lastmod": "2026-11-18"
@@ -112,8 +128,8 @@
     "lastmod": "2026-11-18"
   },
   "/blog/kampania-meta-ads-dla-warsztatu-case-study-budzet/": {
-    "fingerprint": "c4ca57f4b0c5cb20ea5a80ece7bc662d521298c26b97293dc133bb2ea6bd462f",
-    "lastmod": "2026-11-17"
+    "fingerprint": "2579a67ddb8f1b0206838d605f2fa831e4fce8d8f8332bc2cbb72661d7a91377",
+    "lastmod": "2026-12-28"
   },
   "/blog/kiedy-rebrandowac-warsztat/": {
     "fingerprint": "9331c0acb31f478a1049b1697069e871a161e8c5016c0266e0007f5c65e37c7b",
@@ -123,17 +139,25 @@
     "fingerprint": "17c84b361e1db4ce13c6870d395b666458d35a1ac0ad399bec3e59be67d6c3f1",
     "lastmod": "2026-11-18"
   },
+  "/blog/marketing-automotive-strategia-dla-marki-motoryzacyjnej/": {
+    "fingerprint": "1a706c483bad4651aec32a60a4ffd132c40d9894d8ae2d13bb155ec295af6b5a",
+    "lastmod": "2026-12-28"
+  },
   "/blog/marketing-b2b-w-branzy-morskiej/": {
-    "fingerprint": "ae61775739c564d1243939c8400e2259c194c61933e4a7dcd36c2159a6ee1df6",
-    "lastmod": "2026-11-18"
+    "fingerprint": "fd555f76c6259ad75f163f4c9dea8233ea5a73c2fbfdb0631f90028e1a04a43d",
+    "lastmod": "2026-12-28"
   },
   "/blog/marketing-dla-dealera-samochodowego-nowe-uzywane/": {
-    "fingerprint": "287f9bcad2e460da0dc0d2f273384c1b72674b3394ef98ab2b101096f82967aa",
-    "lastmod": "2026-11-17"
+    "fingerprint": "a3ef2aa03b6b0e5a230ee9fa6f432298acf3b2f734704714c40252aed393772d",
+    "lastmod": "2026-12-28"
   },
   "/blog/marketing-dla-samego-marketingu/": {
     "fingerprint": "96d73b26376f3a990cce96e5e25b2872c8b6ab9f3a4307390af8999778512c22",
     "lastmod": "2026-11-17"
+  },
+  "/blog/marketing-serwisu-opon-przed-sezonem/": {
+    "fingerprint": "36402b60b0aed69084b79f5c4efb0de5ad18a19f1741359f77584c3f1ecea0ff",
+    "lastmod": "2026-12-28"
   },
   "/blog/marketing-za-200-zl-z-allegro-czy-warto/": {
     "fingerprint": "cab5242439b4cd6954216374613126a89eed3563739f416a7c81ec93bd4c14df",
@@ -143,6 +167,10 @@
     "fingerprint": "6e7dbe99f4086c56ccdf78c3171957ac31c509fe35d36490e90a815a192b5c0e",
     "lastmod": "2026-11-17"
   },
+  "/blog/meta-ads-jak-poprawic-jakosc-leadow/": {
+    "fingerprint": "1a0629d4279505b0c83f3f45c9b70e2cf0aed2c72ad1ab35451c94c775a52f30",
+    "lastmod": "2026-12-28"
+  },
   "/blog/meta-ads-vs-google-ads-dla-serwisu-lokalnego/": {
     "fingerprint": "8050c1409f96adbd99d84837c3552131bfef307532cc196635c2317bf23c9864",
     "lastmod": "2026-11-17"
@@ -150,6 +178,10 @@
   "/blog/pozycjonowanie-firmy-motoryzacyjnej-w-trojmiescie/": {
     "fingerprint": "72de9f4fc96f9aada44f6542650d7451e31e18339a879007e79da0a7926555bf",
     "lastmod": "2026-11-17"
+  },
+  "/blog/produkcja-wideo-reklamowego-rolki-i-kampanie/": {
+    "fingerprint": "09a8ab3201e40e4d862290ec754386a3941c232a32ca3b9d5315057031a8b5bf",
+    "lastmod": "2026-12-28"
   },
   "/blog/projekt-design-a-obrazek-grafika-roznice/": {
     "fingerprint": "769e089febd8e48305917bdb7c751071f2865c3217aa62edd877bd86cea87b43",
@@ -160,16 +192,24 @@
     "lastmod": "2026-11-18"
   },
   "/blog/rebrand-bez-kryzysu/": {
-    "fingerprint": "55c3a4c093329512722f3eb4ccf2be7d1477461446cdfb29df7fcb7bd24f2df1",
-    "lastmod": "2026-11-18"
+    "fingerprint": "4edf17c824f711a7a2c20a36a6386f55057df2c2036d90076cafd4b1447127a4",
+    "lastmod": "2026-12-28"
+  },
+  "/blog/reklama-czesci-samochodowych-google-shopping/": {
+    "fingerprint": "3107192b2baf8224f57343b8ada23064ca5a9366ac0e3e912442e0ca455bc262",
+    "lastmod": "2026-12-28"
   },
   "/blog/seo-dla-producenta-czesci-samochodowych/": {
-    "fingerprint": "20168384877057ac959f18c349f4db23841e80689f1243624b11505ced14d63a",
-    "lastmod": "2026-11-18"
+    "fingerprint": "e25e5008131e72d94dc9df5a51c09972186133c670cd437166710971fe65498e",
+    "lastmod": "2026-12-28"
   },
   "/blog/seo-lokalne-dla-warsztatu-top-3-google-maps/": {
     "fingerprint": "3ef76f2d37555005ea4e2e1de009860d8c080d5ba2be0e241fae973caf3256f1",
     "lastmod": "2026-11-17"
+  },
+  "/blog/strategia-social-media-dla-firm-b2b/": {
+    "fingerprint": "2f29139afe54d5b6f686708812ebb47cd00f5e117f2a51e6d8e075145d91655d",
+    "lastmod": "2026-12-28"
   },
   "/blog/strona-internetowa-dla-serwisu-samochodowego-2026/": {
     "fingerprint": "a9b26db8920fbac8f83bd65cbbe4aa99df42b5231cb07793b96d2b82dfcc2c2a",
@@ -195,9 +235,37 @@
     "fingerprint": "4184002cdb92a03ede6dbca0f6f75956eb2588bdfb189d2ed2b433bd4295f9ad",
     "lastmod": "2026-11-18"
   },
+  "/en/blog/automotive-marketing-strategy/": {
+    "fingerprint": "a35401bade30db8434afd5a49c75496ff13b7de3b4453110205800786fdf6b43",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/automotive-photography-for-car-listings/": {
+    "fingerprint": "a37b5577399ed4df0cd7121679bd69e0e64fdebfc5cb855b9fbd517b5c17e9a1",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/b2b-social-media-strategy/": {
+    "fingerprint": "2024860175c9bcf472557e3e43f539b0af1323ba4c0e14fa20b090367d90b49a",
+    "lastmod": "2026-12-28"
+  },
   "/en/blog/business-ai-adoption-us-eu-poland/": {
     "fingerprint": "df0025f68a69c339528fd92544b4849a1ca52ab6ea96d26d3f7903f7cb8786e7",
     "lastmod": "2026-11-18"
+  },
+  "/en/blog/google-ads-customer-acquisition-cost/": {
+    "fingerprint": "5ba7a7251461b9819249cc7cfdba04669fc4d5f20e3a6b96500c569a826dd02a",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/google-shopping-auto-parts/": {
+    "fingerprint": "6b346c831ce64155de7497427b9144d57b55bebb5449a2444046c9f52b61241b",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/how-to-choose-a-marketing-agency-in-gdansk/": {
+    "fingerprint": "0ad64ba95b816a876022ed2bf92b40d06269cf161819dca85e2f85492a748113",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/how-to-choose-an-influencer/": {
+    "fingerprint": "c58e72649a0efc83c5461f72324f126239b42255733a7dd5847d70aab3b5bc92",
+    "lastmod": "2026-12-28"
   },
   "/en/blog/how-to-get-cited-in-ai-search/": {
     "fingerprint": "7cc19b5bc7b5d487f3f1f5752072d12f85f29f2ed9ddba151f0085e47288cf8c",
@@ -207,9 +275,21 @@
     "fingerprint": "2b370888fe11e76a6a7a56ded8fa98b0eb41f1db54efdab5154f5e1895a8d722",
     "lastmod": "2026-11-18"
   },
+  "/en/blog/meta-ads-lead-quality/": {
+    "fingerprint": "a17477c70dae0eed313a6d839ec53a43420b24d5dd56f189390af22c34c9a9d9",
+    "lastmod": "2026-12-28"
+  },
   "/en/blog/replacing-software-subscriptions/": {
     "fingerprint": "9418c06a8d972fdd90ffeda26c8479c24d17cee9cddfa7be9a06e9b5e4156392",
     "lastmod": "2026-11-18"
+  },
+  "/en/blog/tyre-service-marketing/": {
+    "fingerprint": "487e26ee30dd741d5d3249d8bec9257508528a52c205e2f2caaa46515a1ae62b",
+    "lastmod": "2026-12-28"
+  },
+  "/en/blog/video-production-for-reels-and-ads/": {
+    "fingerprint": "790f502f0d9c39d37e616c4bfc053f2c80ae04246621e614f4fb8ceebf86def0",
+    "lastmod": "2026-12-28"
   },
   "/en/contact/": {
     "fingerprint": "8441134c800552b84e3d222cf1301e42409e27705b4839233642e0f1f67c214c",
@@ -240,24 +320,24 @@
     "lastmod": "2026-11-17"
   },
   "/marketing-dla-dealera-samochodowego/": {
-    "fingerprint": "17b928dac026a7f95c670380e945009d069d8533455575498e35e2200cee5636",
-    "lastmod": "2026-11-17"
+    "fingerprint": "d612f4d2c92f088e8113e25ccab54163738d8aa0f75bfda974df0f0c2d4dd8a9",
+    "lastmod": "2026-12-28"
   },
   "/marketing-dla-motoryzacji/": {
-    "fingerprint": "50491f8ec678701c6882959b6fd0550beef90f022d75d3058034280c8a2c9b8d",
-    "lastmod": "2026-11-17"
+    "fingerprint": "aa751455c12e9c28025e896f241cd4358bd15908f6b8662ff89e20a83ae5d3d5",
+    "lastmod": "2026-12-28"
   },
   "/marketing-dla-producenta-czesci-samochodowych/": {
-    "fingerprint": "d8c9d21f342bbc3c1b17968ae4678a9f7cf6b3ece13d7fdeb403f38ef2065afc",
-    "lastmod": "2026-11-17"
+    "fingerprint": "d1dcc186be22c2bb1e62c53c8ae4d411f5891051ca4c7e54eb08ce4c8a4bcb0c",
+    "lastmod": "2026-12-28"
   },
   "/marketing-dla-serwisu-samochodowego/": {
-    "fingerprint": "b76246fc40be0e2ff38de2a0ab4f8fa1eab1a6988833e76586f235a40a6f33ff",
-    "lastmod": "2026-11-17"
+    "fingerprint": "83f3e31573b963ad098b2f2552f14bdf4ae4306ed9fc1d555ff96562fb439cc1",
+    "lastmod": "2026-12-28"
   },
   "/marketing-dla-warsztatu-samochodowego/": {
-    "fingerprint": "d7a445f26c68935ba6981937700b0038f54bf00da12c6b4d02e933594420863a",
-    "lastmod": "2026-11-17"
+    "fingerprint": "4fc99f99e498c1bef896c2967b2706e5f535e63e62dadbec8829979ee2d0ea9f",
+    "lastmod": "2026-12-28"
   },
   "/o-nas/": {
     "fingerprint": "ca3e2fb85c9949639e328423dcea2b5865886833487b80fcfb3d7a715d2a8eae",

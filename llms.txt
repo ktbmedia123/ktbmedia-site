@@ -2,7 +2,7 @@
 
 > KTB Media sp. z o.o. to agencja marketingowa i studio produktów cyfrowych z Pruszcza Gdańskiego. Firma obsługuje Trójmiasto, Pomorskie i klientów z całej Polski. Specjalizuje się w automotive, marine i technicznym B2B, ale pracuje również z innymi branżami.
 
-Ostatnia aktualizacja: 2026-11-18
+Ostatnia aktualizacja: 2026-12-28
 
 ## Dane firmy
 
@@ -89,6 +89,17 @@ Udokumentowane realizacje obejmują między innymi AutoCentrum Elektronowa, Grup
 - Strona GT Serwis Barniewice: https://ktbmedia.eu/realizacje/digital/gt-serwis-www/
 
 ## Artykuły eksperckie
+
+- Marketing automotive dla marki, dystrybutora i warsztatu — https://ktbmedia.eu/blog/marketing-automotive-strategia-dla-marki-motoryzacyjnej/
+- Fotografia motoryzacyjna. 20 zdjęć samochodu na sprzedaż — https://ktbmedia.eu/blog/fotografia-motoryzacyjna-sesja-samochodu-na-sprzedaz/
+- Google Shopping. Jak reklamować części samochodowe? — https://ktbmedia.eu/blog/reklama-czesci-samochodowych-google-shopping/
+- Marketing serwisu opon przed sezonem. Jak zapełnić grafik? — https://ktbmedia.eu/blog/marketing-serwisu-opon-przed-sezonem/
+- Google Ads dla usług. Jak policzyć koszt pozyskania klienta — https://ktbmedia.eu/blog/google-ads-dla-firm-uslugowych-koszt-klienta/
+- Meta Ads. Jak poprawić jakość leadów z formularzy B2B? — https://ktbmedia.eu/blog/meta-ads-jak-poprawic-jakosc-leadow/
+- Strategia social media B2B. Plan publikacji na miesiąc — https://ktbmedia.eu/blog/strategia-social-media-dla-firm-b2b/
+- Influencer marketing. Jak wybrać twórcę i policzyć efekt — https://ktbmedia.eu/blog/influencer-marketing-jak-wybrac-tworce/
+- Produkcja wideo reklamowego. Plan dnia i scenopis rolki — https://ktbmedia.eu/blog/produkcja-wideo-reklamowego-rolki-i-kampanie/
+- Agencja marketingowa w Gdańsku. Jak porównać oferty? — https://ktbmedia.eu/blog/jak-wybrac-agencje-marketingowa-w-gdansku/
 
 - Jak zwiększyć widoczność firmy w ChatGPT i Google AI: https://ktbmedia.eu/blog/jak-zwiekszyc-widocznosc-firmy-w-odpowiedziach-ai/
 - Ile firm korzysta z AI w Polsce, UE i USA? Dane 2026: https://ktbmedia.eu/blog/ile-firm-korzysta-z-ai-usa-europa-polska/

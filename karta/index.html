@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="/assets/favicon-32.png">
+  <title>KTB Media</title>
+  <style>
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: #f3eee4; color: #14110f; font: 1.1rem/1.5 system-ui,sans-serif; }
+    main { padding: 2rem; max-width: 24rem; }
+    img { width: 10rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/assets/logo.png" alt="KTB Media">
+    <p role="status">Otwórz pełny link otrzymany od KTB Media.</p>
+    <noscript>Do otwarcia karty potrzebny jest JavaScript.</noscript>
+  </main>
+  <script type="module">
+    // The fragment never goes to the server. Authenticate the whole document before displaying it.
+    const token = location.hash.slice(1);
+    addEventListener('hashchange', () => location.reload());
+    const status = document.querySelector('[role=status]');
+    if (/^[A-Za-z0-9_-]{43}$/.test(token)) {
+      status.textContent = 'Otwieramy kartę…';
+      try {
+        const bytes = Uint8Array.from(atob(token.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+        const key = await crypto.subtle.importKey('raw', bytes, 'AES-GCM', false, ['decrypt']);
+        const response = await fetch('./dane.bin', {cache: 'no-store', credentials: 'omit'});
+        if (!response.ok) throw new Error('Unavailable');
+        const data = new Uint8Array(await response.arrayBuffer());
+        const html = await crypto.subtle.decrypt({name: 'AES-GCM', iv: data.subarray(0, 12)}, key, data.subarray(12));
+        document.open();
+        document.write(new TextDecoder().decode(html));
+        document.close();
+      } catch {
+        status.textContent = 'Nie udało się otworzyć karty. Sprawdź, czy link jest kompletny i aktualny.';
+      }
+    }
+  </script>
+</body>
+</html>

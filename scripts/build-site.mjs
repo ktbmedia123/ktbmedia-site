@@ -52,13 +52,15 @@ function walk(dir) {
     const file = path.join(dir, entry.name);
     if (entry.isDirectory()) { walk(file); continue; }
     if (!file.endsWith('.html')) continue;
+    // Keep the standalone, link-only card free of analytics and application scripts.
+    if (path.relative(dist, file) === path.join('karta', 'index.html')) continue;
     let html = fs.readFileSync(file, 'utf8');
     // All React entry points can navigate to the marine landing through the footer.
     if (html.includes('src="/app.js') && !html.includes('src="/marine-landing.js')) {
       html = html.replace(/(<script src="\/app\.js)/, '<script src="/marine-landing.js?v=20261026-marine"></script>\n  $1');
     }
     if (html.includes('src="/app.js')) {
-      html = html.replace(/(<script src="\/(?:marine-landing|app)\.js)/, '<script defer src="/localized-routes.js?v=20261118-blog"></script>\n  $1');
+      html = html.replace(/(<script src="\/(?:marine-landing|app)\.js)/, '<script defer src="/localized-routes.js?v=20261228-blog"></script>\n  $1');
     }
     html = installPageBoot(html);
     if (path.relative(dist, file) === path.join('proces', 'index.html')) {

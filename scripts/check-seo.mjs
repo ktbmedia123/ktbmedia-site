@@ -14,6 +14,16 @@ const history = JSON.parse(fs.readFileSync(path.join(root, 'seo/page-history.jso
 const maps = ['pages', 'blog', 'realizacje'].map(name => fs.readFileSync(path.join(dist, `sitemap-${name}.xml`), 'utf8'));
 const urls = maps.flatMap(map => [...map.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]));
 assert.equal(new Set(urls).size, urls.length, 'Powtórzone adresy w sitemap');
+const cardDir = path.join(dist, 'karta');
+assert.deepEqual(fs.readdirSync(cardDir).sort(), ['dane.bin', 'index.html'], 'Nieoczekiwany plik w katalogu karty');
+const card = fs.readFileSync(path.join(cardDir, 'index.html'), 'utf8');
+assert.match(card, /name="robots" content="noindex, nofollow/);
+assert.match(card, /name="referrer" content="no-referrer"/);
+assert(!/analytics\.js|googletagmanager|rel="canonical"/.test(card), 'Karta musi pozostać niezależna od strony i analityki');
+assert(!urls.some(url => url.includes('/karta/')), 'Karta w mapie witryny');
+for (const name of ['llms.txt', 'robots.txt', 'content.js', 'content/site.json', 'localized-routes.js']) {
+  assert(!fs.readFileSync(path.join(dist, name), 'utf8').includes('/karta/'), 'Adres karty w ' + name);
+}
 const pages = new Map();
 const hiddenSlugs = new Set((data.visibility?.items || []).filter(item => item.visible === false).map(item => item.slug));
 function inspect(node, result, inPrerender = false) {
@@ -65,6 +75,7 @@ for (const url of urls) {
   for (const href of result.links) {
     const target = new URL(href, url);
     if (target.origin !== 'https://ktbmedia.eu') continue;
+    assert(!/^\/karta(?:\/|$)/.test(target.pathname), 'Publiczny link do karty na ' + route);
     assert(fs.existsSync(path.join(dist, target.pathname, 'index.html')) || fs.existsSync(path.join(dist, target.pathname)), `Nieistniejący link ${route} → ${href}`);
     assert(!hiddenSlugs.has(target.pathname.match(/^\/realizacje\/(?:digital\/)?([^/]+)\/$/)?.[1]), `Link do ukrytej realizacji ${route}`);
   }
