@@ -4,7 +4,8 @@
 - W CMS dodano opcje `bayDemo` i `utmDemo` dla akapitu w obu językach. Kalkulator porównuje wynik dwóch usług na godzinę zajęcia stanowiska przed kosztami stałymi. Generator UTM zastępuje wcześniejsze oznaczenia, zachowuje pozostałe parametry i fragment adresu. Oba przykłady działają lokalnie w przeglądarce. Poprawiono formatowanie nazw z podkreśleniami i kopiowanie cytatów wewnątrz postów.
 - Przygotowano cztery nowe ilustracje i wykorzystano zdjęcia oraz grafiki z biblioteki KTB. Dodano odsyłacze w dziesięciu wcześniejszych poradnikach PL/EN, pary adresów językowych, wpisy w llms.txt oraz daty rzeczywistych zmian w mapach. Blog zawiera 75 polskich artykułów, a jego mapa 119 adresów.
 - Lokalnie przeszły build, kontrola SEO wszystkich 162 adresów, porównanie CMS z poprzednią wersją, walidacja konfiguracji i test 34 nowych dokumentów w przeglądarce przy szerokościach 320, 390 i 1440 px. Sprawdzono obliczenia, odrzucanie niepoprawnych danych, reset, zmianę języka i zgodność tekstu ze schowkiem dla 50 przycisków.
-- Do wykonania po publikacji przez GitHub i Netlify pozostaje potwierdzenie dostępności artykułów, ilustracji i map na ktbmedia.eu. Seria ma być dostępna przez mapę bloga. Ręcznych zgłoszeń dla tych 34 adresów nie wykonywano.
+- Wdrożono c7ad3f5 przez GitHub i Netlify. Na ktbmedia.eu potwierdzono wszystkie 34 dokumenty z treścią dostępną bez JS, canonical, hreflang, danymi BlogPosting i dyrektywą index. Wczytano 17 ilustracji. Sprawdzono mapy, zgodność CMS i zachowanie noindex karty usług. Powtórzono testy przeglądarkowe 34 stron, obu narzędzi i 50 przycisków bez błędów.
+- Nowe adresy są w sitemap-blog.xml. Po wykorzystaniu dziennego limitu Search Console przy wcześniejszej serii nie wykonano ręcznych zgłoszeń dla tych 34 adresów. Przy kolejnej ocenie widoczności sprawdzić w Search Console faktyczną indeksację i zapytania osobno dla obu języków.
 
 ---
 
