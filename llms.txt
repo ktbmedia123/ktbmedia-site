@@ -2,7 +2,7 @@
 
 > KTB Media sp. z o.o. to agencja marketingowa i studio produktów cyfrowych z Pruszcza Gdańskiego. Firma obsługuje Trójmiasto, Pomorskie i klientów z całej Polski. Specjalizuje się w automotive, marine i technicznym B2B, ale pracuje również z innymi branżami.
 
-Ostatnia aktualizacja: 2026-12-28
+Ostatnia aktualizacja: 2026-12-31
 
 ## Dane firmy
 
@@ -89,6 +89,24 @@ Udokumentowane realizacje obejmują między innymi AutoCentrum Elektronowa, Grup
 - Strona GT Serwis Barniewice: https://ktbmedia.eu/realizacje/digital/gt-serwis-www/
 
 ## Artykuły eksperckie
+
+- Reklama warsztatu. Ile zostaje na godzinę stanowiska? — https://ktbmedia.eu/blog/jakie-uslugi-reklamowac-warsztat-godzina-stanowiska/ | EN — https://ktbmedia.eu/en/blog/garage-advertising-per-bay-hour/
+- Parametry UTM w GA4. Jak oznaczyć linki do kampanii? — https://ktbmedia.eu/blog/parametry-utm-kampanie-ga4/ | EN — https://ktbmedia.eu/en/blog/utm-campaign-tracking-ga4/
+- 4 gotowe posty dla warsztatu z jednego pytania kierowcy — https://ktbmedia.eu/blog/posty-dla-warsztatu-z-pytan-kierowcow/ | EN — https://ktbmedia.eu/en/blog/garage-social-posts-from-customer-questions/
+- Dlaczego Google nie indeksuje strony? Sprawdź URL w GSC — https://ktbmedia.eu/blog/dlaczego-google-nie-indeksuje-strony-search-console/ | EN — https://ktbmedia.eu/en/blog/why-google-has-not-indexed-your-page/
+- Nieobecności w warsztacie. Lista rezerwowa i wzory SMS — https://ktbmedia.eu/blog/nieobecnosci-w-warsztacie-lista-rezerwowa-sms/ | EN — https://ktbmedia.eu/en/blog/garage-no-shows-waiting-list/
+- Google Ads dla warsztatu. Jak wykluczać słowa kluczowe? — https://ktbmedia.eu/blog/google-ads-warsztat-wykluczajace-slowa-kluczowe/ | EN — https://ktbmedia.eu/en/blog/google-ads-negative-keywords-for-garages/
+- Zdjęcia części samochodowych do sklepu. Plan sesji dla SKU — https://ktbmedia.eu/blog/zdjecia-czesci-samochodowych-do-sklepu/ | EN — https://ktbmedia.eu/en/blog/car-parts-product-photography/
+- Oferta serwisu floty aut dostawczych. Jak zacząć pilotaż? — https://ktbmedia.eu/blog/oferta-serwisu-floty-aut-dostawczych/ | EN — https://ktbmedia.eu/en/blog/van-fleet-maintenance-proposal/
+- Wyszukiwarka części samochodowych. Jak naprawić brak wyników? — https://ktbmedia.eu/blog/wyszukiwarka-czesci-samochodowych-brak-wynikow/ | EN — https://ktbmedia.eu/en/blog/car-parts-search-no-results/
+- Test A/B w Meta Ads. Która reklama umawia jazdy próbne? — https://ktbmedia.eu/blog/test-ab-kreacji-meta-ads-jazdy-probne/ | EN — https://ktbmedia.eu/en/blog/meta-ads-creative-test-test-drives/
+- Status naprawy i odbiór auta. Wiadomości z warsztatu — https://ktbmedia.eu/blog/status-naprawy-i-odbior-auta-z-warsztatu/ | EN — https://ktbmedia.eu/en/blog/garage-repair-updates-and-collection/
+- Import cen z CSV. Jak zaprojektować podgląd w panelu? — https://ktbmedia.eu/blog/import-cen-z-csv-panel-administracyjny/ | EN — https://ktbmedia.eu/en/blog/csv-price-import-preview/
+- Jak nagrać film przed i po w studiu auto detailingu? — https://ktbmedia.eu/blog/film-przed-i-po-auto-detailing/ | EN — https://ktbmedia.eu/en/blog/before-and-after-car-detailing-video/
+- Migracja strony WWW i SEO. Jak ułożyć mapę przekierowań 301 — https://ktbmedia.eu/blog/migracja-strony-mapa-przekierowan-301/ | EN — https://ktbmedia.eu/en/blog/website-migration-redirect-map/
+- Jak przypisać sprzedaż do reklamy lokalnej bez duplikatów? — https://ktbmedia.eu/blog/jak-przypisac-sprzedaz-do-reklamy-lokalnej/ | EN — https://ktbmedia.eu/en/blog/local-advertising-sales-attribution/
+- Relacja z targów B2B dla producenta. Jak zaplanować materiał? — https://ktbmedia.eu/blog/relacja-z-targow-b2b-dla-producenta/ | EN — https://ktbmedia.eu/en/blog/b2b-trade-show-content-for-manufacturers/
+- Case study B2B w branży morskiej bez nazwy klienta — https://ktbmedia.eu/blog/case-study-b2b-branza-morska-bez-nazwy-klienta/ | EN — https://ktbmedia.eu/en/blog/anonymous-maritime-b2b-case-study/
 
 - Panel warsztatu. Zmień godziny otwarcia w jednym miejscu — https://ktbmedia.eu/blog/panel-warsztatu-zmiana-godzin-otwarcia/
 - Własny panel administracyjny czy WordPress? Test edycji — https://ktbmedia.eu/blog/wlasny-panel-administracyjny-czy-wordpress/

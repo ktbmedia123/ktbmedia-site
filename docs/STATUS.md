@@ -1,3 +1,13 @@
+# 31 grudnia 2026 — 17 poradników dla warsztatów, sklepów i zespołów marketingu
+
+- Dodano 17 artykułów po polsku i 17 wersji angielskich. Wśród tematów są wybór usług do promocji, obsługa floty, lista rezerwowa, wiadomości do kierowców, Google Ads, testy Meta Ads, UTM, przypisywanie sprzedaży, posty dla serwisu, fotografia części, film z detailingu, targi B2B i opis realizacji morskiej. Poradniki techniczne dotyczą wyszukiwarki części, importu cen, migracji WWW i diagnostyki indeksowania.
+- W CMS dodano opcje `bayDemo` i `utmDemo` dla akapitu w obu językach. Kalkulator porównuje wynik dwóch usług na godzinę zajęcia stanowiska przed kosztami stałymi. Generator UTM zastępuje wcześniejsze oznaczenia, zachowuje pozostałe parametry i fragment adresu. Oba przykłady działają lokalnie w przeglądarce. Poprawiono formatowanie nazw z podkreśleniami i kopiowanie cytatów wewnątrz postów.
+- Przygotowano cztery nowe ilustracje i wykorzystano zdjęcia oraz grafiki z biblioteki KTB. Dodano odsyłacze w dziesięciu wcześniejszych poradnikach PL/EN, pary adresów językowych, wpisy w llms.txt oraz daty rzeczywistych zmian w mapach. Blog zawiera 75 polskich artykułów, a jego mapa 119 adresów.
+- Lokalnie przeszły build, kontrola SEO wszystkich 162 adresów, porównanie CMS z poprzednią wersją, walidacja konfiguracji i test 34 nowych dokumentów w przeglądarce przy szerokościach 320, 390 i 1440 px. Sprawdzono obliczenia, odrzucanie niepoprawnych danych, reset, zmianę języka i zgodność tekstu ze schowkiem dla 50 przycisków.
+- Do wykonania po publikacji przez GitHub i Netlify pozostaje potwierdzenie dostępności artykułów, ilustracji i map na ktbmedia.eu. Seria ma być dostępna przez mapę bloga. Ręcznych zgłoszeń dla tych 34 adresów nie wykonywano.
+
+---
+
 # 28 grudnia 2026 — wybór liczby publikacji i kampanii w karcie usług
 
 - Domyślnie zaznaczony jest tylko Social Standard. Suwak pozwala wybrać 4–24 publikacje, domyślnie 8. Liczba postów, rolek i plansz relacji aktualizuje się w karcie, podsumowaniu i kopiowanej wycenie. Google Ads (2–6, domyślnie 4) i Meta Ads (2–4, domyślnie 3) można włączyć niezależnie.

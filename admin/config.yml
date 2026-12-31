@@ -859,6 +859,8 @@ collections:
                               - { label: Tekst (obsługuje **bold** i _italic_), name: p, widget: text }
                               - { label: "Etykieta przycisku kopiowania", name: copyLabel, widget: string, required: false }
                               - { label: "Dodaj demo godzin otwarcia", name: hoursDemo, widget: boolean, default: false, required: false }
+                              - { label: "Kalkulator wyniku na godzinę stanowiska", name: bayDemo, widget: boolean, default: false, required: false }
+                              - { label: "Generator linków UTM", name: utmDemo, widget: boolean, default: false, required: false }
                               - label: Odsyłacz po akapicie
                                 name: link
                                 widget: object
@@ -1441,6 +1443,8 @@ collections:
                               - { label: Text, name: p, widget: text }
                               - { label: "Copy button label", name: copyLabel, widget: string, required: false }
                               - { label: "Show opening hours demo", name: hoursDemo, widget: boolean, default: false, required: false }
+                              - { label: "Show return per bay hour calculator", name: bayDemo, widget: boolean, default: false, required: false }
+                              - { label: "Show UTM link builder", name: utmDemo, widget: boolean, default: false, required: false }
                               - label: Link at the end of the paragraph
                                 name: link
                                 widget: object

@@ -4046,13 +4046,30 @@ body.menu-open { overflow: hidden; }
 .hours-demo-top span { font-size: 12px; color: var(--accent); letter-spacing: .09em; }
 .hours-demo-fields { padding: 22px 5%; display:grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 16px; }
 .hours-demo select { display: block; width: 100%; margin-top: 6px; border: 1px solid var(--ink); border-radius: 2px; padding: 10px 8px; background: var(--paper); min-height: 46px; font-size: 16px; }
+.journal-tool .hours-demo-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.journal-tool fieldset { min-width: 0; border: 0; padding: 0; margin: 0; }
+.journal-tool legend { font-weight: 700; font-size: 19px; margin-bottom: 4px; }
+.journal-tool label { display: block; min-width: 0; }
+.journal-tool fieldset label { margin-top: 12px; }
+.journal-tool input {
+  display: block; width: 100%; min-width: 0; margin-top: 5px; padding: 10px 12px;
+  font: 500 16px/1.45 var(--font-sans); font-variant-numeric: tabular-nums;
+  border: 1px solid var(--ink-40); border-radius: 2px; color: var(--ink); background: var(--bg);
+}
+.bay-tool output { display:block; font-size: 21px; font-weight: 700; padding-top: 14px; }
+.utm-tool .hours-demo-fields label:first-child { grid-column: 1 / -1; }
+.utm-note { margin: -4px 5% 16px; font-size: 13px; }
+.journal-result { display: block; padding: 16px; margin: 0 5%; font-weight: 700; color: var(--bg-dark); background: var(--accent-soft); }
+.journal-tool button { color: var(--bg-dark); }
+.utm-tool output { font: 15px/1.6 var(--font-mono,monospace); user-select: all; }
+.utm-tool .journal-copy { margin: 14px 5% 4px; }
 .hours-demo dl { margin: 0 5%; }
 .hours-demo dl div { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); padding:14px 0; gap: 5px 16px; border-top: 1px solid var(--ink-40); }
 .hours-demo dt { color:var(--stone-dark); }
 .hours-demo dd { margin:0; font-weight:700; font-variant-numeric:tabular-nums; }
 .hours-demo-note { padding:14px 5% 22px; font-size:13px; }
 @media (max-width: 640px) {
-  .hours-demo-fields, .hours-demo dl div { grid-template-columns: minmax(0,1fr); }
+  .hours-demo .hours-demo-fields, .hours-demo dl div { grid-template-columns: minmax(0,1fr); }
   .hours-demo-fields label { min-width: 0; }
 }
 
@@ -4110,6 +4127,7 @@ body.menu-open { overflow: hidden; }
 .blog-article-cover.blog-cover-full { aspect-ratio: 16 / 9; }
 .blog-cover-full img, .blog-card:hover .blog-cover-full img { object-fit: contain; transform: none; }
 .blog-article-body {
+  overflow-wrap: anywhere;
   font-family: var(--font-serif);
   font-size: 18px;
   line-height: 1.7;

@@ -122,6 +122,1524 @@ const COPY = {
       "titleIt": "redakcji.",
       "items": [
         {
+          "slug": "jakie-uslugi-reklamowac-warsztat-godzina-stanowiska",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029b-sergiej-auto-serwis-hero.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Marketing warsztatu",
+          "title1": "Które usługi warsztatu reklamować,",
+          "titleIt": "gdy brakuje podnośników?",
+          "seoTitle": "Reklama warsztatu. Ile zostaje na godzinę stanowiska?",
+          "seoDescription": "Porównaj dwie usługi warsztatu po kosztach części i reklamy. Przelicz wynik na godzinę zajęcia podnośnika i dopasuj kampanię do wolnych terminów.",
+          "imageAlt": "Stanowisko z podnośnikiem i wyposażeniem warsztatu samochodowego",
+          "lede": "Masz cztery wolne godziny na jedynym dostępnym podnośniku. Możesz przyjąć jedno zlecenie za 1800 zł albo dwa po 800 zł. Którą usługę pokazać w reklamie? Do decyzji brakuje trzech liczb. Ile wydasz na wykonanie każdej pracy, ile na zdobycie klienta i jak długo auto zajmie stanowisko?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Co ogranicza liczbę zleceń w serwisie?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przejrzyj grafik z ostatnich dwóch tygodni. Przy każdym zapytaniu, które trzeba było odłożyć, zapisz, na co czekał klient. Jeżeli podnośnik stał wolny, a wszystkie terminy miał zajęte jeden specjalista, w obliczeniach użyj czasu tego specjalisty. W dalszym przykładzie ograniczeniem jest podnośnik."
+            },
+            {
+              "type": "paragraph",
+              "p": "Zmierz czas od zajęcia stanowiska do chwili, w której może wjechać następne auto. Wlicz sprzątanie i czekanie na dostawę, jeśli samochód przez ten czas blokował miejsce. W przypadku kilku podobnych zleceń zsumuj ich czas. Jedno wyjątkowo sprawne przyjęcie może dać mylący obraz całej usługi."
+            },
+            {
+              "type": "heading",
+              "h": "Jak policzyć wynik na godzinę pracy stanowiska?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ustal spójny sposób liczenia. W naszej symulacji wszystkie kwoty są netto. Do kosztów zmiennych trafiają części, materiały, prace zlecone na zewnątrz oraz wynagrodzenia zależne od konkretnego zlecenia. Stałe pensje i czynsz pozostają do pokrycia z wypracowanej kwoty."
+            },
+            {
+              "type": "paragraph",
+              "p": "Usługa [nazwa] • zakończone zlecenia [liczba] • sprzedaż netto [zł] • koszty zmienne [zł] • koszt pozyskania tych zleceń [zł] • czas zajęcia stanowiska [min]. Wynik na godzinę = (sprzedaż − koszty zmienne − koszt pozyskania) × 60 / minuty zajęcia stanowiska.",
+              "copyLabel": "Kopiuj wzór do zestawienia"
+            },
+            {
+              "type": "paragraph",
+              "p": "Podziel koszt kampanii przez liczbę wykonanych zleceń, które da się z nią powiązać. W ten sposób ustalisz koszt pozyskania jednego zlecenia. Uwzględnij też wydatki na zapytania bez sprzedaży. Gdy w jednej reklamie promujesz kilka usług i nie da się rozdzielić wydatku, pokaż wspólny wynik albo przeprowadź kolejny test osobno.",
+              "link": {
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/",
+                "label": "Jak policzyć koszt pozyskania płacącego klienta z Google Ads"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jedno duże zlecenie czy dwa mniejsze?"
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Usługa A.** Od 1800 zł odejmij 1040 zł kosztów zmiennych i 120 zł za pozyskanie zlecenia. Zostaje 640 zł. Po podzieleniu przez cztery godziny otrzymasz 160 zł na godzinę.",
+                "**Usługa B.** Od 800 zł odejmij 350 zł kosztów zmiennych i 70 zł za pozyskanie klienta. Zostaje 380 zł za dwie godziny, czyli 190 zł na godzinę."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Dwie wizyty B dają 760 zł na pokrycie kosztów stałych i wypracowanie zysku. To o 120 zł więcej niż jedna wizyta A. Warunek jest prosty. Oba auta muszą przyjechać, a każde z nich musi zwolnić stanowisko w zaplanowanym czasie.",
+              "bayDemo": true
+            },
+            {
+              "type": "heading",
+              "h": "Kiedy zmienić reklamę?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że na pięć czterogodzinnych bloków masz dziesięć miejsc na usługę B. Przy ośmiu wykonanych zleceniach po 380 zł zostaje 3040 zł. Pięć pełnych bloków A dałoby 3200 zł. Przy dziewięciu zleceniach B wynik rośnie do 3420 zł. O wyborze usługi decyduje dziewiąta wizyta. Ten rachunek zakłada, że koszt pozyskania jednego zlecenia B utrzymuje się na poziomie 70 zł."
+            },
+            {
+              "type": "paragraph",
+              "p": "Zanim zwiększysz budżet, sprawdź, czy recepcja rzeczywiście potrafi wypełnić drugi termin. Pokaż w reklamie dostępne pory dnia i na koniec tygodnia porównaj plan z wykonanymi pracami. Przy każdej zmianie kosztu pozyskania powtórz rachunek.",
+              "link": {
+                "href": "/blog/marketing-serwisu-opon-przed-sezonem/",
+                "label": "Jak reklamować serwis opon przy ograniczonej liczbie terminów"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Gdy wiesz, na której usłudze chcesz się skupić, sprawdź jeszcze, jakich słów używają klienci w wyszukiwarce.",
+              "link": {
+                "label": "Jak wykluczyć nietrafione zapytania w Google Ads",
+                "href": "/blog/google-ads-warsztat-wykluczajace-slowa-kluczowe/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "parametry-utm-kampanie-ga4",
+          "dateISO": "2026-12-31",
+          "image": "/assets/blog-utm-guide.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Analityka",
+          "title1": "Jedna akcja, trzy kanały.",
+          "titleIt": "Jak oznaczać linki UTM w GA4?",
+          "seoTitle": "Parametry UTM w GA4. Jak oznaczyć linki do kampanii?",
+          "seoDescription": "Zbuduj linki UTM dla Instagrama, Facebooka i newslettera. Skorzystaj z generatora i sprawdź, jak znaleźć wszystkie trzy źródła jednej kampanii w raporcie GA4.",
+          "imageAlt": "Koperta, glob i megafon prowadzą trzema ścieżkami do znacznika UTM i wspólnego celu",
+          "lede": "Newsletter zaprasza na dzień otwarty w salonie w Gdyni. Film na Instagramie pokazuje trasę jazdy próbnej, a post na Facebooku podaje wolne godziny. Wszystkie linki prowadzą do tego samego formularza. Jak po weekendzie znaleźć tę akcję w jednym raporcie i zobaczyć, skąd przyszli goście?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Które parametry UTM powinny być wspólne?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Parametry UTM to krótkie etykiety w adresie strony. Zanim zespół przygotuje pierwszą wysyłkę, ustalcie nazwę całej akcji w polu **utm_campaign**. W naszym przykładzie będzie to gdynia_test_drive. Wpisz ją w jednym miejscu w arkuszu. Niech trzy osoby odpowiedzialne za publikacje skopiują dokładnie tę samą wartość."
+            },
+            {
+              "type": "paragraph",
+              "p": "Parametr **utm_source** wskazuje źródło wejścia, **utm_medium** opisuje sposób dystrybucji, a **utm_content** pozwala odróżnić materiały lub przyciski. GA4 rozróżnia wielkie i małe litery w wartościach. Jeśli w połowie wysyłki ktoś zmieni newsletter na Newsletter, zobaczysz dwa różne źródła.",
+              "link": {
+                "href": "https://support.google.com/analytics/answer/10917952?hl=pl",
+                "label": "Zasady budowania adresów kampanii w Google Analytics"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jak oznaczyć trzy linki do jednego formularza?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przyjmij małe litery i jeden separator. Poniżej znajdziesz roboczą rozpiskę dla przykładowego dnia otwartego. Wartości po znakach równości możesz zachować przy kolejnej publikacji tego samego materiału w tym samym kanale."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Kampania we wszystkich linkach — utm_campaign=gdynia_test_drive",
+                "Płatny film na Instagramie — utm_source=instagram, utm_medium=paid_social, utm_content=video_01",
+                "Zwykły post na Facebooku — utm_source=facebook, utm_medium=social, utm_content=post_01",
+                "Górny przycisk w newsletterze — utm_source=newsletter, utm_medium=email, utm_content=button_01"
+              ],
+              "copyLabel": "Kopiuj plan oznaczeń"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zacznij od płatnego filmu. W generatorze zastąp przykładową domenę właściwym adresem formularza. Zbuduj drugi link dla dolnego przycisku w tym samym newsletterze, zachowując ustawienia z ostatniego wiersza i zmieniając wyłącznie button_01 na button_02. Nazwy powinny opisywać materiały. Pomiń nazwiska, telefony i adresy e-mail odbiorców.",
+              "utmDemo": true
+            },
+            {
+              "type": "heading",
+              "h": "Co sprawdzić przed wysyłką?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Kliknij obydwa przyciski w testowym e-mailu na telefonie. Sprawdź, czy po wszystkich przekierowaniach otwiera się właściwy formularz. Jeżeli narzędzie do wysyłki samo dopisuje parametry, w podglądzie gotowego linku sprawdź, czy każde pole pojawia się tylko raz. Przy dwóch nazwach kampanii wybierz jedno miejsce, które odpowiada za oznaczanie."
+            },
+            {
+              "type": "paragraph",
+              "p": "W osobnym teście sprawdź, czy wysłanie formularza daje pojedyncze zdarzenie po potwierdzeniu przyjęcia danych. Spróbuj też zostawić puste wymagane pole. Taka próba nie powinna zwiększyć liczby zgłoszeń. Usuń testowe rezerwacje z kalendarza.",
+              "link": {
+                "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/",
+                "label": "Jak sprawdzić formularz rezerwacji na telefonie"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Gdzie w GA4 znaleźć całą kampanię?"
+            },
+            {
+              "type": "paragraph",
+              "p": "W raporcie „Pozyskiwanie ruchu” wybierz daty akcji oraz wymiar „Sesja – kampania”. Odszukaj gdynia_test_drive. Dodaj wymiar „Sesja – źródło/medium”, żeby rozdzielić trzy kanały. Jeśli mierzysz poprawne wysłanie formularza jako kluczowe zdarzenie, wybierz je do porównania. Obok sesji pokaż liczbę takich zdarzeń.",
+              "link": {
+                "href": "https://support.google.com/analytics/answer/12923437?hl=pl",
+                "label": "Jak działa raport Pozyskiwanie ruchu"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Gdy chcesz porównać obydwa przyciski, w eksploracji użyj wymiaru „Sesja – treść reklamy utworzona ręcznie”. Tam szukaj button_01 i button_02. Jeśli do akcji dołączy Google Ads z automatycznym tagowaniem, sprawdź nazwę kampanii także w tym systemie. Przy równoczesnym oznaczaniu automatycznym i ręcznym GA4 daje pierwszeństwo automatycznym wartościom źródła i medium.",
+              "link": {
+                "href": "https://support.google.com/analytics/answer/11242870?hl=pl",
+                "label": "Ręczne i automatyczne oznaczanie ruchu w GA4"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Na koniec otwórz kalendarz salonu. Jeśli dwie osoby przyjechały razem po wysłaniu jednego formularza, masz jedno zgłoszenie i dwóch gości. Uzgodnij z zespołem, którą liczbę podajesz w podsumowaniu wydarzenia."
+            },
+            {
+              "type": "paragraph",
+              "p": "Po spotkaniu zestaw zapisy z formularza z telefonami do salonu. Ten sam kierowca mógł skorzystać z obu kanałów kontaktu.",
+              "link": {
+                "label": "Jak uniknąć podwójnego liczenia klientów",
+                "href": "/blog/jak-przypisac-sprzedaz-do-reklamy-lokalnej/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "posty-dla-warsztatu-z-pytan-kierowcow",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029-autocentrum-elektronowa-work.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Social media",
+          "title1": "Co wrzucić na profil warsztatu?",
+          "titleIt": "Cztery posty z jednego pytania.",
+          "seoTitle": "4 gotowe posty dla warsztatu z jednego pytania kierowcy",
+          "seoDescription": "Zamień rozmowę w recepcji warsztatu w cztery posty na Facebooka i Instagram. Skopiuj teksty, dobierz ujęcia i sprawdź, czy ułatwiają umawianie wizyt.",
+          "imageAlt": "Seria postów AutoCentrum Elektronowa 18 o częściach i obsłudze samochodu",
+          "lede": "„A co, jeśli u was akurat przestanie stukać?” Na taką wątpliwość można odpowiedzieć przy ladzie w kilkanaście sekund. Warto też zapisać ją w telefonie. Masz właśnie temat na cztery posty dla warsztatu samochodowego, każdy przydatny kierowcy w innym momencie.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "O co dopytać osobę z recepcji?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Poproś doradcę o odtworzenie następnego zdania z rozmowy. „A kiedy ostatnio było to słychać?” Podpytaj też, co klient zwykle dopowiada przy oddawaniu kluczyków. Zapisz same pytania, bez numerów rejestracyjnych, danych właściciela czy zdjęć zlecenia."
+            },
+            {
+              "type": "paragraph",
+              "p": "Rozpisz drogę jednego kierowcy od pierwszej wątpliwości do wizyty. Po drodze musi zdecydować, czy zadzwonić, co zapamiętać, co wpisać w formularzu i co powiedzieć na miejscu. Każda z tych decyzji wystarczy na osobną publikację. Oto przykładowa seria do dopasowania do zasad konkretnego serwisu."
+            },
+            {
+              "type": "heading",
+              "h": "Posty 1 i 2. Zanim kierowca zadzwoni"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Post 1. Krótkie wideo z recepcji.** Niech doradca przeczyta pytanie z kartki i odpowie własnymi słowami. Zostaw w opisie zdanie, od którego można zacząć rozmowę."
+            },
+            {
+              "type": "paragraph",
+              "p": "„A co, jeśli u was akurat przestanie stukać?” Znamy tę obawę. Gdy dzwonisz, możesz zacząć tak. „Wczoraj rano słyszałem stukanie z tyłu. Dziś było cicho”. Powiedz nam, co udało Ci się zauważyć. O resztę dopytamy przy umawianiu wizyty.",
+              "copyLabel": "Kopiuj post 1"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Post 2. Karuzela do zapisania.** Pierwszy slajd to tytuł „Trzy pytania przed telefonem do warsztatu”. Na kolejnych trzech umieść po jednym pytaniu z opisu."
+            },
+            {
+              "type": "paragraph",
+              "p": "Co zapisać, gdy samochód od czasu do czasu wydaje dziwny dźwięk? Kiedy ostatnio było go słychać? Skąd dochodził? Jak długo trwał? Zanotuj po zakończeniu jazdy to, co pamiętasz. Jeżeli nie masz pewności, z której strony dochodził, powiedz o tym doradcy. Zapisz ten post na później.",
+              "copyLabel": "Kopiuj post 2"
+            },
+            {
+              "type": "heading",
+              "h": "Posty 3 i 4. Od formularza do oddania kluczyków"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Post 3. Przykład zgłoszenia.** Pokaż pole opisu w swoim formularzu z wymyśloną treścią. Jeśli serwis przyjmuje wyłącznie telefony, nagraj ten sam tekst jako rozmowę dwóch osób z zespołu."
+            },
+            {
+              "type": "paragraph",
+              "p": "Co wpisać w polu „Opis problemu”? Oto przykład. „Od poniedziałku dwa razy słyszałam krótki stuk z tyłu auta. Za każdym razem rano, przy wyjeździe z garażu. Po południu go nie słyszałam”. Jeśli masz podobne zgłoszenie, podmień szczegóły na własne. Nazwę części możesz zostawić nam.",
+              "copyLabel": "Kopiuj post 3"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Post 4. Zdjęcie kluczyków przy ladzie.** Wystarczy prosty kadr z czystym blatem. Obok połóż kartkę z pytaniem „Co się zmieniło?”."
+            },
+            {
+              "type": "paragraph",
+              "p": "Od rezerwacji minęło kilka dni. Dźwięk zniknął albo pojawia się częściej? Gdy oddajesz kluczyki, powiedz nam, co zmieniło się od pierwszej rozmowy. Zajrzymy razem do opisu i dopiszemy nowe obserwacje.",
+              "copyLabel": "Kopiuj post 4"
+            },
+            {
+              "type": "heading",
+              "h": "Który temat warto rozwinąć?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przed publikacją poproś recepcję o przejrzenie dziesięciu kolejnych zgłoszeń dotyczących nietypowych dźwięków. W ilu podano przynajmniej jedną okoliczność wystąpienia objawu? Po serii przejrzyj następną dziesiątkę według tej samej zasady. To mała próba. Zapisz też, czy ktoś wspomniał o konkretnym poście."
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli klienci zapisują karuzelę, a w formularzu nadal brakuje szczegółów, przenieś przykład z trzeciego posta bezpośrednio pod pole opisu. Sprawdź na telefonie, czy podpowiedź widać po otwarciu klawiatury.",
+              "link": {
+                "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/",
+                "label": "Jak ułożyć formularz rezerwacji w serwisie"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "dlaczego-google-nie-indeksuje-strony-search-console",
+          "dateISO": "2026-12-31",
+          "image": "/assets/blog-index-guide.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "SEO",
+          "title1": "Google zna adres.",
+          "titleIt": "Dlaczego wpisu nadal nie ma w indeksie?",
+          "seoTitle": "Dlaczego Google nie indeksuje strony? Sprawdź URL w GSC",
+          "seoDescription": "Sprawdź jeden adres w Search Console. Rozpoznaj etap, na którym zatrzymał się wpis, odczytaj adres kanoniczny i zdecyduj, kiedy wysłać prośbę do Google.",
+          "imageAlt": "Wyróżniona karta ze znakiem potwierdzenia w kartotece stron",
+          "lede": "W poniedziałek publikujesz poradnik. We wtorek Google czyta mapę witryny. W środę klient przesyła zrzut z wyszukiwarki i pyta, gdzie podział się artykuł. Odłóż na chwilę listę słów kluczowych. Najpierw ustal, co Google wie o tym konkretnym adresie.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Który adres wkleić do Search Console?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Otwórz wpis z listy artykułów, poczekaj na zakończenie przekierowań i skopiuj adres z paska przeglądarki. Użyj zwykłego linku bez oznaczeń kampanii. W usłudze właściwej dla tej domeny wklej go do górnego pola sprawdzania adresów. W witrynie dwujęzycznej zrób to osobno dla każdej wersji."
+            },
+            {
+              "type": "paragraph",
+              "p": "Pierwszy wynik opisuje stan znany Google. Test wersji opublikowanej próbuje pobrać stronę teraz. Oba wyniki mogą się różnić, na przykład gdy rano usuniesz blokadę pozostawioną po pracach nad stroną. Zapisz datę ostatniego skanowania i porównaj ją z momentem poprawki.",
+              "link": {
+                "href": "https://support.google.com/webmasters/answer/9012289?hl=pl",
+                "label": "Jak Google interpretuje oba wyniki"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Co zrobić z komunikatem o braku w indeksie?"
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Adres nieznany.** Wejdź na blog od strony głównej i spróbuj dojść do wpisu zwykłymi linkami. Porównaj końcowy adres z tym w mapie. Literówka w ścieżce tworzy zupełnie inne zgłoszenie.",
+                "**Strona wykryta.** Google zna URL, a pobranie jest jeszcze przed nim. Przy pojedynczym świeżym wpisie zanotuj stan. Jeśli zatrzymał się cały dział, sprawdź dostępność serwera i linki do tej części witryny.",
+                "**Strona zeskanowana.** Google pobrało stronę. Obejrzyj odczytaną treść, jeśli raport ją udostępnia. Zobacz, co odróżnia ją od podobnego poradnika. Sam komunikat nie przesądza o przyczynie.",
+                "**Duplikat.** Porównaj adres kanoniczny wskazany przez stronę z wybranym przez Google. Jeżeli to zamierzony wariant tego samego materiału, sprawdź indeksację wersji głównej."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy przekierowaniu zacznij od celu. Stary adres może pozostawać poza indeksem, choć właściwy artykuł jest już dostępny w wynikach.",
+              "link": {
+                "href": "https://support.google.com/webmasters/answer/7440203?hl=pl",
+                "label": "Objaśnienia stanów w raporcie Google"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Kiedy wysłać prośbę o zindeksowanie?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że z karty usługi prowadził link do roboczej wersji poradnika. Poprawiasz link, potwierdzasz dostępność publicznego artykułu i sprawdzasz, czy wskazuje właściwy adres kanoniczny. Po udanym teście możesz wysłać prośbę o ponowne pobranie. Potwierdzenie dodania do kolejki zapisz w osobnej kolumnie."
+            },
+            {
+              "type": "paragraph",
+              "p": "Google ogranicza liczbę próśb. Powtarzanie zgłoszenia tego samego adresu nie przyspiesza skanowania. Przy większej serii sprawdź mapę witryny. O przyjęciu strony do indeksu rozstrzyga Google.",
+              "link": {
+                "href": "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl?hl=pl",
+                "label": "Wskazówki dotyczące ponownego skanowania"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Karta kontroli jednego artykułu"
+            },
+            {
+              "type": "list",
+              "list": [
+                "Adres i język [URL] [PL lub EN]",
+                "Data publikacji lub ostatniej zmiany […]",
+                "Stan w indeksie i data skanowania […]",
+                "Adres kanoniczny strony i wybór Google […]",
+                "Wynik testu na żywo oraz wprowadzona poprawka […]",
+                "Potwierdzenie zgłoszenia i termin kolejnej kontroli […]"
+              ],
+              "copyLabel": "Kopiuj kartę kontroli"
+            },
+            {
+              "type": "paragraph",
+              "p": "Gdy raport potwierdza indeksację, przejdź do raportu skuteczności i ustaw filtr na właściwą stronę kanoniczną. Sprawdź, przy jakich pytaniach pojawiają się wyświetlenia. Po zmianie adresu porównaj też poprzednią ścieżkę.",
+              "link": {
+                "href": "/blog/migracja-strony-mapa-przekierowan-301/",
+                "label": "Jak skontrolować przekierowania po zmianie strony"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "nieobecnosci-w-warsztacie-lista-rezerwowa-sms",
+          "dateISO": "2026-12-31",
+          "image": "/assets/digital-serwisplus-panel.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Recepcja serwisu",
+          "title1": "Puste terminy w warsztacie.",
+          "titleIt": "Kto może przyjechać wcześniej?",
+          "seoTitle": "Nieobecności w warsztacie. Lista rezerwowa i wzory SMS",
+          "seoDescription": "Jak odzyskać wolny termin w serwisie samochodowym? Ułóż listę rezerwową, skopiuj dwa SMS-y do kierowców i sprawdź, ile godzin udało się wykorzystać.",
+          "imageAlt": "Widok serwisu i przyjęć samochodów w panelu SerwisPlus",
+          "lede": "W poniedziałek po południu zwalnia się wtorek o 9.00. W kalendarzu masz cztery osoby, które chętnie przyjechałyby wcześniej. Jedna potrzebuje auta zastępczego, druga pracuje do południa, a na części dla trzeciej czekasz do czwartku. Wiesz już, do kogo zadzwonić. Ile czasu zajęło Ci ustalenie tego?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Jak wcześnie dowiedzieć się, że klient nie przyjedzie?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przypomnienie o wizycie wyślij wtedy, gdy ktoś z recepcji ma jeszcze czas zająć się odpowiedzią. Przed wtorkowym przyjęciem rano takim momentem może być poniedziałek w południe. Jeśli wizyta wypada w poniedziałek, przetestuj przypomnienie w piątek. Kierowca powinien móc odwołać termin równie łatwo, jak go potwierdzić."
+            },
+            {
+              "type": "paragraph",
+              "p": "[Serwis] przypomina o wizycie [data] o [godzina] przy [adres]. Odpisz TAK, ZMIANA albo ODWOŁUJĘ. W sprawie zmiany terminu oddzwonimy dziś do [godzina kontaktu].",
+              "copyLabel": "Kopiuj SMS z przypomnieniem"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przed wysyłką odpowiedz na próbny SMS z własnego telefonu. Sprawdź, gdzie trafiła odpowiedź i kto ją zobaczy. Jeśli numer działa tylko w jedną stronę, podaj w treści numer recepcji. **Brak odpowiedzi pozostawia rezerwację w mocy.** Przy prośbie o zmianę uzgodnij z kierowcą, kiedy zwolnisz dotychczasowe miejsce.",
+              "link": {
+                "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/",
+                "label": "Jak odróżnić prośbę o termin od potwierdzonej wizyty"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Co wpisać na listę rezerwową?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Kiedy najbliższy termin jest odległy, zapytaj kierowcę, czy chce dostać propozycję wcześniejszej wizyty. Zachowaj jego zwykłą rezerwację. W tej samej karcie dodaj cztery informacje, które pozwolą szybko dopasować go do luki w kalendarzu."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Dostępność.** Jakie dni i godziny wchodzą w grę? Czy klient może zostawić samochód na cały dzień?",
+                "**Czas na dojazd.** Czy wystarczy godzina uprzedzenia, czy kierowca potrzebuje wiadomości poprzedniego dnia?",
+                "**Gotowość serwisu.** Ile minut zajmie praca? Czy są części, właściwe stanowisko i osoba, która ją wykona?",
+                "**Ograniczenia.** Czy potrzebne jest auto zastępcze? Do kiedy kierowca chce dostawać propozycje?"
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Jak zaproponować jeden termin kilku chętnym?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Wybierz pierwszą pasującą osobę według daty wpisu na listę. Zaznacz w kalendarzu, kto prowadzi rozmowę i do której godziny trzyma miejsce. Drugiej osobie zaproponuj je dopiero po odmowie lub upływie ustalonego czasu."
+            },
+            {
+              "type": "paragraph",
+              "p": "[Serwis] Mamy wcześniejszy termin na [data] o [godzina]. Trzymamy miejsce do [termin odpowiedzi]. Aby przenieść wizytę, prosimy odpisać TAK. Bez odpowiedzi zachowamy termin [pierwotna data i godzina].",
+              "copyLabel": "Kopiuj propozycję wcześniejszej wizyty"
+            },
+            {
+              "type": "paragraph",
+              "p": "Po przyjęciu propozycji przenieś wizytę i wyślij potwierdzenie z nową datą. Spóźnioną odpowiedź sprawdź ręcznie. Gdy klient oddzwania, recepcja powinna widzieć, czy miejsce nadal czeka.",
+              "link": {
+                "href": "/blog/nieodebrane-telefony-warsztat-samochodowy/",
+                "label": "Jak przekazać sprawę osobie, która oddzwania"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Ile godzin naprawdę odzyskano?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przykładowy tydzień obejmuje 40 pierwotnych rezerwacji. Trzy osoby odwołały wizytę z wyprzedzeniem, a dwie się nie pojawiły. Te dwie nieobecności stanowią 5% pierwotnych rezerwacji. Oddzielnie policz godziny zwolnione przez odwołania."
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeżeli odwołania dały łącznie sześć wolnych godzin, a kierowcy z listy przyjechali na cztery godziny prac, wykorzystano dwie trzecie zwolnionego czasu. Zajrzyj jeszcze do przyszłego tygodnia. Jeśli po przenosinach pozostały tam cztery puste godziny, zyskałeś czas na ich sprzedaż. Dodatkowe zlecenia policz, gdy faktycznie je wykonasz."
+            },
+            {
+              "type": "paragraph",
+              "p": "Po ustaleniu daty przyjęcia warto od razu powiedzieć kierowcy, kiedy może spodziewać się wiadomości o postępie prac.",
+              "link": {
+                "label": "Wiadomości o statusie i odbiorze auta",
+                "href": "/blog/status-naprawy-i-odbior-auta-z-warsztatu/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "google-ads-warsztat-wykluczajace-slowa-kluczowe",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029d-sergiej-auto-serwis-hero.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Google Ads",
+          "title1": "Warsztat reklamuje klimatyzację.",
+          "titleIt": "Skąd telefony o montaż w domu?",
+          "seoTitle": "Google Ads dla warsztatu. Jak wykluczać słowa kluczowe?",
+          "seoDescription": "Przejdź przez raport wyszukiwanych haseł w Google Ads. Zobacz, które zapytania o klimatyzację wykluczyć i jak sprawdzić, czy kierowcy nadal trafią do serwisu.",
+          "imageAlt": "Budynek i wjazd do Sergiej Auto Serwis",
+          "lede": "„Czy na montaż trzeba mieć zgodę wspólnoty?” Jeśli takie pytanie trafia do warsztatu samochodowego, warto zajrzeć do raportu wyszukiwanych haseł. Zanim dodasz do wykluczeń słowo „domu”, przeczytaj jeszcze jedno zapytanie. „Serwis klimatyzacji w aucie z odbiorem spod domu” może oznaczać zlecenie dla Twojej ekipy.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Gdzie sprawdzić, co wpisują klienci?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Otwórz kampanię w sieci wyszukiwania dotyczącą klimatyzacji samochodowej. W raporcie „Wyszukiwane hasła” wybierz ostatnie cztery pełne tygodnie. Dodaj kolumnę „Słowo kluczowe” i ustaw obok siebie kliknięcia, koszt i konwersje. Posortuj wiersze malejąco według kosztu. Na pierwszą rozmowę z recepcją wystarczy dziesięć najdroższych pozycji."
+            },
+            {
+              "type": "paragraph",
+              "p": "W kolumnie „Słowo kluczowe” zobaczysz, które słowo z kampanii uruchomiło reklamę. Wyszukiwane hasło pokazuje treść zapytania. Google pomija część rzadkich wyszukiwań, więc suma kosztów widocznych wierszy może być mniejsza od wydatków kampanii.",
+              "link": {
+                "href": "https://support.google.com/google-ads/answer/2472708?hl=pl",
+                "label": "Jak czytać raport wyszukiwanych haseł w Google Ads"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Co zrobić z hasłem, które ma konwersje?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że serwis obsługuje auta osobowe i dostawcze oraz oferuje odbiór auta. Poniższe zapytania i kwoty to przykład do przećwiczenia z doradcą. W tej kampanii konwersją jest kliknięcie numeru telefonu."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**„Montaż klimatyzacji w mieszkaniu”** kosztował 86 zł i dał dwa kliknięcia telefonu. Warsztat nie montuje urządzeń w budynkach. Zapisz całe hasło do wykluczenia.",
+                "**„Klimatyzacja samochodowa dojazd do domu”** kosztowała 52 zł. Ustal, czy rozmówcy oczekują naprawy na miejscu. W reklamie doprecyzuj, że kierowca serwisu odbierze auto, a prace odbędą się w warsztacie.",
+                "**„Klimatyzacja do busa cena”** kosztowała 38 zł bez kontaktu. Zapytaj, jakie busy mieszczą się na stanowisku. Jeśli serwis przyjmuje takie auta, pokaż tę informację przy formularzu."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Jak szerokie ma być wykluczenie?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zacznij na poziomie tej kampanii. Wykluczenie ścisłe **[montaż klimatyzacji w mieszkaniu]** blokuje to zapytanie w tej kolejności bez dodatkowych słów. Nadal może pojawić się wariant z dopiskiem „Gdańsk”. Jeśli podobne zapytania powtarzają się z nazwami dzielnic i miast, rozważ wykluczenie do wyrażenia \"w mieszkaniu\"."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy wykluczeniu przybliżonym wystarczy obecność wszystkich wybranych słów, także w zmienionej kolejności. Nie zakładaj, że jedna forma obejmie całą polską odmianę. „W mieszkaniach” sprawdź osobno. Wykluczenie samego „domu” odcięłoby też drugie zapytanie z przykładu.",
+              "link": {
+                "href": "https://support.google.com/google-ads/answer/2453972?hl=pl",
+                "label": "Typy dopasowania wykluczających słów w wyszukiwarce"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jak sprawdzić listę przed zapisaniem?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Pokaż doradcy trzy zapytania, które mają nadal trafiać do serwisu. Przeczytaj każde z proponowanym wykluczeniem. Gdy choć jedno wpada w regułę, zawęź ją. Zachowaj kartę decyzji, żeby kolejna osoba rozumiała, co zmienić po rozszerzeniu oferty."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Kampania i data zmiany — […]",
+                "Zapytanie spoza oferty i powód — […]",
+                "Wykluczenie, typ dopasowania i zakres — […]",
+                "Trzy hasła do ochrony — […]",
+                "Termin kontroli i osoba odpowiedzialna — […]"
+              ],
+              "copyLabel": "Kopiuj kartę wykluczenia"
+            },
+            {
+              "type": "paragraph",
+              "p": "Po tygodniu porównaj podobne dni pracy recepcji. Policz telefony o klimatyzację domową i umówione wizyty kierowców. Jeśli liczba telefonów z obu grup spadła, sprawdź też pogodę, dostępne terminy i wydatki kampanii, zanim ocenisz efekt zmiany.",
+              "link": {
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/",
+                "label": "Jak policzyć koszt pozyskania płacącego klienta"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "zdjecia-czesci-samochodowych-do-sklepu",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029d-ar-serwis-hero.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Fotografia produktowa",
+          "title1": "Dwa identyczne przyciski.",
+          "titleIt": "Jak pokazać różnicę w sklepie?",
+          "seoTitle": "Zdjęcia części samochodowych do sklepu. Plan sesji dla SKU",
+          "seoDescription": "Zaplanuj zdjęcia podobnych części do sklepu. Zobacz, jak pokazać gniazdo i mocowania, nazwać pliki według SKU i sprawdzić galerię na telefonie.",
+          "imageAlt": "Płytka elektroniki samochodowej oglądana przez lupę w AR Serwis",
+          "lede": "Kupujący prosi o zdjęcie od spodu. W sklepie czeka już sześć fotografii przełącznika szyby, każda z innej strony. Na żadnej nie widać wnętrza gniazda. Zanim zamówisz kolejną sesję, sprawdź, o jaki kadr ludzie najczęściej proszą sprzedawców.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Które części warto sfotografować razem?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Weź z magazynu dwa produkty, które najłatwiej pomylić. Zapytaj osobę obsługującą zwroty, jak rozpoznaje właściwy egzemplarz. Poproś, żeby wzięła go do ręki. Którą stroną obróciła część do siebie? Gdzie położyła kciuk? Ten krótki pokaz warto nagrać jako instrukcję dla fotografa."
+            },
+            {
+              "type": "paragraph",
+              "p": "W naszym przykładzie przełączniki mają takie same klawisze i ramki. Detal widać od tyłu. W wariancie A rowek w obudowie gniazda wypada po lewej, a w B po prawej, gdy zatrzask jest u góry. Ta ostatnia informacja decyduje o tym, czy zdjęcie pomoże w porównaniu."
+            },
+            {
+              "type": "heading",
+              "h": "Pięć kadrów dla każdego wariantu"
+            },
+            {
+              "type": "list",
+              "list": [
+                "**01. Całość.** Ustaw klawisz w pozycji, w której kupujący zwykle widzi go w samochodzie. Zostaw taki sam margines przy obu produktach.",
+                "**02. Gniazdo.** Skieruj obiektyw na wprost otworu. Zatrzask ma być u góry. Sprawdź na większym ekranie, czy w cieniu widać krawędź rowka.",
+                "**03. Profil.** Pokaż występ mocujący z boku. Zaznacz taśmą na stole położenie przedniej krawędzi ramki, żeby powtórzyć ustawienie.",
+                "**04. Oznaczenie.** Zrób czytelne zbliżenie kodu na obudowie. Porównaj go z danymi od osoby prowadzącej katalog.",
+                "**05. Zawartość.** Rozłóż w jednym kadrze wszystkie elementy, które rzeczywiście znajdą się w paczce."
+              ],
+              "copyLabel": "Kopiuj plan pięciu ujęć"
+            },
+            {
+              "type": "paragraph",
+              "p": "Na karcie sklepu umieść zbliżenie gniazda zaraz po zdjęciu głównym. W podpisie wskaż punkt odniesienia. „Zatrzask u góry, rowek po prawej” da się zweryfikować nawet przy małym ekranie. Zostaw obok numer katalogowy i dane o zastosowaniu części. Sam wygląd nie przesądza o dopasowaniu do auta."
+            },
+            {
+              "type": "heading",
+              "h": "Jak nazwać pliki, żeby nie zamienić zestawów?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przygotuj osobny folder dla każdego kodu magazynowego SKU. W pierwszej klatce sesji pokaż kartkę z kodem razem z produktem. Zostaw tę klatkę w archiwum. Po wykonaniu pięciu zdjęć odłóż część do właściwego pudełka i dopiero wtedy otwórz kolejne."
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że sklep używa kodów SW-41-A i SW-41-B. Pliki **SW-41-A_02_gniazdo.webp** i **SW-41-B_02_gniazdo.webp** można szybko zestawić obok siebie. Przy eksporcie sprawdź, czy program nie wykonał lustrzanego odbicia. W tym przykładzie taki zabieg odwróciłby jedyną widoczną różnicę."
+            },
+            {
+              "type": "heading",
+              "h": "Ostatni test zrób w sklepie"
+            },
+            {
+              "type": "paragraph",
+              "p": "Otwórz produkt A na telefonie, przesuń galerię do drugiego zdjęcia i wybierz wariant B. Co zostało na ekranie? Jeśli zmieniła się cena, a zdjęcie gniazda nadal pokazuje A, przekaż osobie obsługującej sklep oba kody, adres produktu i nagranie przełączenia."
+            },
+            {
+              "type": "paragraph",
+              "p": "Po poprawce daj współpracownikowi wydruk zdjęcia wariantu B z zasłoniętym kodem. Poproś o znalezienie odpowiadającego mu kadru w sklepie. Dopiero gdy wskaże go bez podpowiedzi, przenieś ten układ na resztę serii. Sprawdź też, które zdjęcie produktu trafia do reklamy.",
+              "link": {
+                "href": "/blog/reklama-czesci-samochodowych-google-shopping/",
+                "label": "Jak przygotować ofertę części do Google Shopping"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "oferta-serwisu-floty-aut-dostawczych",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-ddp-supply-stocznia-flota.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Sprzedaż B2B",
+          "title1": "Jak zdobyć flotę do obsługi?",
+          "titleIt": "Zacznij od dwóch aut dostawczych.",
+          "seoTitle": "Oferta serwisu floty aut dostawczych. Jak zacząć pilotaż?",
+          "seoDescription": "Przygotuj ofertę warsztatu dla lokalnej firmy z autami dostawczymi. Skopiuj plan pilotażu i ustal, jak mierzyć przestoje oraz terminowość odbiorów.",
+          "imageAlt": "Samochody dostawcze DDP Supply przy nabrzeżu stoczniowym",
+          "lede": "„Ile będzie kosztował serwis dwunastu busów?” Zanim otworzysz cennik, zapytaj, o której pierwszy samochód musi wrócić na trasę. Jeżeli o 14.00 czeka na niego druga zmiana, odbiór o 15.00 potrafi przesądzić o wyborze warsztatu. Jak pokazać w ofercie, że rozumiesz ten problem?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Odtwórz z dyspozytorem jeden dzień pracy"
+            },
+            {
+              "type": "paragraph",
+              "p": "Poproś o opis ostatniej wizyty, przez którą trzeba było zmienić plan dostaw. Kiedy kierowca przekazał kluczyki? Kto odebrał telefon w sprawie dodatkowej pracy? O której samochód był gotowy i kiedy faktycznie wyjechał? Zapisz te cztery zdarzenia na jednej kartce. Przerwa między gotowością auta a odbiorem może zająć więcej czasu niż sama usługa."
+            },
+            {
+              "type": "paragraph",
+              "p": "Zapytaj też o różnice między pojazdami. Ile z nich ma zabudowę, której nie da się zastąpić zwykłym busem? Jakie mają wymiary? Czy po zakończeniu prac firma może odebrać dwa auta naraz? Przygotuj propozycję tylko dla pojazdów, które warsztat może przyjąć i obsłużyć w uzgodnionym czasie."
+            },
+            {
+              "type": "heading",
+              "h": "Co powinna zawierać oferta obsługi floty?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Na pierwszej stronie pokaż, jak ma wyglądać konkretna wizyta. Dołącz wycenę dla uzgodnionego zakresu, wyodrębnij części i robociznę, określ założenia oraz datę ważności oferty. Opisz, kto może zaakceptować dodatkowy wydatek i jak serwis zgłosi jego wpływ na godzinę odbioru.",
+              "link": {
+                "href": "/blog/kosztorys-naprawy-warsztat-akceptacja-klienta/",
+                "label": "Jak rozpisać zmianę kosztorysu i nowy termin"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Poniżej znajdziesz przykład do uzupełnienia po rozmowie. Przed wysyłką zarezerwuj wstępnie miejsce w grafiku i sprawdź, czy podane godziny da się utrzymać w obu dniach."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Cel próby.** Dwa samochody, dwa różne dni. Sprawdzamy, czy oba auta mogą wrócić na drugą zmianę bez przesuwania tras.",
+                "**Pojazdy i zakres.** [Oznaczenia aut], [zakres dla każdego pojazdu], [cena za auto], [co wyceniamy osobno].",
+                "**Harmonogram dla każdego auta.** Przyjęcie [dzień i godzina], pierwsza wiadomość [godzina], gotowość do odbioru [godzina], wyjazd na trasę [godzina].",
+                "**Decyzje.** Po stronie firmy [osoba i zastępca]. Po stronie serwisu [opiekun i numer]. Jeśli do [godzina] zabraknie odpowiedzi, opiekun dzwoni do zastępcy.",
+                "**Podsumowanie.** Po obu wizytach prześlemy planowane i faktyczne godziny, uzgodnione koszty, przyczyny odchyleń i propozycję kolejnego kroku."
+              ],
+              "copyLabel": "Kopiuj plan pilotażu"
+            },
+            {
+              "type": "heading",
+              "h": "Jak zmierzyć przestój bez sporu o minuty?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przykładowo auto trafiło do warsztatu o 8.00. Gotowość zaplanowano na 12.30 i potwierdzono o 12.20. Kierowca przyjechał po klucze o 13.10. Warsztat zmieścił się w czasie, ale samochód spędził w serwisie pięć godzin i dziesięć minut, w tym 50 minut po zakończeniu prac."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy drugiej wizycie wypróbuj wcześniejszą wiadomość z przewidywaną godziną zakończenia. Sprawdź z dyspozytorem, czy udało się lepiej zaplanować dojazd kierowcy. Dwie wizyty pozwolą wychwycić problem w przekazywaniu informacji. Z oceną całej floty poczekaj na większą liczbę zleceń."
+            },
+            {
+              "type": "heading",
+              "h": "Co pokazać na stronie warsztatu?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Udostępnij pusty wzór raportu, opisz obsługiwane typy pojazdów i podaj kontakt do osoby, która ustala pilotaż. W formularzu zapytaj o liczbę aut, miejsce rozpoczęcia tras i godziny dostępności. Taki przykład daje dyspozytorowi materiał, który może przekazać właścicielowi firmy przed rozmową o budżecie.",
+              "link": {
+                "href": "/blog/strategia-social-media-dla-firm-b2b/",
+                "label": "Jak zamienić wiedzę pracownika w materiały dla klientów B2B"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "wyszukiwarka-czesci-samochodowych-brak-wynikow",
+          "dateISO": "2026-12-31",
+          "image": "/assets/blog-search-guide.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "E-commerce",
+          "title1": "Część jest na półce.",
+          "titleIt": "Dlaczego sklep pokazuje zero wyników?",
+          "seoTitle": "Wyszukiwarka części samochodowych. Jak naprawić brak wyników?",
+          "seoDescription": "Przetestuj wyszukiwanie części po numerze katalogowym. Sprawdź zera na początku kodu, myślniki, stronę montażu i komunikat dla klienta bez wyników.",
+          "imageAlt": "Lupa nad kołem zębatym i przykładowym numerem części 007-41",
+          "lede": "Sprzedawca odnajduje przełącznik szyby w kilka sekund. Klient wpisuje do sklepu ten sam numer z pudełka i widzi pustą stronę. Zanim dodasz kolejne filtry, połóż pudełko obok klawiatury i zapisz dokładnie, co przepisuje każda z tych osób.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Jedna część, trzy sposoby wpisania numeru"
+            },
+            {
+              "type": "paragraph",
+              "p": "Wyobraź sobie fikcyjny katalog. Marka A stosuje oznaczenie **007-41**, w pliku dystrybutora widnieje 00741, a klient wpisuje 007 41. Do tego marka B sprzedaje pod numerem 741 zupełnie inny produkt. Usunięcie wszystkich zer z początku numeru zlikwiduje pusty ekran kosztem trafności."
+            },
+            {
+              "type": "paragraph",
+              "p": "Ustal z osobą prowadzącą katalog, które znaki mają znaczenie dla każdego producenta. Zachowaj kod źródłowy do wyświetlenia. Osobno przechowuj zatwierdzone warianty wyszukiwania. Jeśli po ujednoliceniu zapisu kilka kodów prowadzi do różnych części, pokaż wybór z nazwą producenta i cechą rozróżniającą."
+            },
+            {
+              "type": "heading",
+              "h": "Pięć prób do wykonania przed wdrożeniem"
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że marka A potwierdziła równoważność trzech zapisów. Zbuduj mały katalog testowy z prawym i lewym przełącznikiem. Poproś kogoś spoza zespołu o wykonanie tych prób na telefonie."
+            },
+            {
+              "type": "list",
+              "list": [
+                "007-41 → dokładny numer marki A na pierwszym miejscu.",
+                "00741 oraz 007 41 → ten sam produkt marki A, z oryginalnym numerem na karcie.",
+                "741 → inny produkt marki B. Zachowaj jego odrębność.",
+                "Przełącznik szyby lewy → wariant lewy widoczny bez otwierania zdjęcia.",
+                "007-49 → brak potwierdzonego dopasowania, możliwość poprawy numeru lub wysłania pytania."
+              ],
+              "copyLabel": "Kopiuj próby wyszukiwania"
+            },
+            {
+              "type": "paragraph",
+              "p": "Powtórz ostatnią próbę po włączeniu filtra prawej strony. Następnie wpisz poprawny kod lewego przełącznika. Jeśli to filtr usuwa jedyny wynik, klient powinien móc go zdjąć jednym kliknięciem, zachowując wpisany numer.",
+              "link": {
+                "href": "/blog/zdjecia-czesci-samochodowych-do-sklepu/",
+                "label": "Jak pokazać różnice między wariantami na zdjęciach"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Co napisać na pustym ekranie?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przykład komunikatu dla fikcyjnego sklepu. „Nie znaleźliśmy części o numerze 007-49. Sprawdź ostatnie dwie cyfry albo wyślij numer ze zdjęciem etykiety. W zapytaniu wpisaliśmy już szukany kod”. Ostatnie zdanie ma sens tylko wtedy, gdy formularz naprawdę przejmuje wartość z wyszukiwarki."
+            },
+            {
+              "type": "paragraph",
+              "p": "Pokaż też inny komunikat, gdy kod jest prawidłowy, lecz towar chwilowo się skończył. Pozostaw opis i numer produktu. Podobieństwo kodu nie potwierdza zgodności z pojazdem, więc proponowane zamienniki wymagają odrębnego potwierdzenia w katalogu."
+            },
+            {
+              "type": "heading",
+              "h": "Czy poprawka pomogła klientom?"
+            },
+            {
+              "type": "paragraph",
+              "p": "W przykładowym tygodniu 60 z 300 wyszukiwań nie zwróciło wyniku. W kolejnym było ich 48 na 320. Udział pustych wyników spadł z 20% do 15%, czyli o 5 punktów procentowych. Porównaj jeszcze, ile osób po wyszukaniu otwierało właściwą kartę i ile wracało do pola, żeby poprawić kod."
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli klienci częściej klikają pierwszy produkt, a obsługa dostaje więcej zgłoszeń o złym wariancie, wróć do prób z kolizją numerów. Samo poszerzenie dopasowania może ukryć problem.",
+              "link": {
+                "href": "/blog/import-cen-z-csv-panel-administracyjny/",
+                "label": "Jak sprawdzić dane przed aktualizacją katalogu"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "test-ab-kreacji-meta-ads-jazdy-probne",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029-grupa-janisz-hero.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Meta Ads",
+          "title1": "Które zdjęcie przyciągnie kierowców do salonu?",
+          "titleIt": "Test dwóch kreacji w Meta Ads",
+          "seoTitle": "Test A/B w Meta Ads. Która reklama umawia jazdy próbne?",
+          "seoDescription": "Porównaj dwie reklamy salonu samochodowego z takim samym budżetem. Policz CTR linku, koszt odbytej jazdy próbnej i wpływ niepotwierdzonych wizyt na wynik.",
+          "imageAlt": "Samochód Dongfeng przed salonem Grupy Janisz",
+          "lede": "Jedno zdjęcie pokazuje kombi na nadmorskiej drodze. Na drugim do bagażnika tego samego auta ktoś wkłada złożony wózek. Pierwsze zebrało więcej kliknięć. Które warto zostawić, gdy salon ma do obsadzenia osiem sobotnich terminów jazd próbnych?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Co właściwie testuje salon?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zapisz jedno przypuszczenie. „Osoby, które zobaczą, ile miejsca zajmuje wózek, chętniej przyjadą sprawdzić własny bagaż”. W obu reklamach zostaw ten sam model, wersję wyposażenia i tekst zaproszenia. Użyj tego samego przycisku, formularza i kalendarza. Wymień wyłącznie zdjęcie."
+            },
+            {
+              "type": "paragraph",
+              "p": "Skorzystaj z testu A/B w Meta Ads, żeby losowo podzielić odbiorców na rozłączne grupy. Dwie zwykłe reklamy uruchomione równolegle mogą trafiać do tych samych osób i dostać różne części budżetu. Sprawdź też podgląd obu wersji. Jeśli w jednym kadrze znika wózek, najpierw popraw kadrowanie.",
+              "link": {
+                "href": "https://www.facebook.com/business/measurement/ab-testing",
+                "label": "Jak Meta dzieli odbiorców w teście A/B"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jak połączyć reklamę z wydaniem kluczyków?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zrób próbne zgłoszenie z obu wariantów. Sprawdź, czy w karcie rezerwacji można odczytać oznaczenie zdjęcia. Niech doradca zmieni termin jednej wizyty. Symbol reklamy powinien zostać przy tej samej rezerwacji, także po przeniesieniu jej na kolejny tydzień."
+            },
+            {
+              "type": "paragraph",
+              "p": "Ustal, że salon liczy jedną odbytą jazdę na rezerwację, nawet jeśli dwie osoby prowadziły auto na zmianę. Jeśli klient zarezerwował przez formularz i telefon ten sam termin, połącz wpisy. Zostaw osobną kategorię na jazdy bez ustalonego źródła."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Pytanie testowe — czy zdjęcie z wózkiem obniża koszt odbytej jazdy?",
+                "Wersja A — droga. Wersja B — bagażnik.",
+                "Budżet na wariant — […]. Daty emisji — […].",
+                "Czas na realizację jazdy od rezerwacji — […] dni.",
+                "Wyniki — wyświetlenia, kliknięcia linku, rezerwacje, jazdy, wizyty oczekujące.",
+                "Przeszkody — brak auta, pełny kalendarz, nieznane źródło."
+              ],
+              "copyLabel": "Kopiuj plan testu salonu"
+            },
+            {
+              "type": "heading",
+              "h": "Jak niższy CTR może iść w parze z tańszą jazdą?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Przykład obliczeniowy.** W tym ćwiczeniu salon obserwuje kilka tygodni. Obie reklamy wydały po 1500 zł i uzyskały po 30 000 wyświetleń. CTR linku liczymy, dzieląc kliknięcia linku przez liczbę wyświetleń i mnożąc wynik przez 100%."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Droga.** 600 kliknięć linku daje 2% CTR. Z 20 rezerwacji odbyło się 10 jazd. Koszt jednej wyniósł 150 zł.",
+                "**Bagażnik.** 360 kliknięć daje 1,2% CTR. Z 18 rezerwacji odbyło się 15 jazd po 100 zł."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Sprawdź, gdzie zmienia się kolejność. Przy rezerwacji prowadzi droga, bo termin kosztuje 75 zł wobec 83,33 zł. Przy wydaniu kluczyków przewagę zyskuje bagażnik. To dobry powód, żeby zajrzeć do dziennika odwołanych wizyt.",
+              "link": {
+                "href": "/blog/meta-ads-jak-poprawic-jakosc-leadow/",
+                "label": "Co sprawdzać w rozmowie po wysłaniu formularza"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Co zrobić przed kolejną sobotą?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że pięciu klientów z reklamy A czeka jeszcze na jazdę, bo auto demonstracyjne trafiło do serwisu. Jeśli wszyscy przyjadą w ustalonym okresie, obie wersje osiągną po 100 zł za jazdę. Oznacz raport jako wstępny i daj wszystkim rezerwacjom tyle samo czasu."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy tak małej próbie trudno rozstrzygnąć, ile zmieniło samo zdjęcie. Jeśli po zamknięciu wizyt bagażnik nadal prowadzi, powtórz test przy porównywalnej dostępności auta. Na miejscu zapisz, ilu kierowców rzeczywiście przywiozło własny wózek. Ta obserwacja podpowie, co pokazać w kolejnym materiale.",
+              "link": {
+                "href": "/blog/fotografia-motoryzacyjna-sesja-samochodu-na-sprzedaz/",
+                "label": "Jak przygotować samochód i zaplanować zdjęcia"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli oba warianty prowadzą do jednego formularza, przypisz każdemu osobną etykietę materiału.",
+              "link": {
+                "label": "Zbuduj link w generatorze UTM",
+                "href": "/blog/parametry-utm-kampanie-ga4/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "status-naprawy-i-odbior-auta-z-warsztatu",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029d-ded-serwis-hero.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Obsługa klienta",
+          "title1": "„Czy auto jest już gotowe?”",
+          "titleIt": "Jak uprzedzić telefon kierowcy",
+          "seoTitle": "Status naprawy i odbiór auta. Wiadomości z warsztatu",
+          "seoDescription": "Ustal porę kontaktu z kierowcą, przekaż informację o opóźnieniu i przygotuj odbiór samochodu. Trzy wzory wiadomości dla doradcy serwisowego.",
+          "imageAlt": "Prace przy nadwoziu samochodu w DED Serwis",
+          "lede": "Kierowca musi do 13.00 zdecydować, czy wróci z pracy własnym autem, czy poprosi kogoś o podwiezienie. Doradca obiecał, że zadzwoni, gdy samochód będzie gotowy. O 12.45 dzwoni klient. Obie strony dotrzymały ustaleń, a i tak zabrakło jednej ważnej informacji.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Przy przyjęciu auta zapytaj o plany kierowcy"
+            },
+            {
+              "type": "paragraph",
+              "p": "„O której najpóźniej potrzebuje Pan informacji, żeby zaplanować powrót?” Zapisz odpowiedź obok przewidywanej godziny wydania samochodu. Jeśli kierowca potrzebuje wiadomości przed 13.00, a zakończenie prac planujesz na 16.00, wprowadź do kalendarza recepcji osobne przypomnienie na 12.30."
+            },
+            {
+              "type": "paragraph",
+              "p": "Ustal kanał kontaktu i wskaż doradcę odpowiedzialnego za wiadomość. Przed przerwą lub zmianą dyżuru przejrzyjcie zlecenia, przy których zbliża się termin kontaktu. Zastępca powinien od razu widzieć ostatnią obietnicę złożoną klientowi."
+            },
+            {
+              "type": "heading",
+              "h": "Co napisać, gdy praca jeszcze trwa?"
+            },
+            {
+              "type": "paragraph",
+              "p": "O umówionej porze kierowca potrzebuje odpowiedzi na pytanie, czy może już organizować transport. Jeżeli znasz przewidywaną godzinę zakończenia, zaznacz, że wyślesz jeszcze potwierdzenie. Poniżej trzy przykładowe wiadomości do wykorzystania na różnych etapach jednej wizyty."
+            },
+            {
+              "type": "paragraph",
+              "p": "[Serwis] Prace trwają zgodnie z planem. Przewidujemy odbiór około 16.00. Do 15.30 wyślemy kolejną wiadomość. Prosimy poczekać z wyjazdem do serwisu na potwierdzenie gotowości auta.",
+              "copyLabel": "Kopiuj informację o postępie"
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli warsztat nie ma jeszcze wiarygodnej godziny zakończenia, powiedz to wprost. Podaj czas następnego kontaktu, który zależy od Ciebie. W razie pilnej zmiany planu zadzwoń i upewnij się, że informacja dotarła."
+            },
+            {
+              "type": "heading",
+              "h": "Jak przekazać opóźnienie bez kolejnej nietrafionej obietnicy?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Załóżmy, że o 14.10 dostawca przesuwa dostawę i wiadomo już, że odbiór o 16.00 jest niemożliwy. Skontaktuj się z kierowcą od razu, nawet jeśli kolejna wiadomość miała wyjść dopiero o 15.30."
+            },
+            {
+              "type": "paragraph",
+              "p": "[Serwis] Przepraszamy za opóźnienie. Czekamy na dostawę części i nie zdążymy na 16.00. Prosimy zaplanować inny transport. Do 15.00 zadzwonię z informacją o dostawie i możliwych terminach odbioru. [Imię i telefon]",
+              "copyLabel": "Kopiuj wiadomość o opóźnieniu"
+            },
+            {
+              "type": "paragraph",
+              "p": "O 15.00 zadzwoń również wtedy, gdy paczka wciąż jest w drodze. Jeżeli pojawiła się dopłata, omów ją osobno i zapisz decyzję kierowcy. Sama odpowiedź „OK” na wiadomość o opóźnieniu dotyczy zmiany planu.",
+              "link": {
+                "href": "/blog/kosztorys-naprawy-warsztat-akceptacja-klienta/",
+                "label": "Jak uzgodnić dodatkową pracę i jej koszt"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Co powinno znaleźć się w SMS-ie o odbiorze auta?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Gdy samochód, dokumenty i kluczyki czekają już na klienta, sprawdź sumę, sposób płatności i godzinę zamknięcia recepcji w tym konkretnym dniu. Jeśli do hali i biura prowadzą różne wjazdy, dodaj krótką wskazówkę.",
+              "link": {
+                "href": "/blog/panel-warsztatu-zmiana-godzin-otwarcia/",
+                "label": "Jak zaktualizować godziny otwarcia w panelu warsztatu"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "[Serwis] Auto jest gotowe do odbioru. Zapraszamy dziś do [godzina] do biura przy [adres, wejście]. Do zapłaty [kwota] zł brutto. Płatność [metody]. Jeśli dziś się nie uda, prosimy o telefon pod [numer].",
+              "copyLabel": "Kopiuj SMS o odbiorze"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przez tydzień zaznaczaj w zleceniach, kto pierwszy zapytał o odbiór i o której godzinie. Podziel liczbę wizyt, przy których kierowca sam dopytywał o postęp, przez liczbę wszystkich zakończonych wizyt. Jeżeli telefony skupiają się tuż przed obiadem, przesuń porę pierwszej wiadomości i sprawdź wynik ponownie."
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli godzina odbioru decyduje o wyjeździe kolejnej zmiany, ustal z opiekunem floty jeden sposób raportowania dla wszystkich pojazdów.",
+              "link": {
+                "label": "Co wpisać do oferty obsługi floty",
+                "href": "/blog/oferta-serwisu-floty-aut-dostawczych/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "import-cen-z-csv-panel-administracyjny",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029b-pulsegt-detail.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Własny panel",
+          "title1": "Nowy cennik od dostawcy.",
+          "titleIt": "Co zmieni jeden import?",
+          "seoTitle": "Import cen z CSV. Jak zaprojektować podgląd w panelu?",
+          "seoDescription": "Zaprojektuj import cen do sklepu na przykładzie pięciu wierszy CSV. Wykryj duplikaty, brak ceny i znikające zera w SKU, zanim zmienisz ofertę.",
+          "imageAlt": "Trzy warianty produktu PulseGT z różnymi oznaczeniami na opakowaniach",
+          "lede": "W pliku od dostawcy są dwie ceny tego samego filtra. Jedna w pierwszym wierszu, druga pięć tysięcy pozycji dalej. Którą opublikuje sklep? Jeśli odpowiedź zależy od kolejności wierszy, przed kolejnym importem przyda się ekran podglądu.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "O co zapytać osobę, która co piątek aktualizuje ceny?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Poproś o pokazanie ostatniej ręcznej poprawki. Często okazuje się, że jeden dostawca podaje cenę za sztukę, drugi za komplet, a trzeci wpisuje pustą komórkę, gdy czeka na dostawę. Zapisz te reguły przy konkretnym dostawcy. Na ekranie wyboru pliku pokaż walutę, jednostkę, sposób liczenia podatku i nazwę katalogu docelowego."
+            },
+            {
+              "type": "paragraph",
+              "p": "W poniższym ćwiczeniu aktualizujemy wyłącznie ceny netto w PLN za sztukę w jednym katalogu. Pole SKU to identyfikator produktu zapisany jako tekst. Kod 0017 i kod 17 mogą należeć do różnych pozycji. Przy otwieraniu danych w arkuszu ustaw format tekstowy dla tej kolumny już na etapie importowania."
+            },
+            {
+              "type": "heading",
+              "h": "Test na pięciu wierszach"
+            },
+            {
+              "type": "paragraph",
+              "p": "To fikcyjny plik z przecinkiem między kolumnami i kropką dziesiętną. W testowym sklepie produkt 0017 kosztuje 80 zł, A8 kosztuje 50 zł, a B2 i C3 mają już swoje ceny. Skopiuj próbkę do pustego pliku tekstowego i zapisz jako test.csv."
+            },
+            {
+              "type": "list",
+              "list": [
+                "sku,net_pln",
+                "0017,88.00",
+                "A8,50.00",
+                "B2,37.00",
+                "B2,39.00",
+                "C3,"
+              ],
+              "copyLabel": "Kopiuj dane CSV"
+            },
+            {
+              "type": "paragraph",
+              "p": "Podgląd powinien pokazać **jedną zmianę, jedną pozycję bez zmian i trzy wiersze do wyjaśnienia**. Dwa dotyczą tego samego B2. C3 ma pustą cenę. Jeśli projektant wyświetli tylko liczbę błędnych produktów, operator zobaczy dwa błędy i zacznie szukać brakującego wiersza. Pokaż obie liczby."
+            },
+            {
+              "type": "heading",
+              "h": "Jak powinien wyglądać przycisk zatwierdzenia?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Dla tej firmy ustalamy zasadę, że błędy zatrzymują cały import. W podglądzie pokazujemy 0017, cenę 80 zł, nową cenę 88 zł i zmianę o 10%. Decyzja o publikacji pozostaje zablokowana do wyjaśnienia pozostałych pozycji."
+            },
+            {
+              "type": "paragraph",
+              "p": "Dostawca potwierdza 39 zł dla B2. Operator usuwa błędny wiersz z ceną 37 zł i pomija wiersz C3. W tym modelu brak wiersza oznacza pozostawienie starej ceny. Jeśli B2 wcześniej kosztował 36 zł, przycisk po ponownym sprawdzeniu może brzmieć „Zmień ceny 2 produktów”."
+            },
+            {
+              "type": "heading",
+              "h": "Przekaż wykonawcy jeszcze trzy próby odbiorowe"
+            },
+            {
+              "type": "list",
+              "list": [
+                "Wczytaj poprawiony plik drugi raz po publikacji. Panel powinien wykryć zero zmian.",
+                "Zmień ręcznie jedną cenę po wykonaniu podglądu. Przy zatwierdzaniu panel powinien wykryć konflikt i poprosić o odświeżenie porównania.",
+                "Cofnij próbny import. Sprawdź, co stanie się z produktem, którego cenę ktoś poprawił później. Odtworzenie całej starej tabeli mogłoby usunąć tę pracę."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Na odbiorze poproś pracownika, by sam odszukał w historii poprzednią cenę produktu 0017 i datę jej zmiany. To krótkie zadanie sprawdza, czy będzie mógł odpowiedzieć klientowi bez pomocy programisty.",
+              "link": {
+                "href": "/blog/wlasny-panel-administracyjny-czy-wordpress/",
+                "label": "Jak ocenić panel na podstawie codziennej pracy"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "film-przed-i-po-auto-detailing",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-grupa-janisz-dongfeng-auto.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Produkcja wideo",
+          "title1": "Auto detailing przed i po.",
+          "titleIt": "Czy lampa została w tym samym miejscu?",
+          "seoTitle": "Jak nagrać film przed i po w studiu auto detailingu?",
+          "seoDescription": "Nagraj uczciwe porównanie lakieru po detailingu. Zobacz, jak ustawić telefon i światło, sprawdzić odbicie oraz zmontować 20 sekund filmu z jednych drzwi.",
+          "imageAlt": "Odbicie światła na ciemnym boku samochodu Dongfeng MAGE",
+          "lede": "W pierwszym ujęciu białe odbicie lampy przecina klamkę. W drugim biegnie pół metra niżej, przez gładką część drzwi. Lakier wygląda świetnie. Widz ma jednak prawo zapytać, co stało się z rysą, która była obok klamki. Odpowiedź zależy od tego, co zapiszesz jeszcze przed rozpoczęciem pracy.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Wybierz fragment, który widz sam odnajdzie"
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli pokazujesz efekt korekty lakieru, nagraj stan wyjściowy na umytym, suchym aucie. Wybierz niewielki obszar z wyraźnym punktem odniesienia, na przykład przetłoczenie drzwi pod klamką. Nagraj także szersze ujęcie całego boku, żeby było jasne, skąd pochodzi detal."
+            },
+            {
+              "type": "paragraph",
+              "p": "Obserwuj na ekranie telefonu jasną linię odbitą w drzwiach. Przesuń lampę tak, żeby można było obejrzeć powierzchnię wokół wybranego miejsca. Jeżeli zamiast szczegółów widzisz jednolitą białą plamę, sprawdź ustawienie światła i ekspozycji przed pierwszym nagraniem."
+            },
+            {
+              "type": "heading",
+              "h": "Jak powtórzyć kadr kilka godzin później?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zaznacz taśmą na posadzce punkty pod nogami statywu i podstawą lampy oraz położenie kół. Zapisz wysokość obiektywu oraz wysokość i kąt nachylenia lampy. Poproś drugą osobę o zdjęcie całego ustawienia. W osobnej notatce zapisz, które światła w hali były włączone i czy brama była zamknięta."
+            },
+            {
+              "type": "paragraph",
+              "p": "Użyj tego samego obiektywu. Jeśli aplikacja na to pozwala, zablokuj ostrość, balans bieli i ekspozycję oraz zanotuj ustawienia. Przed ujęciem końcowym zatrzymaj pierwszy klip i porównaj go z podglądem. **Najpierw dopasuj krawędź drzwi i klamkę, potem odbicie lampy.** Gdy klamka pasuje, a linia światła ucieka, sprawdź ustawienie lampy."
+            },
+            {
+              "type": "heading",
+              "h": "Przykładowy scenopis rolki na 20 sekund"
+            },
+            {
+              "type": "list",
+              "list": [
+                "**0–3 s.** Cały bok auta. Podpis „Lewe przednie drzwi, pod klamką”.",
+                "**3–7 s.** Nieruchome zbliżenie z podpisem „Przed korektą, po myciu”. Pokaż wybrane miejsce i fragment klamki.",
+                "**7–11 s.** Cięcie wprost do drugiego ujęcia. Podpis „Po korekcie”. Zostaw tę samą skalę i czas na obejrzenie powierzchni.",
+                "**11–16 s.** Powtórz oba ujęcia po 2,5 sekundy, tym razem z małą strzałką wskazującą to samo miejsce w obu kadrach.",
+                "**16–20 s.** Wróć do szerszego planu. Podaj zakres wykonanej usługi i pokaż, gdzie można umówić oględziny."
+              ],
+              "copyLabel": "Kopiuj scenopis na 20 sekund"
+            },
+            {
+              "type": "heading",
+              "h": "Jak sprawdzić montaż przed publikacją?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Nałóż oba zbliżenia na siebie w montażu i ustaw górny klip na połowę krycia. Podwójna klamka zdradza różne kadry. Dwie jasne linie przy jednej klamce oznaczają, że trzeba sprawdzić odbicie. Po kontroli wyłącz nakładkę. W gotowym filmie zachowaj takie samo ustawienie koloru i kontrastu dla obu klipów."
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli nie udało się powtórzyć warunków, pokaż gotowy samochód jako prezentację wykonanej usługi. Przy kolejnym nagraniu sprawdź oba ujęcia jeszcze w studiu, zanim klient odbierze auto.",
+              "link": {
+                "href": "/blog/produkcja-wideo-reklamowego-rolki-i-kampanie/",
+                "label": "Jak zaplanować kilka wersji filmu z jednego nagrania"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Na koniec wycisz film i daj go komuś spoza ekipy. Zapytaj, który element oglądał i co zmieniło się przy klamce. Jeśli po jednym odtworzeniu potrafi wskazać to miejsce, masz materiał do strony opisującej usługę.",
+              "link": {
+                "href": "/blog/jak-reklamowac-auto-detailing-w-2026/",
+                "label": "Jak wykorzystać efekty pracy w promocji studia detailingu"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "migracja-strony-mapa-przekierowan-301",
+          "dateISO": "2026-12-31",
+          "image": "/assets/blog-migrate-guide.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Strony WWW",
+          "title1": "Nowa strona, stare linki.",
+          "titleIt": "Co zrobić przed premierą?",
+          "seoTitle": "Migracja strony WWW i SEO. Jak ułożyć mapę przekierowań 301",
+          "seoDescription": "Przygotuj przekierowania dla usług, poradników i PDF-ów. Przykład serwisu samochodowego pokazuje, jak sprawdzić stare linki po zmianie strony WWW.",
+          "imageAlt": "Dwa okna przeglądarki połączone strzałką przekierowania 301",
+          "lede": "Na wizytówce w recepcji jest kod QR do umówienia wizyty. Na forum właścicieli aut od pięciu lat krąży link do instrukcji dojazdu. Podczas odbioru nowej strony zespół klika wyłącznie w nowe menu. Kto sprawdzi, dokąd trafi kierowca ze starą wizytówką?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Zacznij od miejsc, w których klient już ma link"
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli zmienia się wygląd witryny, a zakres usługi pozostaje ten sam, rozważ zachowanie adresu. Wtedy stary link nadal prowadzi do właściwej treści. Tam, gdzie adresy muszą się zmienić, zaplanuj przejście dla każdego z nich."
+            },
+            {
+              "type": "paragraph",
+              "p": "Połącz eksport z CMS, dotychczasowe mapy witryny i adresy stron wejścia z analityki. Dodaj linki z reklam, stopki e-mail, Profilu Firmy w Google i materiałów drukowanych. Poproś recepcję o przesłanie ostatnich trzech wiadomości z odsyłaczami do instrukcji. Często znajdziesz w nich PDF pominięty przy projektowaniu nowej nawigacji."
+            },
+            {
+              "type": "heading",
+              "h": "Jak przypisać stare adresy do nowych?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zrób próbę na czterech przykładowych ścieżkach serwisu. Przy każdej zapisz czynność, którą kierowca chce wykonać. W ostatniej kolumnie umieść oczekiwaną odpowiedź serwera."
+            },
+            {
+              "type": "list",
+              "list": [
+                "/kontakt/ → /kontakt/ · dojazd do hali · 200 pod tym samym adresem",
+                "/umow-wizyte/ → /rezerwacja/ · wybór terminu · 301, następnie 200",
+                "/dojazd.pdf → /kontakt/wjazd.pdf · pobranie planu · 301, następnie 200",
+                "/akcja-wiosna-2021/ · zakończona akcja bez odpowiednika · 404 lub 410"
+              ],
+              "copyLabel": "Kopiuj przykład mapy"
+            },
+            {
+              "type": "paragraph",
+              "p": "Stałe przeniesienie możesz obsłużyć przekierowaniem 301. Kieruj od razu do docelowego miejsca. Dwie oferty wolno połączyć, jeśli nowa strona rzeczywiście obejmuje oba zakresy. Zbiorcze odesłanie wszystkich dawnych adresów na stronę główną utrudnia klientowi powrót do właściwej czynności. Google może potraktować taki wynik jako pozorny błąd 404.",
+              "link": {
+                "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=pl",
+                "label": "Dokumentacja Google dotycząca zmian adresów"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Próba odbiorowa na telefonie"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zeskanuj prawdziwy kod z wizytówki. Sprawdź, czy po przejściu widzisz formularz właściwego oddziału. Jeżeli dawny link zawierał wybór placówki, sam status 200 nie wykryje, że formularz ustawił inny adres. W uzgodnionym środowisku testowym przejdź aż do potwierdzenia."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Poproś wykonawcę o raport z całej listy. Zestaw pierwszą odpowiedź, końcowy URL, liczbę przekierowań i kod końcowy.",
+                "Otwórz po jednym wyniku każdego typu. Plik PDF powinien dać się pobrać, a angielski link prowadzić do angielskiej treści.",
+                "Sprawdź, czy menu, mapa witryny i odnośniki kanoniczne pokazują docelowe adresy. Usuń ograniczenia indeksacji pozostawione na publicznych stronach po testach."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Co mierzyć po zmianie strony?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Porównuj łącznie wejścia na stary i nowy adres tej samej usługi oraz liczbę zakończonych rezerwacji. Zapisz dzień przełączenia reklam. Sam spadek ruchu na wygaszanej ścieżce jest spodziewany. Jeśli obie ścieżki razem tracą wizyty, wróć do raportu przekierowań i sprawdź stan nowego URL.",
+              "link": {
+                "href": "/blog/dlaczego-google-nie-indeksuje-strony-search-console/",
+                "label": "Jak odczytać wynik inspekcji w Search Console"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Google zaleca zwykle utrzymanie przekierowań przez co najmniej rok. Kod wydrukowany na tysiącu wizytówek może pracować dłużej. Dopisz go do listy testów przy kolejnej przebudowie."
+            }
+          ]
+        },
+        {
+          "slug": "jak-przypisac-sprzedaz-do-reklamy-lokalnej",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029-grupa-janisz-work.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Marketing lokalny",
+          "title1": "Telefon, formularz i wizyta.",
+          "titleIt": "Której reklamie przypisać sprzedaż?",
+          "seoTitle": "Jak przypisać sprzedaż do reklamy lokalnej bez duplikatów?",
+          "seoDescription": "Połącz telefon, formularz i wizytę w jednej sprawie. Skopiuj wzór rejestru i sprawdź na przykładzie, jak przypisać każdej sprzedaży jedno źródło w raporcie.",
+          "imageAlt": "Różne materiały reklamowe dla marek motoryzacyjnych Grupy Janisz",
+          "lede": "W poniedziałek po kliknięciu reklamy na Instagramie kierowca pyta o przyciemnienie szyb. We wtorek trafia do tej samej firmy z reklamy w wyszukiwarce i dzwoni umówić termin. W piątek płaci przy odbiorze. Na spotkaniu oba zespoły marketingowe wykazują tę samą sprzedaż. Komu ją przypisać?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Które pytanie ma rozstrzygać raport?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli oceniasz, skąd napływają nowe sprawy, przypisz wartość zamówienia do źródła **pierwszego udokumentowanego zapytania w tej sprawie**. W naszym przykładzie będzie to Instagram. Google Ads zapisz jako kanał, który pomógł umówić wizytę. Przy innym pytaniu, na przykład o ostatni kontakt przed rezerwacją, przyda się druga kolumna."
+            },
+            {
+              "type": "paragraph",
+              "p": "Ustal tę zasadę z zespołem przed rozpoczęciem kampanii. Narzędzia analityczne mogą rozdzielać udział w zdarzeniu między kilka punktów kontaktu. Jeśli porównujesz własny rejestr z GA4, sprawdź, który model atrybucji obowiązuje w danym raporcie.",
+              "link": {
+                "href": "https://support.google.com/analytics/answer/10596866?hl=pl",
+                "label": "Jak działają modele atrybucji w Google Analytics"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jak z trzech kontaktów zrobić jedną sprawę?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Nadaj numer przy pierwszym zapytaniu. Kiedy klient dzwoni, zapytaj „Czy mamy już dla Pana wycenę i jakiego auta dotyczyła?”. Jeśli zgadza się numer wyceny, samochód i zakres usługi, dopisz rozmowę do istniejącej sprawy. W dniu odbioru połącz zlecenie z numerem sprzedaży z systemu kasowego."
+            },
+            {
+              "type": "paragraph",
+              "p": "Dwa samochody zgłoszone z jednego telefonu mogą oznaczać dwa osobne zamówienia. Z kolei przy tej samej usłudze jedna osoba może wypełnić formularz, a druga odebrać samochód. W razie wątpliwości zaznacz „do sprawdzenia” i poproś o weryfikację osobę, która przygotowała wycenę.",
+              "link": {
+                "href": "/blog/nieodebrane-telefony-warsztat-samochodowy/",
+                "label": "Jak uporządkować kilka telefonów dotyczących jednej sprawy"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jakie kolumny powinien mieć rejestr?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przygotuj dwie zakładki połączone numerem sprawy. W pierwszej każdy wiersz odpowiada jednemu kontaktowi. W drugiej zapisujesz raz każdą zakończoną sprzedaż. Poniżej przykładowy wpis do odtworzenia w arkuszu. Kwoty netto i numery są fikcyjne."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Kontakty | sprawa | dzień | kanał | czynność | potwierdzenie źródła",
+                "K1 | S17 | poniedziałek | Instagram Ads | formularz | oznaczenie kampanii w zgłoszeniu",
+                "K2 | S17 | wtorek | Google Ads | rezerwacja | numer przypisany do kampanii",
+                "K3 | S17 | piątek | punkt | odbiór | zlecenie Z17",
+                "Sprzedaż | sprawa | źródło pierwszego zapytania | kanał wspierający | kwota netto",
+                "P45 | S17 | Instagram Ads | Google Ads | 900 zł"
+              ],
+              "copyLabel": "Kopiuj przykład do arkusza"
+            },
+            {
+              "type": "paragraph",
+              "p": "Gdy arkusz powieli kwotę 900 zł przy każdym kontakcie, po zsumowaniu pokaże 2700 zł. Dlatego licz przychód w zakładce sprzedaży i sprawdzaj powtórzone numery transakcji. W zakładce z kontaktami prześledzisz drogę klienta."
+            },
+            {
+              "type": "heading",
+              "h": "Co zrobić, jeśli klient mówi tylko „z Google”?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zapisz dosłowną odpowiedź w notatce. Mogło chodzić o mapę, reklamę albo zwykły wynik wyszukiwania. Jeśli brakuje potwierdzenia, oznacz źródło jako „Google bez rozpoznanego kanału”. Nie rozdzielaj tej kwoty proporcjonalnie między płatne kampanie."
+            },
+            {
+              "type": "paragraph",
+              "p": "Dodaj do ćwiczenia dwa zamówienia. Jedno za 600 zł przyszło z Google Ads, a drugie za 500 zł ma nieustalone źródło. Raport powinien pokazać **trzy sprzedaże i 2000 zł**. Na Instagram przypada 900 zł, na Google Ads 600 zł, a pozostałe 500 zł czeka na wyjaśnienie. Właśnie tę ostatnią sprawę warto omówić na odprawie.",
+              "link": {
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/",
+                "label": "Jak ocenić koszt pozyskania nowego klienta"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "relacja-z-targow-b2b-dla-producenta",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-grupa-janisz-dongfeng-targi.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Marketing B2B",
+          "title1": "Po targach zostaje pytanie.",
+          "titleIt": "Co wysłać kupcowi w poniedziałek?",
+          "seoTitle": "Relacja z targów B2B dla producenta. Jak zaplanować materiał?",
+          "seoDescription": "Przygotuj trzy rozmowy na targach B2B, nagraj pokaz próbek i ułóż z niego artykuł, film oraz wiadomość dla kupca. Gotowe pytania do skopiowania.",
+          "imageAlt": "Rozmowa przy stoisku wystawowym Dongfeng",
+          "lede": "Kupiec bierze do ręki dwie próbki, odwraca jedną i pyta, czy można dostać je w komplecie do porównania w swojej firmie. Kilka metrów dalej kamera rejestruje kolejny spacer wzdłuż stoiska. Jak ustawić pracę ekipy, żeby takie pytanie trafiło do relacji z targów?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Zacznij od wiadomości, którą wyśle handlowiec"
+            },
+            {
+              "type": "paragraph",
+              "p": "Na tydzień przed wydarzeniem poproś handlowca o dokończenie zdania „Po targach chcę móc wysłać kupcowi…”. W naszym przykładzie dział zakupów i projektant chcą porównać dwa wykończenia obudowy. Producent ma im pokazać, jak zamówić obie próbki w jednym zestawie. Taki temat da się zamknąć w krótkim filmie i jednej instrukcji."
+            },
+            {
+              "type": "paragraph",
+              "p": "Umów trzy osobne rozmowy po dziesięć minut. Pierwszą z osobą przygotowującą próbki, drugą z projektantem, trzecią z handlowcem. Każdej wyślij wcześniej jedno pytanie i poproś o przyniesienie rekwizytu. W tym przypadku wystarczą pudełko z próbkami, karta oceny i przykładowy formularz zamówienia."
+            },
+            {
+              "type": "paragraph",
+              "p": "W zaproszeniu podaj numer stoiska, godzinę, miejsce spotkania na stoisku oraz planowane wykorzystanie nagrania. Ustal, kto wystąpi przed kamerą i kto zatwierdzi nazwy produktów. Jeśli hala będzie głośna, zarezerwuj też ciche miejsce na dogranie odpowiedzi."
+            },
+            {
+              "type": "heading",
+              "h": "Pięć pytań, które da się zilustrować na stoisku"
+            },
+            {
+              "type": "list",
+              "list": [
+                "Co dokładnie dostanę w przesyłce? Proszę otworzyć zestaw i pokazać każdy element.",
+                "Gdzie na próbce znajdę oznaczenie, które mam przepisać do karty oceny?",
+                "Które cechy warto porównać najpierw? Czy możemy to zobaczyć?",
+                "Jak opisać wybrany wariant, żeby druga osoba w firmie mogła zamówić tę samą próbkę?",
+                "Jakiej informacji najczęściej brakuje w zapytaniu i co warto wpisać w tym polu?"
+              ],
+              "copyLabel": "Kopiuj pytania na targi"
+            },
+            {
+              "type": "paragraph",
+              "p": "Nagraj jedną czynność od początku do końca. Potem poproś o powtórzenie jej do zbliżenia. Sprawdź od razu, czy kod widoczny na pudełku zgadza się z tym, który pada w odpowiedzi. Do ujęcia formularza użyj fikcyjnych danych."
+            },
+            {
+              "type": "heading",
+              "h": "Jedna scena, trzy różne zastosowania"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Film.** Zacznij od dłoni wyjmującej obie próbki. Dodaj pytanie kupca w formie napisu. Zakończ zbliżeniem na oznaczenia, przy których można zatrzymać odtwarzanie. Osoba oglądająca ma wiedzieć, czego szukać na swoim zestawie."
+            },
+            {
+              "type": "paragraph",
+              "p": "**Artykuł.** Zrób z pokazu krótką instrukcję pod tytułem „Jak zamówić dwie próbki wykończenia do porównania?”. Obok zdjęcia podaj przykładowo wypełnione pole i link do właściwego formularza. Sprawdź z handlowcem dostępność zestawu przed publikacją.",
+              "link": {
+                "href": "/blog/strategia-social-media-dla-firm-b2b/",
+                "label": "Jak ułożyć publikacje B2B wokół pytań kupujących"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "**Wiadomość po spotkaniu.** Jeśli rozmówca poprosił o instrukcję, odwołaj się wprost do oglądanego wariantu."
+            },
+            {
+              "type": "paragraph",
+              "p": "Dziękuję za rozmowę przy stoisku [numer]. Oglądaliśmy razem [warianty]. Tutaj można zobaczyć zawartość zestawu i sposób zamówienia obu próbek [link]. Czy do porównania przyda się Państwu również [konkretny materiał omawiany na spotkaniu]?",
+              "copyLabel": "Kopiuj wiadomość po targach"
+            },
+            {
+              "type": "heading",
+              "h": "Co sprawdzić, zanim spakujesz stoisko?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Pokaż roboczy film osobie, która nie uczestniczyła w nagraniu. Poproś, żeby na podstawie materiału wpisała oznaczenia obu próbek w przykładowy formularz. Zwróć uwagę, gdzie zatrzymała film i czego musiała się domyślić. Brakujące zbliżenie możesz jeszcze nagrać na miejscu. Po publikacji zapytaj handlowca, o co kupcy dopytują po obejrzeniu instrukcji. To dobry temat na jej kolejną wersję."
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy realizacjach przemysłowych uzgodnij, które informacje mogą trafić ze stoiska do publicznego opisu projektu.",
+              "link": {
+                "label": "Jak opisać projekt dla stoczni",
+                "href": "/blog/case-study-b2b-branza-morska-bez-nazwy-klienta/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "case-study-b2b-branza-morska-bez-nazwy-klienta",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029b-ddp-supply-hero.webp",
+          "inlineImage": null,
+          "date": "31 grudnia 2026",
+          "cat": "Marketing morski",
+          "title1": "Projekt dla stoczni.",
+          "titleIt": "Co pokazać, gdy nazwa klienta zostaje w szufladzie?",
+          "seoTitle": "Case study B2B w branży morskiej bez nazwy klienta",
+          "seoDescription": "Pokaż kupcowi zakres pracy podwykonawcy, decyzję zespołu i dowód odbioru. Przykład opisu realizacji morskiej po polsku i angielsku oraz pytania do kierownika.",
+          "imageAlt": "Pracownik DDP Supply na tle infrastruktury stoczniowej",
+          "lede": "Handlowiec ma pięć zdjęć z nabrzeża i zgodę na publikację jednego z nich. Na dozwolonym kadrze widać wyłącznie stoły w hali. Jak opisać projekt, żeby kupiec z kolejnej stoczni mógł ocenić, czy warto przesłać zapytanie?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Jakie pytanie zada kupiec przed wysłaniem dokumentacji?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Przygotuj jednozdaniową odpowiedź na konkretne pytanie z rozmowy handlowej. Na przykład „Czy potraficie dostarczać elementy w kolejności, w której brygada będzie ich potrzebowała?”. Zdjęcie gotowej jednostki niewiele tu wyjaśni. Za to ujęcie opisanych zestawów na stole może pokazać dokładnie tę umiejętność."
+            },
+            {
+              "type": "paragraph",
+              "p": "Zanim zaczniesz pisać, ustal z osobą prowadzącą projekt, co można ujawnić. Oddziel zgodę na tekst od akceptacji ilustracji. Nawet przy pominięciu nazwy klienta zestawienie portu, miesiąca, typu jednostki i detalu na rysunku może wskazać konkretny kontrakt. Do publicznego opisu wybierz wyłącznie zatwierdzone informacje."
+            },
+            {
+              "type": "heading",
+              "h": "Pięć pytań do kierownika projektu"
+            },
+            {
+              "type": "list",
+              "list": [
+                "Jaką część zamówienia przejęliśmy i za co odpowiadał drugi zespół?",
+                "Która informacja od zamawiającego zmieniła kolejność pracy?",
+                "Co musieliśmy ustalić przed wysyłką pierwszej partii?",
+                "W jaki sposób odbiorca sprawdził zgodność dostawy?",
+                "Który fragment tej historii i jaki materiał możemy pokazać publicznie?"
+              ],
+              "copyLabel": "Kopiuj plan rozmowy"
+            },
+            {
+              "type": "paragraph",
+              "p": "Zwróć uwagę na czasowniki. „Zaprojektowaliśmy”, „wykonaliśmy według rysunku” i „skompletowaliśmy” opisują różne kompetencje. Poproś kierownika, żeby zaznaczył w tekście każde zdanie, które rozszerza zakres prac choćby o jeden etap."
+            },
+            {
+              "type": "heading",
+              "h": "Przykładowy opis realizacji po polsku i angielsku"
+            },
+            {
+              "type": "paragraph",
+              "p": "Poniższy przykład jest fikcyjny. Załóżmy, że zespół dostał zgodę na ujawnienie sposobu pakowania i liczby dostaw. Nie ma pomiaru czasu zaoszczędzonego na montażu."
+            },
+            {
+              "type": "paragraph",
+              "p": "**PL.** Na podstawie listy materiałowej stoczni skompletowaliśmy zestawy dla trzech stref montażu. Po zmianie kolejności prac rozdzieliliśmy dostawę na dwie partie. Do każdej dołączyliśmy wykaz opakowań według stref. Magazyn potwierdził odbiór obu partii na podstawie tych wykazów."
+            },
+            {
+              "type": "paragraph",
+              "p": "**EN.** We used the shipyard’s bill of materials to prepare kits for three installation zones. When the work sequence changed, we split the delivery into two batches. Each came with a packing list grouped by zone. The receiving team checked both batches against those lists and confirmed receipt."
+            },
+            {
+              "type": "paragraph",
+              "p": "Dołącz poglądowy schemat jednej paczki z wymyślonymi oznaczeniami i podpisz go jako ilustrację. Jeżeli kontrahent wyrazi zgodę na zdjęcie, ustal jeszcze, czy na etykiecie widać numer zamówienia.",
+              "link": {
+                "href": "/blog/relacja-z-targow-b2b-dla-producenta/",
+                "label": "Jak zaplanować materiał podczas spotkania branżowego"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Jak sprawdzić, czy opis da się rzetelnie zacytować?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Daj go handlowcowi, który nie uczestniczył w projekcie. Poproś o napisanie dwóch zdań do oferty. Jeśli przypisze zespołowi projektowanie elementów albo dopisze skrócenie montażu o dzień, popraw tekst. Zakres, warunki i potwierdzony rezultat powinny być czytelne również po wyrwaniu akapitu z reszty strony."
+            },
+            {
+              "type": "paragraph",
+              "p": "Taki test przydaje się także przy przygotowaniu treści pod wyszukiwarki i odpowiedzi AI. Unikalnym wkładem jest decyzja z konkretnego projektu i informacja, jak można ją sprawdzić. Żaden format nie gwarantuje cytowania.",
+              "link": {
+                "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=pl",
+                "label": "Wskazówki Google dla treści w wyszukiwarce z AI"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Zakończ opis prostą informacją, czego potrzebujesz do kolejnej wyceny. W tym przykładzie wystarczą na początek liczba stref, kolejność dostaw i osoba do uzgodnienia zawartości zestawów.",
+              "link": {
+                "href": "/marketing-dla-branzy-morskiej/",
+                "label": "Jak przygotować ofertę dla branży morskiej"
+              }
+            }
+          ]
+        },
+        {
           "slug": "panel-warsztatu-zmiana-godzin-otwarcia",
           "dateISO": "2026-12-28",
           "image": "/assets/digital-ktbtask-kalendarz.webp",
@@ -326,6 +1844,14 @@ const COPY = {
                 "label": "Wypróbuj zmianę godzin w panelu warsztatu",
                 "href": "/blog/panel-warsztatu-zmiana-godzin-otwarcia/"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy wyborze narzędzia do sklepu sprawdź też, co zobaczy operator, gdy w pliku znajdzie się dwukrotnie ten sam kod z różnymi cenami.",
+              "link": {
+                "label": "Przetestuj import pięciu wierszy CSV",
+                "href": "/blog/import-cen-z-csv-panel-administracyjny/"
+              }
             }
           ],
           "inlineImage": null
@@ -423,6 +1949,14 @@ const COPY = {
               "link": {
                 "href": "/blog/kosztorys-naprawy-warsztat-akceptacja-klienta/",
                 "label": "Jak przekazać klientowi zmianę kosztorysu naprawy"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Z powtarzających się rozmów wyłap pytanie, przy którym doradca zwykle prosi o doprecyzowanie objawów. Tak może powstać krótki poradnik dla kierowców.",
+              "link": {
+                "label": "Cztery posty z jednego pytania",
+                "href": "/blog/posty-dla-warsztatu-z-pytan-kierowcow/"
               }
             }
           ]
@@ -630,6 +2164,14 @@ const COPY = {
                 "label": "Wypróbuj zmianę godzin w panelu warsztatu",
                 "href": "/blog/panel-warsztatu-zmiana-godzin-otwarcia/"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "Co zrobić, gdy po potwierdzeniu wizyty kierowca zwolni termin? Przygotuj na taką okazję krótką listę osób, które mogą przyjechać wcześniej.",
+              "link": {
+                "label": "Wzory wiadomości i zasady listy rezerwowej",
+                "href": "/blog/nieobecnosci-w-warsztacie-lista-rezerwowa-sms/"
+              }
             }
           ]
         },
@@ -734,6 +2276,14 @@ const COPY = {
               "link": {
                 "label": "Jak zaprojektować funkcjonalną animację na stronie",
                 "href": "/blog/strona-inna-niz-wszystkie-interaktywny-design/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Przy przebudowie zaznacz na makiecie, dokąd mają prowadzić dotychczasowe linki z reklam, wiadomości i materiałów drukowanych.",
+              "link": {
+                "label": "Przygotuj mapę przekierowań",
+                "href": "/blog/migracja-strony-mapa-przekierowan-301/"
               }
             }
           ],
@@ -1455,6 +3005,14 @@ const COPY = {
                 "href": "/marketing-dla-motoryzacji/",
                 "label": "Jak KTB Media pracuje z branżą motoryzacyjną"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "Kupujący może wrócić do sklepu z samym numerem części. Przepisz go z opakowania i sprawdź działanie wyszukiwarki z myślnikami oraz bez nich.",
+              "link": {
+                "label": "Pięć prób wyszukiwarki części",
+                "href": "/blog/wyszukiwarka-czesci-samochodowych-brak-wynikow/"
+              }
             }
           ],
           "inlineImage": null
@@ -1666,6 +3224,14 @@ const COPY = {
                 "href": "/blog/meta-ads-vs-google-ads-dla-serwisu-lokalnego/",
                 "label": "Jak porównać Google Ads i Meta Ads w firmie lokalnej"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "Po ustaleniu kosztu pozyskania zlecenia dolicz czas pracy na podnośniku. Dwie usługi z takim samym kosztem pozyskania mogą zupełnie inaczej wypełniać dzień.",
+              "link": {
+                "label": "Kalkulator wyniku na godzinę stanowiska",
+                "href": "/blog/jakie-uslugi-reklamowac-warsztat-godzina-stanowiska/"
+              }
             }
           ],
           "inlineImage": null
@@ -1778,6 +3344,14 @@ const COPY = {
                 "label": "Audyt strony na telefonie w 30 minut",
                 "href": "/blog/audyt-ux-strony-na-telefonie/"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli problem zaczyna się przy wyborze zdjęcia, przygotuj dwa warianty zaproszenia na tę samą jazdę próbną i policz, kto przyjechał.",
+              "link": {
+                "label": "Jak ocenić dwie kreacje reklamowe",
+                "href": "/blog/test-ab-kreacji-meta-ads-jazdy-probne/"
+              }
             }
           ],
           "inlineImage": null
@@ -1882,6 +3456,14 @@ const COPY = {
               "link": {
                 "href": "/blog/marketing-b2b-w-branzy-morskiej/",
                 "label": "Jak wykorzystać materiały ekspertów w sprzedaży dla branży morskiej"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Targi są okazją do zebrania kolejnych pytań. Zapisz je przy konkretnych próbkach i przygotuj materiały dla osób, które wrócą ze stoiska do swoich zespołów.",
+              "link": {
+                "label": "Plan relacji z targów",
+                "href": "/blog/relacja-z-targow-b2b-dla-producenta/"
               }
             }
           ],
@@ -2080,6 +3662,14 @@ const COPY = {
               "link": {
                 "href": "/blog/strategia-social-media-dla-firm-b2b/",
                 "label": "Jak ułożyć miesięczny plan publikacji z udziałem eksperta"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Jeśli film ma udokumentować zmianę wyglądu lakieru, pierwszy kadr trzeba umieć odtworzyć po zakończeniu pracy.",
+              "link": {
+                "label": "Scenopis filmu z detailingu",
+                "href": "/blog/film-przed-i-po-auto-detailing/"
               }
             }
           ],
@@ -2285,6 +3875,14 @@ const COPY = {
               "link": {
                 "label": "Jak mierzyć wzmianki i cytowania marki w AI",
                 "href": "/blog/jak-mierzyc-cytowania-marki-w-ai/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Gdy w odpowiedziach brakuje ważnej strony, osobno sprawdź jej dostępność w wyszukiwarce Google. Zacznij od dokładnego adresu źródła.",
+              "link": {
+                "label": "Jak czytać wynik inspekcji URL",
+                "href": "/blog/dlaczego-google-nie-indeksuje-strony-search-console/"
               }
             }
           ],
@@ -10142,6 +11740,1520 @@ const COPY = {
       "titleIt": "journal.",
       "items": [
         {
+          "slug": "jakie-uslugi-reklamowac-warsztat-godzina-stanowiska",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029b-sergiej-auto-serwis-hero.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Garage marketing",
+          "title1": "Which garage services should you advertise",
+          "titleIt": "when every lift is busy?",
+          "seoTitle": "Garage advertising. What does each bay hour earn?",
+          "seoDescription": "Compare two workshop services after parts and advertising costs. Calculate the contribution per bay hour and check whether you can fill enough slots.",
+          "imageAlt": "A vehicle lift and tools in a workshop bay",
+          "lede": "You have four hours free on the only available lift. You could book one job worth PLN 1,800 or two worth PLN 800 each. Which service deserves the advertising budget? Three figures will help you decide. What does each job cost to complete, how much does it cost to win and how long does the vehicle occupy the bay?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "What limits the number of jobs you can take?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Look at the last fortnight in your diary. For each enquiry you had to put off, record what the customer was waiting for. If the lift stood empty while a particular technician was fully booked, use that technician’s time in the calculation. Our example assumes the lift is the constraint."
+            },
+            {
+              "type": "paragraph",
+              "p": "Measure from the moment the car takes up the bay until the next car can move in. Count cleaning time and any wait for a delivery that left the vehicle blocking the bay. Add up the time across several similar jobs. One unusually quick turnaround can skew your estimate."
+            },
+            {
+              "type": "heading",
+              "h": "How do you calculate contribution per bay hour?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Choose a consistent basis. All figures in this example exclude VAT. Variable costs include parts, consumables, outsourced work and pay tied to individual jobs. The amount left still has to cover fixed salaries and rent."
+            },
+            {
+              "type": "paragraph",
+              "p": "Service [name] • completed jobs [number] • net sales [PLN] • variable costs [PLN] • cost of acquiring these jobs [PLN] • bay time [minutes]. Contribution per hour = (sales − variable costs − acquisition cost) × 60 / occupied minutes.",
+              "copyLabel": "Copy the calculation template"
+            },
+            {
+              "type": "paragraph",
+              "p": "Divide campaign spend by the number of completed jobs you can trace to the campaign. This gives you an acquisition cost per job. Include the money spent on enquiries that went nowhere. If a single advert covers several services and you cannot split the spend reliably, report the combined result or run the next test separately.",
+              "link": {
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/",
+                "label": "Calculate the cost of a paying customer from Google Ads"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "One large job or two smaller ones?"
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Service A.** Deduct PLN 1,040 in variable costs and PLN 120 in acquisition costs from PLN 1,800. The remaining PLN 640 over four hours works out at PLN 160 per hour.",
+                "**Service B.** Deduct PLN 350 in variable costs and PLN 70 in acquisition costs from PLN 800. That leaves PLN 380 over two hours, or PLN 190 per hour."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Two B appointments contribute PLN 760 towards overheads and profit. That beats one A appointment by PLN 120, provided both cars turn up and each leaves the bay on time.",
+              "bayDemo": true
+            },
+            {
+              "type": "heading",
+              "h": "When should you change the advert?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Five four-hour blocks give you ten slots for service B. Eight completed jobs at PLN 380 leave PLN 3,040. Filling all five blocks with service A would yield PLN 3,200. A ninth B job takes the total to PLN 3,420. The ninth completed job tips the decision, assuming acquisition costs stay at PLN 70 per B job."
+            },
+            {
+              "type": "paragraph",
+              "p": "Before increasing spend, check how often reception fills the second appointment. Advertise the times you can offer and compare the plan with completed jobs at the end of the week. Run the numbers again whenever acquisition costs change.",
+              "link": {
+                "href": "/blog/marketing-serwisu-opon-przed-sezonem/",
+                "label": "Marketing a tyre shop when appointments are scarce"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Once you know which service to promote, look at the words customers actually search for.",
+              "link": {
+                "label": "Review irrelevant Google Ads searches",
+                "href": "/blog/google-ads-warsztat-wykluczajace-slowa-kluczowe/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "parametry-utm-kampanie-ga4",
+          "dateISO": "2026-12-31",
+          "image": "/assets/blog-utm-guide.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Analytics",
+          "title1": "One event, three channels.",
+          "titleIt": "How to tag campaign links for GA4",
+          "seoTitle": "UTM parameters in GA4. How to tag and check campaign links",
+          "seoDescription": "Use the link builder to tag Instagram, Facebook and newsletter traffic. Find your campaign in GA4 and compare channels and buttons in the same email.",
+          "imageAlt": "An envelope, globe and megaphone lead through a UTM tag to one target",
+          "lede": "A dealership in Gdynia invites subscribers to an open day. An Instagram video previews the test drive route. A Facebook post lists the slots still available. All three links point to the same form. How can the team see the whole event in one report and check where visitors came from?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Which UTM values should stay the same?"
+            },
+            {
+              "type": "paragraph",
+              "p": "UTM parameters are short labels in a web address. Before anyone schedules a send, agree on a single **utm_campaign** value for the whole event. In our example it is gdynia_test_drive. Record it in one spreadsheet cell and have everyone publishing links copy it from there."
+            },
+            {
+              "type": "paragraph",
+              "p": "Use **utm_source** to identify the source of the visit, **utm_medium** for the distribution method and **utm_content** to distinguish assets or buttons. GA4 treats values as case sensitive. Switch from newsletter to Newsletter halfway through a mailing and you will see two sources.",
+              "link": {
+                "href": "https://support.google.com/analytics/answer/10917952?hl=en",
+                "label": "Google Analytics guidance on building campaign URLs"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "How do you tag three links to one form?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Use lowercase letters and choose one separator. Here is a sample plan for the open day. Keep each label consistent if you publish the same asset again in the same channel."
+            },
+            {
+              "type": "list",
+              "list": [
+                "All links — utm_campaign=gdynia_test_drive",
+                "Paid Instagram video — utm_source=instagram, utm_medium=paid_social, utm_content=video_01",
+                "Organic Facebook post — utm_source=facebook, utm_medium=social, utm_content=post_01",
+                "Top newsletter button — utm_source=newsletter, utm_medium=email, utm_content=button_01"
+              ],
+              "copyLabel": "Copy tagging plan"
+            },
+            {
+              "type": "paragraph",
+              "p": "Start with the paid video. Replace the sample address in the builder with your booking page. Then create a link for the second button in the newsletter. Use the settings from the last row above and change only button_01 to button_02. Name the assets and leave subscriber names, phone numbers and email addresses out of the link.",
+              "utmDemo": true
+            },
+            {
+              "type": "heading",
+              "h": "What should you check before sending?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Tap both buttons in a test email on your phone. Does the right form open after all the redirects? If the email platform adds its own tags, preview the finished link and check that each parameter appears just once. If you see two campaign names, choose one place to manage tagging."
+            },
+            {
+              "type": "paragraph",
+              "p": "Separately, test whether an accepted submission triggers exactly one event. Leave a required field blank and try again. That attempt should not increase the submission count. Clear your test appointments from the calendar.",
+              "link": {
+                "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/",
+                "label": "How to test a booking form on mobile"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Where can you find the campaign in GA4?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Open the Traffic acquisition report. Set the event dates and choose Session campaign. Find gdynia_test_drive. Add Session source/medium to separate the three channels. If you track successful form submissions as a key event, select it for comparison and show the count alongside sessions.",
+              "link": {
+                "href": "https://support.google.com/analytics/answer/12923437?hl=en",
+                "label": "How to read the Traffic acquisition report"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "To compare the two buttons, use the Session manual ad content dimension in an exploration. Look for button_01 and button_02. If you add an auto-tagged Google Ads campaign, check its campaign name in Google Ads as well. When manual and automatic tagging are both in use, GA4 prioritises the auto-tagged source and medium.",
+              "link": {
+                "href": "https://support.google.com/analytics/answer/11242870?hl=en",
+                "label": "How GA4 handles manual and automatic tags"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Finally, open the dealership calendar. If two people attended together after sending one form, you have one submission and two guests. Agree which figure the team will use in the event recap."
+            },
+            {
+              "type": "paragraph",
+              "p": "After the event, compare form submissions with showroom calls. One driver may have used both.",
+              "link": {
+                "label": "How to avoid counting the same buyer twice",
+                "href": "/blog/jak-przypisac-sprzedaz-do-reklamy-lokalnej/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "posty-dla-warsztatu-z-pytan-kierowcow",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029-autocentrum-elektronowa-work.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Social media",
+          "title1": "What should a garage post?",
+          "titleIt": "Four posts from one customer question.",
+          "seoTitle": "Four social media posts for garages from one customer question",
+          "seoDescription": "Turn a conversation at the service desk into four Facebook and Instagram posts. Copy the captions, plan the visuals and see what changes in booking enquiries.",
+          "imageAlt": "A series of AutoCentrum Elektronowa 18 posts about parts and maintenance",
+          "lede": "“What if it stops knocking when I bring it in?” A service adviser can answer that question in seconds. Write it down. You now have a starting point for four social media posts, each useful at a different stage of booking a car into the garage.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "What should you ask the service adviser?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask them to recall the next line of the conversation. “When did you last hear it?” Find out what drivers usually add when they hand over the keys. Keep only the questions. Leave names, registration numbers and photos of job sheets out of your notes."
+            },
+            {
+              "type": "paragraph",
+              "p": "Follow one driver from the first moment of uncertainty to the appointment. They need to decide whether to call, what to remember, what to write on the form and what to say at the desk. Each decision gives you a separate post. Adapt the examples below to the way your garage handles bookings."
+            },
+            {
+              "type": "heading",
+              "h": "Posts 1 and 2. Before the driver calls"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Post 1. A short video at the desk.** Ask the adviser to read the question from a card and respond in their own words. Give the viewer an opening line in the caption."
+            },
+            {
+              "type": "paragraph",
+              "p": "“What if it stops knocking when I bring it in?” We hear that a lot. You can start the call with something as simple as “Yesterday morning I heard a knock at the back. Today it was quiet.” Tell us what you noticed. We’ll ask a few questions when we book you in.",
+              "copyLabel": "Copy post 1"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Post 2. A carousel to save.** Put “Three questions to answer before you call the garage” on the first slide. Give each question in the caption a slide of its own."
+            },
+            {
+              "type": "paragraph",
+              "p": "Does your car make a strange noise every now and then? When did you last hear it? Where did it seem to come from? How long did it last? Once you’ve parked, jot down what you remember. If you’re unsure which side it came from, it’s fine to say so. Save this post for later.",
+              "copyLabel": "Copy post 2"
+            },
+            {
+              "type": "heading",
+              "h": "Posts 3 and 4. From the form to the front desk"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Post 3. A sample booking enquiry.** Show the description field with a made-up entry. If you take bookings by phone only, record two colleagues acting out the same exchange."
+            },
+            {
+              "type": "paragraph",
+              "p": "What goes in the “Describe the problem” box? Here’s an example. “Since Monday I’ve heard two short knocks from the back of the car on separate mornings, both times as I left the garage. It was quiet in the afternoon.” Swap in your own details. Leave the part names to us.",
+              "copyLabel": "Copy post 3"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Post 4. A photo of the keys.** Clear the counter and place a card beside the keys with one question on it. “What’s changed?”"
+            },
+            {
+              "type": "paragraph",
+              "p": "It’s been a few days since you booked. Has the noise stopped or become more frequent? When you drop off the keys, tell us what’s changed since we spoke. We’ll go through your notes together and add anything new.",
+              "copyLabel": "Copy post 4"
+            },
+            {
+              "type": "heading",
+              "h": "Which post deserves a follow-up?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Before posting, ask reception to review the next ten enquiries about unusual noises. How many mention at least one detail about when the noise occurred? After the series, review another ten using the same rule. It’s a small sample. Record any mentions of a specific post too."
+            },
+            {
+              "type": "paragraph",
+              "p": "If people save the carousel but details are still missing, put the example from post three below the description box. Check that the keyboard leaves it visible on a phone.",
+              "link": {
+                "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/",
+                "label": "Design an online booking form for a garage"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "dlaczego-google-nie-indeksuje-strony-search-console",
+          "dateISO": "2026-12-31",
+          "image": "/assets/blog-index-guide.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "SEO",
+          "title1": "Google knows the URL.",
+          "titleIt": "Why is the article still missing?",
+          "seoTitle": "Why hasn’t Google indexed my page? A Search Console check",
+          "seoDescription": "Inspect one URL in Google Search Console. Read discovery and crawling reports, compare canonical URLs and decide when to request another crawl.",
+          "imageAlt": "A highlighted card with a tick in a website index",
+          "lede": "You publish a guide on Monday. Google reads your sitemap on Tuesday. On Wednesday a customer sends a screenshot of the search results and asks where the article went. Before rewriting the headline, find out what Google knows about that particular URL.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Which URL should you inspect?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Open the article from the blog, wait for any redirects and copy the final address from the browser. Use a clean link without campaign tags. Choose the Search Console property that covers the address and paste it into the inspection field at the top. If the site serves two languages, check each version separately."
+            },
+            {
+              "type": "paragraph",
+              "p": "The first report shows what Google already knows. The live test tries to fetch the page now. The two can differ, particularly if someone removed a staging restriction this morning. Compare the last crawl date with the time of the fix before deciding that it failed.",
+              "link": {
+                "href": "https://support.google.com/webmasters/answer/9012289?hl=en",
+                "label": "How Google interprets the two results"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "How should you respond to an exclusion?"
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Unknown URL.** Start on the homepage and try to reach the article by following ordinary links. Compare the final address with the sitemap entry. A typo in the path can send you to a different report.",
+                "**Discovered.** Google knows the URL and has yet to crawl it. Make a note if it’s one fresh article. If a whole section is stuck, check server availability and the links leading into that section.",
+                "**Crawled.** Google has fetched the page. Look at the crawled content where available. Compare the article with the closest existing guide. The status alone cannot tell you why the page was left out.",
+                "**Duplicate.** Compare the canonical URL declared on the page with Google’s selection. If you intended to offer a variant of the same article, check the preferred version."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "For a redirected URL, inspect the destination first. The old address may quite properly stay out of the index while the article itself appears in search results.",
+              "link": {
+                "href": "https://support.google.com/webmasters/answer/7440203?hl=en",
+                "label": "Google’s page indexing report explained"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "When is it worth requesting indexing?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Suppose a link on a service page still pointed to a draft. You fix the link, check that the public guide loads and confirm that it declares the intended canonical URL. After a successful live test you can request a crawl. Keep the queue confirmation in a separate column from the indexing status."
+            },
+            {
+              "type": "paragraph",
+              "p": "Google limits requests. Repeated submissions for the same URL do not speed up crawling. For a larger release, check the sitemap. Google decides whether to include a page in the index.",
+              "link": {
+                "href": "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl?hl=en",
+                "label": "Google’s guidance on requesting a recrawl"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "A record for your next review"
+            },
+            {
+              "type": "list",
+              "list": [
+                "Page and language [URL] [PL or EN]",
+                "Publication date or most recent change […]",
+                "Index status and last crawl date […]",
+                "Declared and Google-selected canonical URLs […]",
+                "Live test result and action taken […]",
+                "Request confirmation and next review date […]"
+              ],
+              "copyLabel": "Copy review template"
+            },
+            {
+              "type": "paragraph",
+              "p": "Once indexing is confirmed, open the performance report and filter by the canonical page. Look at the queries generating impressions. If the page moved, include the old path in your review.",
+              "link": {
+                "href": "/blog/migracja-strony-mapa-przekierowan-301/",
+                "label": "Check redirects after a website change"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "nieobecnosci-w-warsztacie-lista-rezerwowa-sms",
+          "dateISO": "2026-12-31",
+          "image": "/assets/digital-serwisplus-panel.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Service reception",
+          "title1": "An empty slot at the garage.",
+          "titleIt": "Who could come in sooner?",
+          "seoTitle": "Garage no-shows. A waiting list and two text templates",
+          "seoDescription": "Fill cancelled workshop appointments with a short waiting list. Copy two messages to drivers and work out how many empty hours you actually filled.",
+          "imageAlt": "An overview of workshop activity in the SerwisPlus dashboard",
+          "lede": "It’s Monday afternoon and a slot has opened up for 9 am tomorrow. Four customers would like an earlier appointment. One needs a courtesy car. Another works until midday. The third is waiting for parts due on Thursday. You know who to call now. How long did it take to find out?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "When should a garage send a reminder?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Pick a time when someone at reception can still do something with the reply. Try Monday lunchtime for a Tuesday morning booking. For Monday appointments, test a Friday reminder. Make cancelling as easy for the driver as confirming."
+            },
+            {
+              "type": "paragraph",
+              "p": "[Garage] Reminder for your appointment on [date] at [time], [address]. Reply YES, CHANGE or CANCEL. If you ask to change your booking, we’ll call by [time] today.",
+              "copyLabel": "Copy the appointment reminder"
+            },
+            {
+              "type": "paragraph",
+              "p": "Reply to a test message from your own phone first. See where the reply lands and who can read it. If your number only sends texts, give the customer a number to call instead. **Keep the booking if you get no reply.** If the driver asks to change the date, agree when to release the original slot.",
+              "link": {
+                "href": "/blog/rezerwacja-online-na-stronie-serwisu-samochodowego/",
+                "label": "How to distinguish a booking request from a confirmed appointment"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "What belongs on a garage waiting list?"
+            },
+            {
+              "type": "paragraph",
+              "p": "When the next available date is a long way off, ask whether the driver would like to hear about earlier openings. Keep their existing booking. Add four details to the same record so you can match them to a gap in the diary."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Availability.** Which days and times work? Can the driver leave the car all day?",
+                "**Notice.** Could they get there within an hour or would they need a call the day before?",
+                "**Workshop capacity.** How many minutes will the job take? Are the parts, bay and technician available?",
+                "**Conditions.** Is a courtesy car essential? When should you stop offering earlier dates?"
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "How do you offer one slot to several drivers?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Start with the eligible driver who has been waiting longest. Put the adviser’s name and the time the hold expires in the diary. Wait for a refusal or the deadline before approaching the next driver."
+            },
+            {
+              "type": "paragraph",
+              "p": "[Garage] We can see you sooner on [date] at [time]. We’ll hold this slot until [deadline]. Reply YES to move your booking. Otherwise your appointment on [original date and time] stands.",
+              "copyLabel": "Copy the earlier appointment offer"
+            },
+            {
+              "type": "paragraph",
+              "p": "Move the booking when the customer accepts and send the new date in writing. Check late replies by hand. Anyone answering a return call should be able to see whether the earlier slot is still available.",
+              "link": {
+                "href": "/blog/nieodebrane-telefony-warsztat-samochodowy/",
+                "label": "Handing a callback to another adviser"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "How much time did you recover?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Take a sample week with 40 original bookings. Three drivers cancelled in advance and two failed to turn up. Those two no-shows account for 5% of the original bookings. Count the hours released by advance cancellations separately."
+            },
+            {
+              "type": "paragraph",
+              "p": "Suppose those cancellations freed up six hours and drivers on the waiting list came in for four hours of work. You filled two thirds of the time released. Now look at next week. If moving those bookings left four hours empty, you gained extra time to sell them. Count additional jobs once the work is done."
+            },
+            {
+              "type": "paragraph",
+              "p": "When agreeing a drop-off time, tell the driver when to expect a progress update.",
+              "link": {
+                "label": "Repair updates and vehicle collection",
+                "href": "/blog/status-naprawy-i-odbior-auta-z-warsztatu/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "google-ads-warsztat-wykluczajace-slowa-kluczowe",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029d-sergiej-auto-serwis-hero.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Google Ads",
+          "title1": "Your garage advertises air con.",
+          "titleIt": "Why are homeowners calling?",
+          "seoTitle": "Negative keywords in Google Ads for repair garages",
+          "seoDescription": "Work through a car air conditioning campaign, review actual search terms and test negative keywords against enquiries you still want your garage to receive.",
+          "imageAlt": "The entrance to the Sergiej Auto Serwis workshop",
+          "lede": "“Will I need permission from the building manager?” If your garage gets that question after advertising air conditioning, check your search terms. Before you rule out the word “home”, consider a driver searching for “car air con service with collection from home”. That could be a booking.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "How do you find the words people actually typed?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Open the Search campaign for car air conditioning. In the Search terms report, select the last four full weeks. Add the Keyword column and display clicks, cost and conversions alongside it. Sort by cost, highest first. Take the ten most expensive rows to the service desk for a first review."
+            },
+            {
+              "type": "paragraph",
+              "p": "The Keyword column tells you which of your campaign keywords triggered the ad. The search term is the actual query. Google omits some low-volume searches, so the costs in the rows you can see may add up to less than the campaign spend.",
+              "link": {
+                "href": "https://support.google.com/google-ads/answer/2472708?hl=en",
+                "label": "How to read the Google Ads search terms report"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "What if an irrelevant query has conversions?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Imagine a garage that services cars and vans and offers vehicle collection. The following figures are illustrative. In this example, a tap on the phone number counts as a conversion."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**“Air conditioning installation in a flat”** cost PLN 86 and generated two phone taps. The garage never fits units in buildings. Put the full query on the proposed exclusion list.",
+                "**“Car air con service at home”** cost PLN 52. Ask the team whether callers expect a mobile repair. Explain in the ad that a driver collects the car and the work takes place at the garage.",
+                "**“Van air con price”** cost PLN 38 without an enquiry. Check which vans fit in the workshop. If the team can take them, say so next to the booking form."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "How much of the query should you exclude?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Start with this campaign alone. An exact match negative such as **[air conditioning installation in a flat]** blocks the words in that order with nothing added. A search with “Gdańsk” at the end could still trigger an ad. If you see the same pattern with different place names, consider the negative phrase \"in a flat\"."
+            },
+            {
+              "type": "paragraph",
+              "p": "A broad match negative can block searches that contain all its words in any order. Check plurals separately, as negative keywords do not cover every close variant. Review “in flats” on its own merits. Excluding “home” alone would also catch the vehicle collection enquiry in the opening example.",
+              "link": {
+                "href": "https://support.google.com/google-ads/answer/2453972?hl=en",
+                "label": "How negative keyword match types work in Search"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "What should you check before saving?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask a service adviser for three searches you want to keep. Read each against the proposed rule. Narrow the exclusion if it would block even one. Keep a record so a colleague can revisit the decision when the garage expands its services."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Campaign and date of change — […]",
+                "Out-of-scope query and reason — […]",
+                "Negative keyword, match type and scope — […]",
+                "Three valuable searches to protect — […]",
+                "Review date and owner — […]"
+              ],
+              "copyLabel": "Copy the exclusion worksheet"
+            },
+            {
+              "type": "paragraph",
+              "p": "After a week, compare days with similar reception cover. Count domestic air conditioning calls and confirmed garage bookings. If both fell, check the weather, appointment availability and campaign spend before drawing conclusions.",
+              "link": {
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/",
+                "label": "How to calculate the cost of a paying customer"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "zdjecia-czesci-samochodowych-do-sklepu",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029d-ar-serwis-hero.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Product photography",
+          "title1": "Two window switches look alike.",
+          "titleIt": "How can a shopper tell them apart?",
+          "seoTitle": "Car parts photography for online shops. A shot list by SKU",
+          "seoDescription": "Photograph similar car parts so shoppers can compare sockets and clips. Use a five-shot plan, name files by SKU and test the gallery on a phone.",
+          "imageAlt": "A magnified automotive circuit board at AR Serwis",
+          "lede": "A customer asks for a photo of the underside. Your product page already has six shots of the window switch, all taken from different angles. None shows the inside of the socket. Before booking another shoot, ask your sales team which view customers keep asking for.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Which parts should you bring to the studio together?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Pick two items that people often mix up. Ask the person who handles returns to show you how they tell them apart. Watch them pick up a part. Which side do they turn towards themselves? Where does their thumb land? A short clip of that demonstration makes an excellent brief for the photographer."
+            },
+            {
+              "type": "paragraph",
+              "p": "In this example, both switches have the same button and surround. Turn them over and you can see a groove on the left of socket A and on the right of socket B, **with the latch at the top**. That last detail makes the comparison possible."
+            },
+            {
+              "type": "heading",
+              "h": "Five shots for each variant"
+            },
+            {
+              "type": "list",
+              "list": [
+                "**01. Full view.** Show the switch as a driver would see it in the car. Leave the same amount of space around each part.",
+                "**02. Socket.** Point the camera straight into the opening, with the latch at the top. On a larger screen, check whether you can see the edge of the groove in the shadows.",
+                "**03. Side view.** Show the mounting tab in profile. Mark the front edge of the surround on the table with tape so you can repeat the setup.",
+                "**04. Markings.** Get a legible close-up of the code on the housing. Check it against the information your catalogue manager supplied.",
+                "**05. Contents.** Lay out everything that will actually arrive in the parcel in a single frame."
+              ],
+              "copyLabel": "Copy the five-shot plan"
+            },
+            {
+              "type": "paragraph",
+              "p": "Put the socket close-up second in the gallery. Give readers a reference point in the caption. “Latch at the top, groove on the right” is easy to check on a small screen. Keep the part number and vehicle compatibility details close by. A visual match alone cannot confirm fitment."
+            },
+            {
+              "type": "heading",
+              "h": "Keep the files with the right part"
+            },
+            {
+              "type": "paragraph",
+              "p": "Make one folder per stock keeping unit, or SKU. Take a reference shot of the item with its stock code written on a card. Keep that image in your archive. Once you have taken the five product photos, return the part to its own box before opening the next one."
+            },
+            {
+              "type": "paragraph",
+              "p": "Suppose your stock codes are SW-41-A and SW-41-B. Files called **SW-41-A_02_socket.webp** and **SW-41-B_02_socket.webp** make it easy to compare the same view side by side. Check that the editor has not flipped either image horizontally. Here that would reverse the only visible distinction."
+            },
+            {
+              "type": "heading",
+              "h": "Run the final test in the shop"
+            },
+            {
+              "type": "paragraph",
+              "p": "Open product A on a phone, swipe to the second photo and select variant B. What stays on screen? If the price updates but the socket still belongs to A, send the shop team both codes, the product URL and a recording of the switch."
+            },
+            {
+              "type": "paragraph",
+              "p": "Once fixed, hand a colleague a print of B with the code covered. Ask them to find the matching view online. When they can do that without help, apply your shot list to the rest of the range. Check which photo appears in the ad too.",
+              "link": {
+                "href": "/blog/reklama-czesci-samochodowych-google-shopping/",
+                "label": "Prepare a car parts listing for Google Shopping"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "oferta-serwisu-floty-aut-dostawczych",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-ddp-supply-stocznia-flota.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "B2B sales",
+          "title1": "How do you win fleet maintenance work?",
+          "titleIt": "Start with two vans.",
+          "seoTitle": "How to write a van fleet maintenance proposal",
+          "seoDescription": "Pitch your garage to a local van operator with a two-vehicle trial. Copy a pilot plan and learn to track downtime, handovers and collection times.",
+          "imageAlt": "DDP Supply vans at a shipyard quay",
+          "lede": "“What would it cost to service twelve vans?” Before reaching for a price list, ask when the first van has to be back on the road. If a second shift takes over at 2 pm, a 3 pm collection could rule your garage out. How can your proposal show that you understand the operator’s day?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Walk through a working day with the dispatcher"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask about the last workshop visit that disrupted a delivery route. When did the driver hand over the keys? Who took the call about extra work? When was the vehicle ready and when did it leave? Put those four events on a single sheet. The gap between completion and collection can be longer than the job itself."
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask how the vans differ. Which have specialist bodies that a standard hire van cannot replace? What are their dimensions? Can someone collect two at once? Limit the proposal to vehicles your workshop can accommodate and service within the agreed window."
+            },
+            {
+              "type": "heading",
+              "h": "What belongs on the first page of the proposal?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Describe one appointment from arrival to handover. Attach a quote for the agreed work, itemise parts and labour, state your assumptions and give the quote an expiry date. Specify who can approve additional costs and how you will explain any change to the collection time.",
+              "link": {
+                "href": "/blog/kosztorys-naprawy-warsztat-akceptacja-klienta/",
+                "label": "How to present a revised estimate and collection time"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Adapt the sample below after the conversation. Pencil in the appointments and check that your team can meet the timings on both days before sending it."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Purpose.** Two vans on separate days. We will check whether both vehicles can return to the second shift without changing delivery routes.",
+                "**Vehicles and scope.** [Fleet numbers], [work for each van], [price per vehicle], [items quoted separately].",
+                "**Schedule for each van.** Drop-off [date and time], first update [time], ready for collection [time], next route [time].",
+                "**Decisions.** Operator [contact and deputy]. Garage [adviser and number]. If the adviser has no reply by [time], they will call the deputy.",
+                "**Review.** After both visits we will share planned and actual times, agreed charges, reasons for any differences and our proposed next step."
+              ],
+              "copyLabel": "Copy the fleet trial plan"
+            },
+            {
+              "type": "heading",
+              "h": "How should you measure downtime?"
+            },
+            {
+              "type": "paragraph",
+              "p": "In this example, a van arrived at 8 am. The workshop promised it would be ready at 12.30 pm and confirmed completion at 12.20 pm. The driver picked up the keys at 1.10 pm. The workshop met its deadline, yet the van spent five hours and ten minutes on site, including 50 minutes after the work was finished."
+            },
+            {
+              "type": "paragraph",
+              "p": "For the second visit, send an earlier update with an estimated finish time. Ask the dispatcher whether it helped plan the driver’s return. Two visits can reveal gaps in communication. Wait for more jobs before drawing conclusions about the whole fleet."
+            },
+            {
+              "type": "heading",
+              "h": "What should a garage put on its website?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Share a blank report, list the vehicle types you handle and give a direct contact for arranging a trial. Ask for the fleet size, dispatch location and available service windows on the enquiry form. That gives the dispatcher something useful to take to the owner before they discuss a budget.",
+              "link": {
+                "href": "/blog/strategia-social-media-dla-firm-b2b/",
+                "label": "Turning staff expertise into useful material for B2B buyers"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "wyszukiwarka-czesci-samochodowych-brak-wynikow",
+          "dateISO": "2026-12-31",
+          "image": "/assets/blog-search-guide.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "E-commerce",
+          "title1": "The part is in stock.",
+          "titleIt": "Why does the search return nothing?",
+          "seoTitle": "Car parts search. How to fix zero-result queries",
+          "seoDescription": "Run five searches in your parts catalogue. Check leading zeros, hyphens and left or right variants. Help shoppers recover from an empty result.",
+          "imageAlt": "A magnifying glass over a gear and the sample part number 007-41",
+          "lede": "The parts adviser finds a window switch in seconds. A customer types the number from the same box into your online shop and gets an empty page. Before adding another filter, put the box beside the keyboard and write down exactly what each person types.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "One part number, three ways to enter it"
+            },
+            {
+              "type": "paragraph",
+              "p": "Imagine a fictional catalogue. Brand A uses **007-41**, a distributor lists 00741 and the customer types 007 41. Brand B happens to sell a different item under 741. Stripping every leading zero would fill the empty screen at the expense of accuracy."
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask your catalogue manager which characters matter to each manufacturer. Keep the original part number for display. Store approved search variants separately. Where normalising two codes produces a collision, show the manufacturer and a distinguishing feature for each result so the buyer can choose."
+            },
+            {
+              "type": "heading",
+              "h": "Five checks before the change goes live"
+            },
+            {
+              "type": "paragraph",
+              "p": "Assume brand A has confirmed that all three spellings refer to the same part. Build a small test catalogue with left and right switches. Ask someone outside the project team to run these searches on a phone."
+            },
+            {
+              "type": "list",
+              "list": [
+                "007-41 → exact brand A part number comes first.",
+                "00741 and 007 41 → same brand A item with its original number on the product page.",
+                "741 → a distinct brand B product. Keep the entries separate.",
+                "Left window switch → the side is visible without opening a photo.",
+                "007-49 → no confirmed match, with a way to correct the number or send an enquiry."
+              ],
+              "copyLabel": "Copy search tests"
+            },
+            {
+              "type": "paragraph",
+              "p": "Repeat the last test with the right-hand filter on. Then enter the correct code for the left-hand switch. If the filter hides the only result, let the buyer clear that filter in one tap while keeping the part number in the box.",
+              "link": {
+                "href": "/blog/zdjecia-czesci-samochodowych-do-sklepu/",
+                "label": "How to photograph similar parts for a catalogue"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "What should the empty page say?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Here is some sample copy. “We couldn’t find part number 007-49. Check the last two digits or send us a picture of the label. We’ve filled in the number for you.” Use the final sentence only if the enquiry form actually carries the search term across."
+            },
+            {
+              "type": "paragraph",
+              "p": "Show a different message when a valid item is temporarily out of stock. Keep the description and original part number visible. Similar codes do not establish vehicle compatibility, so check proposed alternatives against the catalogue separately."
+            },
+            {
+              "type": "heading",
+              "h": "Did the change help shoppers?"
+            },
+            {
+              "type": "paragraph",
+              "p": "In an illustrative week, 60 of 300 searches produced no results. The following week it was 48 of 320. The zero-result rate fell from 20% to 15%, a drop of five percentage points. Check how often people opened the intended item and how many immediately went back to revise their search."
+            },
+            {
+              "type": "paragraph",
+              "p": "If more shoppers click the first result and support starts getting more wrong-variant enquiries, revisit the number collision test. A broader match can hide the original issue.",
+              "link": {
+                "href": "/blog/import-cen-z-csv-panel-administracyjny/",
+                "label": "How to check data before updating a catalogue"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "test-ab-kreacji-meta-ads-jazdy-probne",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029-grupa-janisz-hero.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Meta Ads",
+          "title1": "Which photo gets drivers to the showroom?",
+          "titleIt": "A Meta Ads creative test",
+          "seoTitle": "Meta Ads A/B tests for dealerships. Clicks and test drives",
+          "seoDescription": "Compare two dealership ads on equal budgets. Calculate link CTR, cost per completed test drive and the effect of outstanding appointments on the result.",
+          "imageAlt": "A Dongfeng vehicle outside the Grupa Janisz showroom",
+          "lede": "One photograph shows an estate car on a coastal road. The other shows someone loading a folded pushchair into the boot of the same car. The first gets more clicks. Which photo should a dealership keep when it has eight test drive slots to fill on Saturday?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "What exactly is the dealership testing?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Write down one prediction. “People who see the pushchair fit in the boot will be more likely to come and try their own.” Keep the model, trim and invitation identical. Use the same button, booking form and appointment calendar. Change only the image."
+            },
+            {
+              "type": "paragraph",
+              "p": "Use an A/B test in Meta Ads to randomly divide the audience into groups that do not overlap. Two ordinary ads running at the same time may reach the same people and receive uneven shares of the budget. Preview both versions, too. Fix any crop that cuts the pushchair out of the picture.",
+              "link": {
+                "href": "https://www.facebook.com/business/measurement/ab-testing",
+                "label": "How Meta splits audiences in an A/B test"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "How do you trace a booking back to a photo?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Submit a test enquiry from each version. Check that the booking record identifies the photo. Ask an adviser to reschedule one appointment. The ad reference should stay with the booking, even after it moves to the following week."
+            },
+            {
+              "type": "paragraph",
+              "p": "Count one completed drive per booking, even when two people take turns at the wheel. If a customer books the same slot online and by phone, merge the records. Keep drives with an unknown source in a separate category."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Test question — Does the pushchair photo lower the cost per completed drive?",
+                "Version A — coastal road. Version B — boot.",
+                "Budget per version — […]. Campaign dates — […].",
+                "Time allowed to complete a drive after booking — […] days.",
+                "Results — impressions, link clicks, bookings, completed drives, pending appointments.",
+                "Issues — car unavailable, diary full, source unknown."
+              ],
+              "copyLabel": "Copy the dealership test plan"
+            },
+            {
+              "type": "heading",
+              "h": "How can a lower CTR mean a cheaper test drive?"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Worked example.** The dealership tracks appointments over several weeks. Each ad spends PLN 1,500 and receives 30,000 impressions. Divide link clicks by impressions and multiply by 100 to get the link click-through rate as a percentage."
+            },
+            {
+              "type": "list",
+              "list": [
+                "**Road.** 600 link clicks give a CTR of 2%. Of 20 bookings, 10 resulted in drives at PLN 150 each.",
+                "**Boot.** 360 clicks give a CTR of 1.2%. Of 18 bookings, 15 resulted in drives at PLN 100 each."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "Look at where the lead changes hands. The road photo brings in bookings at PLN 75 each against PLN 83.33 for the boot. By the time the keys change hands, the boot is ahead. Check the cancellation log to see what happened in between.",
+              "link": {
+                "href": "/blog/meta-ads-jak-poprawic-jakosc-leadow/",
+                "label": "What to check in a follow-up call after an enquiry"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "What should you do before next Saturday?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Suppose five people who clicked ad A are still waiting because the demonstrator went in for repairs. If all five drive within the agreed window, both versions will average PLN 100 per drive. Mark the report as provisional and allow the same follow-up period for every booking."
+            },
+            {
+              "type": "paragraph",
+              "p": "With so few drives, it is hard to isolate the effect of the image. If the boot still leads once the window closes, repeat the test with comparable vehicle availability. Record how many visitors actually bring a pushchair. That observation may give you your next photo idea.",
+              "link": {
+                "href": "/blog/fotografia-motoryzacyjna-sesja-samochodu-na-sprzedaz/",
+                "label": "How to prepare a car and plan a shoot"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "When both ads lead to the same form, give each creative its own content tag.",
+              "link": {
+                "label": "Build a tagged link",
+                "href": "/blog/parametry-utm-kampanie-ga4/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "status-naprawy-i-odbior-auta-z-warsztatu",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029d-ded-serwis-hero.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Customer service",
+          "title1": "“Is my car ready yet?”",
+          "titleIt": "How to get ahead of that call",
+          "seoTitle": "Car repair updates and collection texts for garages",
+          "seoDescription": "Agree when to update the driver, handle a delay and make collection easier. Three ready-to-use messages for service advisers at independent garages.",
+          "imageAlt": "Bodywork in progress at DED Serwis",
+          "lede": "A customer has until 1 pm to decide whether to drive home from work or arrange a lift. The service adviser promised to ring when the car was ready. At 12.45 pm the customer calls. Both sides have kept to the agreement, yet one important detail was missing.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Ask about the driver’s plans at drop-off"
+            },
+            {
+              "type": "paragraph",
+              "p": "“When do you need to hear from us so you can plan your journey home?” Record the answer alongside the expected collection time. If the driver needs an update before 1 pm and you expect to finish at 4 pm, put a separate reminder in the reception diary for 12.30 pm."
+            },
+            {
+              "type": "paragraph",
+              "p": "Agree how to get in touch and assign the update to a named adviser. Before a break or shift change, check which customers are due a call. A colleague taking over should be able to see the last promise made to each driver."
+            },
+            {
+              "type": "heading",
+              "h": "What can you say while work is still in progress?"
+            },
+            {
+              "type": "paragraph",
+              "p": "At the agreed time, the customer needs to know whether to arrange transport. If you have an estimated finish time, make it clear that a confirmation will follow. The three sample messages below cover different stages of one visit."
+            },
+            {
+              "type": "paragraph",
+              "p": "[Garage] Work is on schedule. We expect your car to be ready around 4 pm. We’ll update you by 3.30 pm. Please wait for us to confirm it’s ready before setting off.",
+              "copyLabel": "Copy the progress update"
+            },
+            {
+              "type": "paragraph",
+              "p": "If you cannot give a reliable finish time yet, say so. Commit to something you can control, such as the time of your next call. If a change affects the driver’s immediate plans, ring to make sure they know."
+            },
+            {
+              "type": "heading",
+              "h": "How can you explain a delay when the new time is uncertain?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Suppose the supplier calls at 2.10 pm to move a delivery back. You already know you will miss the 4 pm collection. Contact the driver straight away, even if you promised the next update for 3.30 pm."
+            },
+            {
+              "type": "paragraph",
+              "p": "[Garage] Sorry, we’re waiting for a part and your car won’t be ready by 4 pm. Please arrange alternative transport. I’ll call by 3 pm with a delivery update and collection options. [Name and number]",
+              "copyLabel": "Copy the delay message"
+            },
+            {
+              "type": "paragraph",
+              "p": "Call at 3 pm even if the delivery is still on its way. If the cost has changed, discuss the extra work separately and record the driver’s decision. A reply of “OK” to the delay message only acknowledges the change of plan.",
+              "link": {
+                "href": "/blog/kosztorys-naprawy-warsztat-akceptacja-klienta/",
+                "label": "Agreeing a change to the work and the price"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "What belongs in the collection text?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Once the car, paperwork and keys are ready, check the amount due, payment options and reception hours for that particular day. If the workshop and office have different entrances, add directions.",
+              "link": {
+                "href": "/blog/panel-warsztatu-zmiana-godzin-otwarcia/",
+                "label": "Updating garage opening hours in the admin panel"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "[Garage] Your car is ready. Please collect it by [time] today from our office at [address and entrance]. Total due including VAT is PLN [amount]. We accept [payment methods]. If you can’t make it today, please call [number].",
+              "copyLabel": "Copy the collection text"
+            },
+            {
+              "type": "paragraph",
+              "p": "For a week, record who initiated the first conversation about collection and when. Divide the number of visits where the driver chased an update by the total number of completed visits. If calls cluster just before lunch, try bringing the first update forward and measure again."
+            },
+            {
+              "type": "paragraph",
+              "p": "If another shift depends on collection time, agree a single way of updating the fleet manager across all vehicles.",
+              "link": {
+                "label": "What to include in a fleet proposal",
+                "href": "/blog/oferta-serwisu-floty-aut-dostawczych/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "import-cen-z-csv-panel-administracyjny",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029b-pulsegt-detail.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Custom software",
+          "title1": "A new supplier price list.",
+          "titleIt": "What will one import change?",
+          "seoTitle": "CSV price imports. Design a useful admin preview",
+          "seoDescription": "Try five rows of sample CSV data. Spot conflicting prices, missing values and lost leading zeros before an update reaches your online shop.",
+          "imageAlt": "Three PulseGT product variants with distinct packaging",
+          "lede": "A supplier file lists two different prices for the same filter. One is near the top and the other is five thousand rows down. Which will your shop publish? If it depends on the order of the rows, your next import needs a preview screen.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "What should you ask the person who updates prices every Friday?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Ask them to show you the last change they made by hand. One supplier may quote per item, another per set, and a third may leave a cell blank while waiting for stock. Record the rules for each supplier. Show currency, unit, tax basis and destination catalogue on the file selection screen."
+            },
+            {
+              "type": "paragraph",
+              "p": "For this exercise we are updating net prices per item in PLN in a single catalogue. The SKU field is a product identifier stored as text. The codes 0017 and 17 could refer to different items. If using a spreadsheet, set that column to text when importing the data."
+            },
+            {
+              "type": "heading",
+              "h": "A five-row acceptance test"
+            },
+            {
+              "type": "paragraph",
+              "p": "This fictional file uses commas between fields and a decimal point in prices. The test shop currently sells item 0017 for PLN 80 and A8 for PLN 50. Both B2 and C3 already have prices. Copy the sample into an empty text file and save it as test.csv."
+            },
+            {
+              "type": "list",
+              "list": [
+                "sku,net_pln",
+                "0017,88.00",
+                "A8,50.00",
+                "B2,37.00",
+                "B2,39.00",
+                "C3,"
+              ],
+              "copyLabel": "Copy CSV data"
+            },
+            {
+              "type": "paragraph",
+              "p": "The preview should report **one change, one unchanged item and three rows to review**. Two rows refer to B2. The third is a missing price for C3. If the screen only counts affected products, the operator will see two errors and start looking for the missing row. Display both counts."
+            },
+            {
+              "type": "heading",
+              "h": "What should the confirmation button say?"
+            },
+            {
+              "type": "paragraph",
+              "p": "For this business, any unresolved error stops the entire import. The preview shows 0017 at PLN 80, its proposed price of PLN 88 and a 10% increase. Publishing stays disabled until the remaining entries are resolved."
+            },
+            {
+              "type": "paragraph",
+              "p": "The supplier confirms PLN 39 for B2. The operator removes the conflicting PLN 37 row and leaves C3 out of the file. In this example an omitted row keeps its existing price. If B2 was previously PLN 36, the button after revalidation can now read “Update prices for 2 products”."
+            },
+            {
+              "type": "heading",
+              "h": "Give your developer three more tests"
+            },
+            {
+              "type": "list",
+              "list": [
+                "Load the corrected file again after publishing. The panel should detect zero changes.",
+                "Edit one price manually after the preview has been generated. On confirmation, the system should flag the conflict and ask for a fresh comparison.",
+                "Undo the trial import. What happens to an item someone edited afterwards? Restoring the entire old table could erase their work."
+              ]
+            },
+            {
+              "type": "paragraph",
+              "p": "At handover, ask a member of staff to find the previous price of item 0017 and the date it changed. This short task shows whether they can answer a customer’s question without a developer on the phone.",
+              "link": {
+                "href": "/blog/wlasny-panel-administracyjny-czy-wordpress/",
+                "label": "How to evaluate an admin panel using everyday tasks"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "film-przed-i-po-auto-detailing",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-grupa-janisz-dongfeng-auto.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Video production",
+          "title1": "Car detailing before and after.",
+          "titleIt": "Did the light move?",
+          "seoTitle": "How to film a before and after car detailing video",
+          "seoDescription": "Match reflections, camera position and exposure for a fair comparison of paintwork. Use a 20-second shot list and a quick overlay check in the edit.",
+          "imageAlt": "Light reflected on the dark paint of a Dongfeng MAGE",
+          "lede": "In the first shot, a strip of light runs across the door handle. In the second it sits half a metre lower on an unmarked patch of paint. The finish looks great. But what happened to the scratch beside the handle? Your ability to answer that question depends on a few notes taken before the work begins.",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Pick a spot the viewer can find again"
+            },
+            {
+              "type": "paragraph",
+              "p": "If the video shows paint correction, start with a clean, dry car. Choose a small area with a distinctive landmark such as the crease just below the door handle. Film the whole side of the car as well, so viewers can see where the close-up belongs."
+            },
+            {
+              "type": "paragraph",
+              "p": "Watch the bright line reflected in the door on your phone screen. Move the lamp until you can see the surface around the spot you picked. If it disappears into a solid white patch, adjust the light and exposure before recording the first clip."
+            },
+            {
+              "type": "heading",
+              "h": "How do you match the shot hours later?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Use tape on the floor to mark the tripod feet, lamp stand and wheel positions. Write down the height of the lens and lamp, along with the angle of the lamp. Ask a colleague to photograph the whole setup. Make a note of which studio lights were on and whether the workshop door was shut."
+            },
+            {
+              "type": "paragraph",
+              "p": "Use the same lens throughout. If your camera app allows it, lock focus, white balance and exposure and record the settings. Before filming the finished panel, pause the first clip and compare it with the live preview. **Line up the door edge and handle first, then the reflection.** If the handle lines up but the strip of light has shifted, check the lamp position."
+            },
+            {
+              "type": "heading",
+              "h": "A sample 20-second reel"
+            },
+            {
+              "type": "list",
+              "list": [
+                "**0–3 seconds.** Show the side of the car. Add the caption “Front left door, below the handle”.",
+                "**3–7 seconds.** Hold a static close-up labelled “After washing, before correction”. Include the spot and part of the handle.",
+                "**7–11 seconds.** Cut straight to the matching shot labelled “After correction”. Keep the scale and viewing time the same.",
+                "**11–16 seconds.** Replay both clips for 2.5 seconds each. Add a small arrow pointing to the same spot in each shot.",
+                "**16–20 seconds.** Return to the wider view. Name the work completed and show where to book an assessment."
+              ],
+              "copyLabel": "Copy the 20-second shot list"
+            },
+            {
+              "type": "heading",
+              "h": "Check the edit before it goes live"
+            },
+            {
+              "type": "paragraph",
+              "p": "Stack the two close-ups in your editor and set the top clip to 50% opacity. A double handle means the framing is off. Two bright lines and a single handle are a reason to check the reflection. Remove the overlay after the check. Apply the same colour and contrast settings to both clips in the final cut."
+            },
+            {
+              "type": "paragraph",
+              "p": "If the conditions have changed too much, use the footage for a walkaround of the finished car. Next time, compare the two clips in the studio while you still have the car.",
+              "link": {
+                "href": "/blog/produkcja-wideo-reklamowego-rolki-i-kampanie/",
+                "label": "Plan several video edits from a single shoot"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Mute the film and show it to someone outside the crew. Ask which panel they saw and what changed beside the handle. If they can point out the spot after one viewing, you have a useful clip for your service page."
+            }
+          ]
+        },
+        {
+          "slug": "migracja-strony-mapa-przekierowan-301",
+          "dateISO": "2026-12-31",
+          "image": "/assets/blog-migrate-guide.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Web design",
+          "title1": "New site, old links.",
+          "titleIt": "What happens to the QR code?",
+          "seoTitle": "Website migration SEO. Build and test a 301 redirect map",
+          "seoDescription": "Map old pages, PDFs and booking links to a new website. Use this garage example to test redirects, track bookings and catch mistakes before launch.",
+          "imageAlt": "A 301 redirect arrow connecting two browser windows",
+          "lede": "There is a booking QR code on a card at reception. An owners’ forum still links to the directions your garage posted five years ago. Everyone testing the new website is clicking through its new menu. Who checks where that old card takes a driver?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Start with links your customers already have"
+            },
+            {
+              "type": "paragraph",
+              "p": "If the design changes and the service stays the same, consider keeping its URL. The existing link can continue to serve its purpose. Wherever addresses need to change, give each old URL a destination or a clear reason to retire it."
+            },
+            {
+              "type": "paragraph",
+              "p": "Combine a CMS export, existing sitemaps and landing pages from analytics. Add links from ads, email signatures, your Google Business Profile and printed materials. Ask reception which instructions they last sent to customers. The list often reveals a PDF that nobody thought to include in the new navigation."
+            },
+            {
+              "type": "heading",
+              "h": "How do you match old URLs to new ones?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Try these four fictional garage paths. For each one, describe what the driver came to do. Put the expected server response in the final column."
+            },
+            {
+              "type": "list",
+              "list": [
+                "/contact/ → /contact/ · directions to the workshop · 200 at the same address",
+                "/book-a-visit/ → /booking/ · choose a slot · 301 followed by 200",
+                "/directions.pdf → /contact/entrance.pdf · download a map · 301 followed by 200",
+                "/spring-event-2021/ · retired offer with no equivalent · 404 or 410"
+              ],
+              "copyLabel": "Copy example map"
+            },
+            {
+              "type": "paragraph",
+              "p": "Use a permanent redirect such as a 301 when a page moves for good. Point directly to the final destination. Combining two old pages makes sense if their replacement covers both services. Sending every retired link to the homepage makes the customer start over. Google may treat that response as a soft 404.",
+              "link": {
+                "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=en",
+                "label": "Google’s guide to site moves with URL changes"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Run an acceptance test on a phone"
+            },
+            {
+              "type": "paragraph",
+              "p": "Scan the code on a real card. Does the booking form open with the correct branch selected? A successful 200 response will tell you very little if the link used to select a branch and the form now defaults to a different town. Complete a trial booking in an agreed test environment."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Ask your developer for a report covering the entire list. Compare the first response, final URL, number of redirects and final status.",
+                "Open one result of each kind. Check that the PDF downloads and an English link still leads to an English page.",
+                "Check that menus, sitemap entries and canonical links use the final URLs. Remove staging restrictions from pages intended for public search."
+              ]
+            },
+            {
+              "type": "heading",
+              "h": "Which figures should you watch after launch?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Combine visits to the old and new addresses for each service and track completed bookings. Record when your ads switched over. Traffic to a retired address should fall. If visits to both addresses combined decline, recheck the redirect report and inspect the new URL.",
+              "link": {
+                "href": "/blog/dlaczego-google-nie-indeksuje-strony-search-console/",
+                "label": "How to read a Search Console inspection"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Google generally recommends keeping redirects in place for at least a year. A QR code on a thousand printed cards may last longer. Include it in the checklist for your next redesign."
+            }
+          ]
+        },
+        {
+          "slug": "jak-przypisac-sprzedaz-do-reklamy-lokalnej",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029-grupa-janisz-work.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Local marketing",
+          "title1": "One form, one call, one sale.",
+          "titleIt": "Which ad gets the credit?",
+          "seoTitle": "Local ad attribution. How to count each sale once",
+          "seoDescription": "Connect a phone call, an enquiry form and a shop visit to one job. Copy a sample log and learn how to give each sale one source in a local advertising report.",
+          "imageAlt": "Examples of automotive campaign creative for Grupa Janisz",
+          "lede": "On Monday a driver clicks an Instagram ad and asks about window tinting. On Tuesday the same driver finds the business through a paid search ad and calls to book. Payment follows at collection on Friday. Both marketing teams claim the sale in their reports. Which one gets the credit?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "What question should the report answer?"
+            },
+            {
+              "type": "paragraph",
+              "p": "If you want to know where new enquiries come from, give the order value to the source of the **first documented enquiry about that job**. In our example, that is Instagram. Record Google Ads as the channel that helped secure the booking. Keep a second column for other questions, such as which channel the customer used immediately before booking."
+            },
+            {
+              "type": "paragraph",
+              "p": "This is a reporting rule your team can adopt. Analytics tools may split credit for an event across several interactions. When comparing your records with GA4, check which attribution model applies to the report you are reading.",
+              "link": {
+                "href": "https://support.google.com/analytics/answer/10596866?hl=en",
+                "label": "How attribution models work in Google Analytics"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "How do you link three contacts to one job?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Assign a reference when the first enquiry arrives. When someone calls, ask “Have we already sent you a quote? Which car was it for?” If the quote number, vehicle and work match, add the call to the existing record. On collection day, link the job to the transaction number from the till."
+            },
+            {
+              "type": "paragraph",
+              "p": "Two cars booked from one phone may represent two separate orders. Equally, one person might complete the form and someone else collect the same car. Flag uncertain matches for review by the person who prepared the quote.",
+              "link": {
+                "href": "/blog/nieodebrane-telefony-warsztat-samochodowy/",
+                "label": "How to organise repeat calls about one booking"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "What columns do you need?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Set up two sheets linked by the job reference. On the first, give each interaction its own row. On the second, record each completed sale once. Try the fictional references and net amounts below in your spreadsheet."
+            },
+            {
+              "type": "list",
+              "list": [
+                "Contacts | Job | Day | Channel | Action | Evidence",
+                "C1 | S17 | Monday | Instagram Ads | Form | Campaign tag captured with enquiry",
+                "C2 | S17 | Tuesday | Google Ads | Booking | Dedicated campaign phone number",
+                "C3 | S17 | Friday | Shop | Collection | Work order Z17",
+                "Sale | Job | First enquiry source | Assisting channel | Net value",
+                "P45 | S17 | Instagram Ads | Google Ads | PLN 900"
+              ],
+              "copyLabel": "Copy spreadsheet example"
+            },
+            {
+              "type": "paragraph",
+              "p": "If your spreadsheet repeats PLN 900 on every interaction, a simple sum will show PLN 2,700. Add up revenue on the sales sheet and check for duplicate transaction numbers. Use the linked contact rows to trace the customer journey."
+            },
+            {
+              "type": "heading",
+              "h": "What if the customer only remembers Google?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Record their actual words. They could mean a map listing, an ad or an organic result. If you have no further evidence, mark the source as “Google, channel unknown”. Leave that revenue separate from the paid campaign totals."
+            },
+            {
+              "type": "paragraph",
+              "p": "Add two more orders to the exercise. One worth PLN 600 came from Google Ads. The source of another worth PLN 500 is unknown. The report should show **three sales worth PLN 2,000**. Instagram accounts for PLN 900, Google Ads for PLN 600 and the remaining PLN 500 needs investigation. Take that last job to the next team meeting.",
+              "link": {
+                "href": "/blog/google-ads-dla-firm-uslugowych-koszt-klienta/",
+                "label": "How to assess the cost of acquiring a new customer"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "relacja-z-targow-b2b-dla-producenta",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-grupa-janisz-dongfeng-targi.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "B2B marketing",
+          "title1": "The trade show is over.",
+          "titleIt": "What will you send the buyer on Monday?",
+          "seoTitle": "B2B trade show content for manufacturers. A filming plan",
+          "seoDescription": "Book three interviews, film a product sample demonstration and turn it into a video, an article and a buyer follow-up. Includes five questions to copy.",
+          "imageAlt": "A conversation at the Dongfeng exhibition stand",
+          "lede": "A buyer picks up two samples, turns one over and asks if they can order the pair for a comparison back at the office. A few metres away, the camera crew are filming another walk past the stand. How do you get that question into your trade show coverage?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Start with the email your sales rep wants to send"
+            },
+            {
+              "type": "paragraph",
+              "p": "A week before the event, ask a sales rep to finish the sentence “After the show, I want to send the buyer…”. In this example, a manufacturer wants to show a purchasing team and a designer how to order two samples of different enclosure finishes. A short video and a single set of instructions can cover the whole task."
+            },
+            {
+              "type": "paragraph",
+              "p": "Book three separate ten-minute conversations. Start with the person who packs the samples, then speak to a designer and a sales rep. Send each person one question beforehand and ask them to bring something to show. For this demonstration, bring a box of samples, an evaluation sheet and a sample order form."
+            },
+            {
+              "type": "paragraph",
+              "p": "Include the stand number, time, meeting point and intended use of the footage in the invitation. Agree who will appear on camera and who will check product names. Reserve a quiet spot to record the answers separately if the hall gets noisy."
+            },
+            {
+              "type": "heading",
+              "h": "Five interview questions you can illustrate on the stand"
+            },
+            {
+              "type": "list",
+              "list": [
+                "What exactly will arrive in the parcel? Could you open the box and show us each item?",
+                "Where on the sample can I find the code for the evaluation sheet?",
+                "What do you compare first? Could you show us how you do it?",
+                "How should I describe my choice so a colleague can order the same sample?",
+                "Which detail do buyers often leave out of their enquiry? What would you enter in that field?"
+              ],
+              "copyLabel": "Copy the interview questions"
+            },
+            {
+              "type": "paragraph",
+              "p": "Film one action from start to finish, then ask for a repeat in close-up. Check that the code on the box matches the one the speaker mentions. Use dummy data when filming a form."
+            },
+            {
+              "type": "heading",
+              "h": "Three uses for the same demonstration"
+            },
+            {
+              "type": "paragraph",
+              "p": "**Video.** Open with a hand lifting both samples out of the box. Put the buyer’s question on screen. End with a close-up of the codes that viewers can pause. They should know where to look on their own samples."
+            },
+            {
+              "type": "paragraph",
+              "p": "**Article.** Turn the demonstration into a short guide called “How to order two finish samples for comparison”. Beside the image, show a completed example field and link to the right form. Confirm availability with sales before publishing.",
+              "link": {
+                "href": "/blog/strategia-social-media-dla-firm-b2b/",
+                "label": "Plan B2B social content around buyers’ questions"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "**Follow-up email.** If the buyer asked for instructions, refer to the specific finishes you looked at together."
+            },
+            {
+              "type": "paragraph",
+              "p": "Thank you for stopping by stand [number]. We looked at [finishes] together. This guide shows what comes in the box and how to order both samples [link]. Would [item discussed at the show] help your team compare them too?",
+              "copyLabel": "Copy the follow-up email"
+            },
+            {
+              "type": "heading",
+              "h": "One last check before packing up the stand"
+            },
+            {
+              "type": "paragraph",
+              "p": "Show a rough cut to someone who missed the shoot. Ask them to enter both codes on the sample form using only the video. Watch where they pause and what they have to guess. You still have time to film a missing close-up. After publication, ask sales which questions buyers still have after watching. Use their answers to improve the guide."
+            },
+            {
+              "type": "paragraph",
+              "p": "For industrial projects, agree which details from a stand conversation can appear in the public account.",
+              "link": {
+                "label": "How to write a shipyard case study",
+                "href": "/blog/case-study-b2b-branza-morska-bez-nazwy-klienta/"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "case-study-b2b-branza-morska-bez-nazwy-klienta",
+          "dateISO": "2026-12-31",
+          "image": "/assets/case-20261029b-ddp-supply-hero.webp",
+          "inlineImage": null,
+          "date": "31 December 2026",
+          "cat": "Maritime marketing",
+          "title1": "A shipyard project.",
+          "titleIt": "What can you show without naming the client?",
+          "seoTitle": "How to write an anonymous maritime B2B case study",
+          "seoDescription": "Give a shipyard buyer a clear scope of work, one decision and a verifiable outcome. Includes a project interview guide and a bilingual case study example.",
+          "imageAlt": "A DDP Supply worker overlooking a shipyard",
+          "lede": "The sales team has five photographs from the quayside and permission to publish one. The approved shot shows little more than a row of tables in a workshop. How do you help a buyer at another yard decide whether to send you an enquiry?",
+          "body": [
+            {
+              "type": "heading",
+              "h": "Which question will the buyer ask before sharing the drawings?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Write down one question from a sales conversation. For instance, “Can you deliver components in the order our crew needs them?” A photo of the finished vessel reveals very little about that capability. The approved shot of labelled kits laid out on a bench could show exactly how it works."
+            },
+            {
+              "type": "paragraph",
+              "p": "Agree what can be disclosed with the project lead before writing. Clear the text and the images separately. Even without a client name, a combination of port, month, vessel type and drawing detail could identify a particular contract. Build the public account from approved facts only."
+            },
+            {
+              "type": "heading",
+              "h": "Five questions for the project lead"
+            },
+            {
+              "type": "list",
+              "list": [
+                "Which work did we take on, and what did the other team handle?",
+                "What information from the customer changed the order of work?",
+                "What had to be agreed before dispatching the first batch?",
+                "How did the receiving team check the delivery?",
+                "Which part of this account and which supporting materials can we share publicly?"
+              ],
+              "copyLabel": "Copy interview guide"
+            },
+            {
+              "type": "paragraph",
+              "p": "Look closely at the verbs. “Designed”, “made to a drawing” and “assembled into kits” describe different capabilities. Ask the project lead to flag any sentence that extends the scope by even one stage."
+            },
+            {
+              "type": "heading",
+              "h": "A short case study in English and Polish"
+            },
+            {
+              "type": "paragraph",
+              "p": "This is a fictional example. Assume the team has approval to share the packing method and the number of deliveries. Nobody measured how much time the installation crew saved."
+            },
+            {
+              "type": "paragraph",
+              "p": "**EN.** We used the shipyard’s bill of materials to prepare kits for three installation zones. When the work sequence changed, we split the delivery into two batches. Each came with a packing list grouped by zone. The receiving team checked both batches against those lists and confirmed receipt."
+            },
+            {
+              "type": "paragraph",
+              "p": "**PL.** Na podstawie listy materiałowej stoczni skompletowaliśmy zestawy dla trzech stref montażu. Po zmianie kolejności prac rozdzieliliśmy dostawę na dwie partie. Do każdej dołączyliśmy wykaz opakowań według stref. Magazyn potwierdził odbiór obu partii na podstawie tych wykazów."
+            },
+            {
+              "type": "paragraph",
+              "p": "Add a diagram of a single package with invented references, clearly labelled as an illustration. If the customer approves a photograph, check whether the order reference on the label is visible.",
+              "link": {
+                "href": "/blog/relacja-z-targow-b2b-dla-producenta/",
+                "label": "Planning content at a B2B trade show"
+              }
+            },
+            {
+              "type": "heading",
+              "h": "Can someone quote the account accurately?"
+            },
+            {
+              "type": "paragraph",
+              "p": "Give it to a salesperson who was not on the project. Ask them to turn it into two sentences for a proposal. If they credit your team with design work or claim a day saved on installation, revise the original. Scope, conditions and the verified result should still be clear when a paragraph is read on its own."
+            },
+            {
+              "type": "paragraph",
+              "p": "The same exercise helps when preparing content for search and AI answers. The original contribution is a decision from a real project and the evidence available to check it. No format guarantees a citation.",
+              "link": {
+                "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=en",
+                "label": "Google guidance on content for AI search"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Finish with the information you need to quote for a similar job. For this example, start with the number of zones, the delivery sequence and a contact who can confirm the contents of the kits.",
+              "link": {
+                "href": "/marketing-dla-branzy-morskiej/",
+                "label": "Marketing services for maritime suppliers"
+              }
+            }
+          ]
+        },
+        {
           "slug": "panel-warsztatu-zmiana-godzin-otwarcia",
           "dateISO": "2026-12-28",
           "image": "/assets/digital-ktbtask-kalendarz.webp",
@@ -10346,6 +13458,14 @@ const COPY = {
                 "label": "Try updating opening hours in a garage admin panel",
                 "href": "/blog/panel-warsztatu-zmiana-godzin-otwarcia/"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "For an online shop, ask what the operator will see when a supplier file lists two different prices for one item.",
+              "link": {
+                "label": "Run a five-row CSV import test",
+                "href": "/blog/import-cen-z-csv-panel-administracyjny/"
+              }
             }
           ],
           "inlineImage": null
@@ -10443,6 +13563,14 @@ const COPY = {
               "link": {
                 "href": "/blog/kosztorys-naprawy-warsztat-akceptacja-klienta/",
                 "label": "How to explain a change to a repair estimate"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Listen for a question that often prompts the service adviser to ask for more detail. It could become a useful guide for drivers.",
+              "link": {
+                "label": "Four social posts from one question",
+                "href": "/blog/posty-dla-warsztatu-z-pytan-kierowcow/"
               }
             }
           ]
@@ -10650,6 +13778,14 @@ const COPY = {
                 "label": "Try updating opening hours in a garage admin panel",
                 "href": "/blog/panel-warsztatu-zmiana-godzin-otwarcia/"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "What if a driver cancels a confirmed appointment? Keep a short list of customers who would welcome an earlier slot.",
+              "link": {
+                "label": "Waiting list and message templates",
+                "href": "/blog/nieobecnosci-w-warsztacie-lista-rezerwowa-sms/"
+              }
             }
           ]
         },
@@ -10754,6 +13890,14 @@ const COPY = {
               "link": {
                 "label": "How to design a useful website interaction",
                 "href": "/blog/strona-inna-niz-wszystkie-interaktywny-design/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "For a redesign, mark where links from existing ads, emails and printed materials should lead.",
+              "link": {
+                "label": "Prepare a redirect map",
+                "href": "/blog/migracja-strony-mapa-przekierowan-301/"
               }
             }
           ],
@@ -11475,6 +14619,14 @@ const COPY = {
                 "href": "/marketing-dla-motoryzacji/",
                 "label": "How KTB Media works with automotive businesses"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "A returning buyer may only have a part number. Copy it from the box and test your shop search with and without hyphens.",
+              "link": {
+                "label": "Five tests for a parts catalogue",
+                "href": "/blog/wyszukiwarka-czesci-samochodowych-brak-wynikow/"
+              }
             }
           ],
           "inlineImage": null
@@ -11686,6 +14838,14 @@ const COPY = {
                 "href": "/blog/meta-ads-vs-google-ads-dla-serwisu-lokalnego/",
                 "label": "Compare Google Ads and Meta Ads for a local business"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "Once you know what it costs to win a job, include the time it occupies a lift. Jobs with identical acquisition costs can fill a shift very differently.",
+              "link": {
+                "label": "Compare returns per bay hour",
+                "href": "/blog/jakie-uslugi-reklamowac-warsztat-godzina-stanowiska/"
+              }
             }
           ],
           "inlineImage": null
@@ -11798,6 +14958,14 @@ const COPY = {
                 "label": "A 30-minute mobile website audit",
                 "href": "/blog/audyt-ux-strony-na-telefonie/"
               }
+            },
+            {
+              "type": "paragraph",
+              "p": "If the first decision is which photo to use, compare two invitations to the same test drive and count the people who show up.",
+              "link": {
+                "label": "Compare two ad creatives",
+                "href": "/blog/test-ab-kreacji-meta-ads-jazdy-probne/"
+              }
             }
           ],
           "inlineImage": null
@@ -11902,6 +15070,14 @@ const COPY = {
               "link": {
                 "href": "/blog/marketing-b2b-w-branzy-morskiej/",
                 "label": "How expert content supports maritime B2B sales"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "Collect fresh questions at your next trade show. Match them to samples and prepare material visitors can share with colleagues back at work.",
+              "link": {
+                "label": "A trade show content plan",
+                "href": "/blog/relacja-z-targow-b2b-dla-producenta/"
               }
             }
           ],
@@ -12100,6 +15276,14 @@ const COPY = {
               "link": {
                 "href": "/blog/strategia-social-media-dla-firm-b2b/",
                 "label": "How to plan a month of posts around one expert interview"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "To document a change in paint finish you need to be able to reproduce the first shot after the work is done.",
+              "link": {
+                "label": "A detailing video shot list",
+                "href": "/blog/film-przed-i-po-auto-detailing/"
               }
             }
           ],
@@ -12305,6 +15489,14 @@ const COPY = {
               "link": {
                 "label": "How to measure mentions and citations in AI answers",
                 "href": "/blog/jak-mierzyc-cytowania-marki-w-ai/"
+              }
+            },
+            {
+              "type": "paragraph",
+              "p": "If a key page is missing from answers, check its Google Search indexing status separately. Start with the exact source URL.",
+              "link": {
+                "label": "Read a URL inspection report",
+                "href": "/blog/dlaczego-google-nie-indeksuje-strony-search-console/"
               }
             }
           ],

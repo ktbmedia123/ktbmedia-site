@@ -2748,6 +2748,87 @@ function HoursDemo({lang}) {
     h('noscript', null, pl ? 'Do zmiany przykładu włącz JavaScript.' : 'Enable JavaScript to change this example.'));
 }
 
+function JournalTool({title, lang, children, reset, className}) {
+  const h = React.createElement, pl = lang === 'pl';
+  const [enabled, setEnabled] = useState(false);
+  useEffect(() => { setEnabled(true); }, []);
+  return h('section', {className:'hours-demo journal-tool ' + className, 'aria-label':title},
+    h('div', {className:'hours-demo-top'}, h('strong', null, title),
+      h('span', {className:'mono'}, pl ? 'Ćwiczenie' : 'Try it')),
+    h('fieldset', {disabled:!enabled}, children),
+    h('div', {className:'hours-demo-note'},
+      h('span', null, enabled ? (pl ? 'Działa tylko w tej przeglądarce.' : 'Runs in this browser only.')
+        : (pl ? 'Włącz JavaScript, aby zmienić przykład.' : 'Enable JavaScript to edit this example.')),
+      enabled && h('button', {type:'button', onClick:reset}, pl ? 'Przywróć przykład' : 'Reset example')));
+}
+
+function BayCalculator({lang}) {
+  const h = React.createElement, pl = lang === 'pl';
+  const defaults = [['1800','1040','120','240'], ['800','350','70','120']];
+  const [jobs, setJobs] = useState(defaults);
+  const labels = pl ? ['Cena netto (zł)', 'Koszty zmienne (zł)', 'Pozyskanie zlecenia (zł)', 'Czas na stanowisku (min)']
+    : ['Net sales (PLN)', 'Variable costs (PLN)', 'Acquisition cost (PLN)', 'Bay time (min)'];
+  const money = new Intl.NumberFormat(pl ? 'pl-PL' : 'en-GB', {style:'currency',currency:'PLN'});
+  const rates = jobs.map(fields => {
+    const [price, costs, ads, duration] = fields.map(v => Number(v.trim().replace(',','.')));
+    if (duration <= 0 || !fields.every(v => /^\d{1,9}([,.]\d{1,2})?$/.test(v.trim()))) return null;
+    return Math.round((price - costs - ads) * 6000 / duration) / 100;
+  });
+  const [a,b] = rates;
+  const result = rates.includes(null)
+    ? (pl ? 'Wpisz nieujemne kwoty i czas większy od zera.' : 'Enter non-negative amounts and a time greater than zero.')
+    : a === b ? (pl ? 'Obie usługi dają tyle samo na godzinę.' : 'Both jobs return the same amount per hour.')
+    : (pl ? 'Usługa ' : 'Job ') + (a > b ? 'A' : 'B') +
+      (pl ? ' daje o ' : ' returns ') + money.format(Math.abs(a-b)) + (pl ? ' więcej na godzinę.' : ' more per hour.');
+  return h(JournalTool, {title:pl?'Wynik na godzinę stanowiska':'Return per bay hour', className:'bay-tool', lang, reset:()=>setJobs(defaults)},
+    h('div', {className:'hours-demo-fields'}, jobs.map((values,i)=>
+      h('fieldset', {key:i},
+        h('legend', null, (pl?'Usługa ':'Job ') + (i?'B':'A')),
+        values.map((value,j)=>h('label',{key:j},labels[j],
+          h('input',{inputMode:'decimal', value, maxLength:12, autoComplete:'off',
+            onChange:event=>{
+              const next=jobs.map(row=>row.slice());
+              next[i][j]=event.target.value;
+              setJobs(next);
+            }}))),
+        h('output',null,rates[i] === null ? '—' : money.format(rates[i])+' / h')))),
+    h('div',{className:'journal-result', role:'status'}, result));
+}
+
+function CampaignLinkBuilder({lang}) {
+  const h = React.createElement, pl = lang === 'pl';
+  const defaults = {url:pl?'https://example.com/jazda-probna/':'https://example.com/test-drive/',
+    source:'instagram', medium:'paid_social', campaign:'gdynia_test_drive', content:'video_01'};
+  const [fields, setFields] = useState(defaults);
+  const names = pl ? ['Adres docelowy', 'Źródło', 'Medium', 'Kampania', 'Materiał (opcjonalnie)']
+    : ['Destination URL', 'Source', 'Medium', 'Campaign', 'Content (optional)'];
+  let link = '';
+  try {
+    const url = new URL(fields.url.trim());
+    if (/^https?:$/.test(url.protocol) && !url.username && !url.password) {
+      // Rebuild campaign tags, keeping unrelated parameters and the fragment.
+      for (const key of [...url.searchParams.keys()]) {
+        if (/^utm_/i.test(key)) url.searchParams.delete(key);
+      }
+      for (const key of ['source','medium','campaign','content']) {
+        if (fields[key].trim()) url.searchParams.set('utm_'+key, fields[key].trim());
+      }
+      link = url.href;
+    }
+  } catch { /* The reader is still typing the destination. */ }
+  const missing = !fields.source.trim() || !fields.medium.trim() || !fields.campaign.trim();
+  const error = !link ? (pl?'Wpisz pełny adres HTTP lub HTTPS bez danych logowania.':'Enter a full HTTP or HTTPS address without login details.')
+    : missing ? (pl?'Uzupełnij źródło, medium i nazwę kampanii.':'Fill in the source, medium and campaign.') : '';
+  return h(JournalTool, {title:pl?'Generator linków UTM':'UTM link builder', className:'utm-tool', lang, reset:()=>setFields(defaults)},
+    h('div',{className:'hours-demo-fields'}, Object.keys(defaults).map((field,i)=>
+      h('label',{key:field},names[i],
+        h('input',{type:i?'text':'url', autoCapitalize:'none', spellCheck:false, autoComplete:'off',
+          value:fields[field], onChange:event=>setFields({...fields,[field]:event.target.value})})))),
+    h('div', {className:'utm-note'}, pl ? 'Nowe oznaczenia zastąpią wszystkie dotychczasowe parametry UTM w tym linku.' : 'These tags replace all existing UTM parameters in the link.'),
+    h('output',{className:'journal-result'},error || link),
+    !error && h(CopyExample,{key:link,lang,label:pl?'Kopiuj link':'Copy link',text:link}));
+}
+
 function BlogArticle({
   lang,
   slug
@@ -2822,7 +2903,7 @@ function BlogArticle({
     if (block.h) out.push(/*#__PURE__*/React.createElement("h2", {
       key: `h-${j}`
     }, block.h));else if (block.p) {
-      const textHtml = {__html: block.p.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/_(.+?)_/g, '<em>$1</em>')};
+      const textHtml = {__html: block.p.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^\p{L}\p{N}_])_([^_]+)_(?![\p{L}\p{N}_])/gu, '$1<em>$2</em>')};
       const link = block.link;
       if (!link?.href || !link.label) {
         out.push(React.createElement('p', {key: `p-${j}`, dangerouslySetInnerHTML: textHtml}));
@@ -2847,8 +2928,10 @@ function BlogArticle({
       decoding: "async"
     }), block.caption && /*#__PURE__*/React.createElement("figcaption", null, block.caption)));
     if (block.hoursDemo) out.push(React.createElement(HoursDemo, {key:'hours-'+j, lang}));
+    if (block.bayDemo) out.push(React.createElement(BayCalculator, {key:'bay-'+j+lang, lang}));
+    if (block.utmDemo) out.push(React.createElement(CampaignLinkBuilder, {key:'utm-'+j+lang, lang}));
     if (block.copyLabel && out.length && (block.p || block.list)) {
-      const text = (block.p || block.list.join('\n')).replace(/\*\*/g, '').replace(/^[„“]|”$/g, '').replace(/”\.$/, '.');
+      const text = (block.p || block.list.join('\n')).replace(/\*\*/g, '').replace(/^[„“]([^”]+)”(\.?)$/, '$1$2');
       out.push(React.createElement(CopyExample, {key:'copy-'+j, label:block.copyLabel, text, lang}));
     }
     if (!hasInlineFigure && inlineImage && j === midIdx) {
